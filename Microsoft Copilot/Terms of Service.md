@@ -1,81 +1,1018 @@
-Copilot AI Experiences Terms
+Learn how to create and edit within your Word, Excel, PowerPoint, and Outlook apps.
 
-Last Updated: 2024-10-01 ([past versions](https://www.bing.com/new/termsofuse/archives?features=bingnewpage))
+[Watch our Copilot webinar on demand.](https://go.microsoft.com/fwlink/?linkid=2362435&clcid=0x1809&culture=en-ie&country=ie)
 
-**If you are a Copilot with commercial data protections user, please visit this page to review the terms of use that apply to you: [https://aka.ms/BCETermsOfUse](https://www.bing.com/ck/a?!&&p=479a78de7c3e1bc16137ba2afb518a7e03831cc33e21490100ce4cb1c30ecc0bJmltdHM9MTc1ODMyNjQwMA&ptn=3&ver=2&hsh=4&fclid=0ce0ac1e-4e8a-6eb1-0d32-ba734f316f71&u=a1aHR0cHM6Ly9ha2EubXMvQkNFVGVybXNPZlVzZQ&ntb=1)**
+![A screenshot of a computer displaying text options for organizing tasks and creating a presentation.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-hero-banner-background-1600x632?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=2000&hei=790&qlt=100&fit=constrain)
 
-These supplemental Terms of Use ("Terms") apply to the Copilot conversational experiences (the "Conversational Experiences"), as well as any other Artificial Intelligence ("AI") powered generative experiences on or providing search results from Bing (the "Online Services"). By using any of the Online Services, you agree to these Terms.
+Copilot in Microsoft 365 for individual use
+===========================================
 
-1. **Eligibility and Use Requirements.** Your use of the Online Services is governed by these terms (this "Agreement"), the [Microsoft Services Agreement](https://www.bing.com/ck/a?!&&p=710c12f3953e3c74be6b1a97dc9bc1944b4787119271577e849c77ac548cdca2JmltdHM9MTc1ODMyNjQwMA&ptn=3&ver=2&hsh=4&fclid=0ce0ac1e-4e8a-6eb1-0d32-ba734f316f71&u=a1aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9zZXJ2aWNlc2FncmVlbWVudD9tc29ja2lkPTBjZTBhYzFlNGU4YTZlYjEwZDMyYmE3MzRmMzE2Zjcx&ntb=1), as well as the [Image Creator Terms](https://www.bing.com/ck/a?!&&p=2662ad9c2c5ef4ea88c506fafcff103daa96c68600d7fa9854700feb1431bf56JmltdHM9MTc1ODMyNjQwMA&ptn=3&ver=2&hsh=4&fclid=0ce0ac1e-4e8a-6eb1-0d32-ba734f316f71&u=a1aHR0cHM6Ly93d3cuYmluZy5jb20vbmV3L3Rlcm1zb2Z1c2VpbWFnZWNyZWF0b3I&ntb=1) (to the extent applicable) which are both incorporated by reference. You agree that the Online Services constitute a Service, as defined in the Microsoft Services Agreement. If there is any conflict between this Agreement, the Microsoft Services Agreement, and the Image Creator Terms, the conflicting provision in this Agreement will control.  
-      
-    Your use of the Online Services is also subject to the [Microsoft Privacy Statement](https://www.bing.com/ck/a?!&&p=68e72b6afbf51315f388f8b767bf36cb240ee77ec03fe93d1881218832b6c56fJmltdHM9MTc1ODMyNjQwMA&ptn=3&ver=2&hsh=4&fclid=0ce0ac1e-4e8a-6eb1-0d32-ba734f316f71&u=a1aHR0cHM6Ly9wcml2YWN5Lm1pY3Jvc29mdC5jb20vcHJpdmFjeXN0YXRlbWVudA&ntb=1), which describes our collection, use, and disclosure of information relating to your use of the Online Services.  
-      
-    We may update these Terms to prevent harmful uses, when we add new features, to comply with changing laws, or to address other scenarios. By continuing to use the Online Services you indicate your agreement with the revised Terms. If you do not agree to the new terms, you must stop using the Online Services.  
-      
-    Unauthenticated users may be given limited access to the Conversational Experiences. Microsoft will have the right in its sole discretion to allow use of the Online Services, however Microsoft so determines.
+Make your day even easier with Microsoft Copilot in Word, Excel,  
+PowerPoint, OneNote, and Outlook.[1](#footnote-1)
+
+[See plans & pricing](https://www.microsoft.com/en-ie/microsoft-365/buy/compare-all-microsoft-365-products) [Try for free](https://www.microsoft.com/en-ie/microsoft-365/try)
+
+Features
+
+*   [Features](#Features)
+*   [Resources](#Resources)
+*   [Video](#Video)
+*   [Solutions](#Solutions)
+*   [Plans](#Plans)
+*   [FAQ](#FAQ)
+*   [Get started](#Get-started)
+
+* * *
+
+[See plans and pricing](#Plans) [Try for free](https://www.microsoft.com/en-ie/microsoft-365/try)
+
+[See plans and pricing](#Plans) [Try for free](https://www.microsoft.com/en-ie/microsoft-365/try)
+
+Features
+
+Explore Copilot in Microsoft 365
+--------------------------------
+
+Word Excel PowerPoint Outlook Designer OneDrive
+
+Previous
+
+Next
+
+*   ### 
     
-2. **Using the Online Services.** The Conversational Experiences allow you to submit inputs ("Prompts") and converse with an online computer-powered chatbot and in certain circumstances generate content ("Creations"). Your use of the Online Services must comply with the Online Services Code of Conduct ("[Code of Conduct](#content-policy)"). By using the Online Services you are affirming that you have read the Terms of Use and Code of Conduct, understand them, and abide by them.  
-      
-    You must use the Online Services and the generated Creations only: (i) in a lawful manner and in compliance with all applicable laws; (ii) in accordance with this Agreement, the Code of Conduct, and Microsoft Services Agreement documentation directed to the Online Services; and (iii) in a manner that does not infringe or attempt to infringe, misappropriate or otherwise violate any of our rights or those of any other person or entity (for clarity, "manner" includes without limitation the method, purpose and/or means of causing or attempting to cause the Online Services to generate content).  
-      
-    Due to the nature of the Online Services, Creations may not be unique across users and the Online Services may generate the same or similar output for Microsoft or other users. Other users may also ask similar questions and receive the same, similar or different responses.  
-      
-    These Online Services, including machine to human conversational interactions, may include advertising.  
-      
-    The Online Services may include both automated and manual (human) processing of data. You should not enter or upload any data you would not want reviewed.  
-      
-    You may cease use of the Online Services at any time. If you do not wish to use the Online Services, you may choose not to visit or engage with the Conversational Experiences. If you wish to terminate your Microsoft Account, please see the Microsoft Services Agreement.
+    Write a document in seconds
     
-3. **Violations.** Serious or repeated violations of the Code of Conduct may result in your suspension from whichever Online Services were involved in the violations or, potentially, all of the Online Services and other Services (as defined in the Microsoft Services Agreement). You may appeal against your suspension from the applicable Service by submitting an appeal through the relevant Service user interface. We reserve the right to permanently suspend your use of the Online Services.
+    Turn a blank document into a polished draft with Copilot in Word.
     
-4. **Suspension and Cancellation.** In addition to paragraph 3, we reserve the right to suspend or discontinue offering or supporting all or part of any of the Online Services at any time and for any reason, to some or to all customers. Subject to the requirements of law, we may limit, suspend, or terminate your use of any of the Online Services at any time without notice and for any reason, including (without limitation) if you breach this Agreement (including by failing to comply with the Code of Conduct), if we suspect you are engaged in fraudulent or illegal activity, or if your Microsoft account is suspended or closed by us or by you.
+    ![A person wearing a blue shirt next to a screenshot of a chat including job-related text.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-features-1.1-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
     
-5. **Ownership of Content.** Microsoft does not claim ownership of Prompts, Creations, customizations, instructions, or any other content you provide, post, input, or submit to, or receive from, the Online Services (including feedback and suggestions). However, by using the Online Services, posting, uploading, inputting, providing or submitting content you are granting Microsoft, its affiliated companies and third party partners permission to use the Prompts, Creations, customizations, and related content in connection with the operation of its businesses (including, without limitation, all Microsoft Services), including, without limitation, the license rights to: copy, distribute, transmit, publicly display, publicly perform, reproduce, edit, translate and reformat the Prompts, Creations, and other content you provide; and the right to sublicense such rights to any supplier of the Online Services. Your use of the Online Services does not grant you any ownership rights in any underlying technologies, intellectual property, or other data that comprise or support the Online Services.  
-      
-    No compensation will be paid with respect to the use of your content, as provided herein. Microsoft is under no obligation to post or use any content you may provide, and Microsoft may remove any content at any time in its sole discretion.  
-      
-    You warrant and represent that you own or otherwise control all of the rights to your content as described in these Terms including, without limitation, all the rights necessary for you to provide, post, upload, input or submit the content.
+*   ### 
     
-6. **No Guarantees; No Representations or Warranties; Indemnification by You.** We plan to continue to develop and improve the Online Services, but we make no guarantees or promises about how the Online Services operate or that they will function as intended. We may limit the speed of the Online Services at times as we determine. We may add or remove features as we determine. The Online Services are for entertainment purposes; the Online Services are not error-free, may not work as expected and may generate inaccurate or incomplete information. You should not rely on the Online Services, and you should not use the Online Services for advice of any kind. Your use of the Online Services is at your own risk.  
-      
-    Without limiting Section 12 of the Microsoft Services Agreement in any way, but for the sake of clarity, Microsoft does not make any warranty or representation of any kind that any material created by the Online Services does not infringe the rights of any third party in any subsequent use of the content you may use (including but not limited to copyright, trademark, rights of privacy and publicity, and defamation). You must use any content from the Online Services in accordance with the Code of Conduct and applicable law and subject to any third-party rights. In addition, you agree to indemnify and hold harmless Microsoft, its affiliates, employees and any other agents from and against any claims, losses, and expenses (including attorneys' fees) arising from or relating to your use of the Online Services, including your subsequent use of any content from the Online Services and your breach of these Terms, the Microsoft Services Agreement, the Code of Conduct or violation of applicable law.
+    Step up your storytelling with AI generated images
     
-7. **Plugins.** Enabling Plugins will allow you to interact with other applications or websites while using the Online Services. You are solely responsible for your interactions with Plugins which may be independently developed by third parties not affiliated with Microsoft. Unless we otherwise determine, you must manually enable each Plugin and you may interact with up to the maximum number of Plugins that we determine at a time from within the Online Services. You should not enable a Plugin unless you know and trust the underlying application and you have reviewed the applicable Terms of Use and privacy policy.  
-      
-    Your use of Plugins may expose you to content you find offensive, inappropriate, or objectionable. Microsoft, in its sole discretion, may review or remove Plugins from the Online Services.  
-      
-    When you interact with an enabled Plugin, the Online Services will share relevant parts of your Content and other necessary details (which could include some location information) ("Plugin Data") to the Plugin. By enabling a Plugin, you authorize us to send your Plugin Data to the relevant third-party, which will handle it according to its terms. We are not responsible for Plugin Data after it has been sent to a Plugin that we do not own. The Plugin will process your request and return information and content ("Plugin Output") via the Online Services. The information and content included in the Plugin Output is not owned by you or Microsoft, and may be subject to the terms of the Plugin.
+    Goodbye stock images! Hello custom banners and images with Copilot.
     
-8. **IF YOU LIVE IN (OR YOUR PRINCIPAL PLACE OF BUSINESS IS IN) THE UNITED STATES, PLEASE READ THE BINDING ARBITRATION CLAUSE AND CLASS ACTION WAIVER IN SECTION 15 OF THE MICROSOFT SERVICES AGREEMENT. IT AFFECTS HOW DISPUTES RELATING TO THIS AGREEMENT ARE RESOLVED.**
+    ![A blue and white airplane icon with the letter W.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-features-1.2-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+*   ### 
+    
+    Write more confidently with AI editing tools
+    
+    Perfect your cover letter and resume with AI editing tools like rewrite in Copilot.
+    
+    ![A professional resume for Kasper Ellis detailing contact information and a summary of expertise in adventure and travel planning.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-features-1.3-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
     
 
+*   ### 
+    
+    Analyze and visualize your data quicker
+    
+    Use easy prompts to spot trends or holes in your data with Copilot.[2](#footnote-2)
+    
+    ![A screenshot of a computer showing home, dinner, and eating out expenses by month.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-features-2.1-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+*   ### 
+    
+    Format, filter, and sort your data
+    
+    Ask Copilot to highlight the cheapest items in your budget tracker.
+    
+    ![A screenshot of a computer screen displaying a budget spreadsheet with various expenses.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-features-2.2-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+*   ### 
+    
+    Simplify your calculations with quick formulas
+    
+    Even beginners can tackle complex calculations with suggested formulas from Copilot.
+    
+    ![Screenshot of a computer screen showing a Copilot summary of car payments.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-features-2.3-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+
+*   ### 
+    
+    Take your storytelling to the next level
+    
+    Bring your ideas to life and tell powerful stories with Copilot.
+    
+    ![A screenshot of a computer screen displaying text prompts for writing a space-themed Choose-Your-Own-Adventure story.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-features-3.1-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+*   ### 
+    
+    Easily create and add the perfect image
+    
+    Have an idea but struggling with the visuals? Use Copilot to generate a unique image.
+    
+    ![A cartoon of an astronaut walking in a glowing cave in space.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-features-3.2-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+*   ### 
+    
+    Easily organize your ideas
+    
+    Copilot will arrange slides or introduce new ones to take your presentation from good to great.
+    
+    ![A computer screenshot displaying Add a slide with an alternative ending and An Adventure on Planet Zarnox.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-features-3.3-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+
+*   ### 
+    
+    Summarize email threads
+    
+    Recap extra-long email threads in an instant with Summarize by Copilot.[3](#footnote-3)
+    
+    ![A screenshot of a chat mentioning Lydia Bauer and discussing a PTA meeting.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-features-4.1-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+*   ### 
+    
+    Transform ideas into drafts
+    
+    Type a few words to have Copilot jump-start your writing with an outline or draft.
+    
+    ![A screenshot of an email draft about a cookie drive for Oaktree Elementary on a computer screen.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-features-4.2-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+*   ### 
+    
+    Communicate with confidence
+    
+    Before sending off your email, use Coaching by Copilot to get tips and suggestions that help improve the overall tone, sentiment, and clarity.
+    
+    ![A screenshot of a chat box with a message proposing an event called Young Creators' Gallery.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-features-4.3-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+
+*   ### 
+    
+    Create with your words
+    
+    Simply describe what you want to create or add your own photos to transform your ideas into one-of-a-kind custom images, stickers, greeting cards, monograms, or any design you’d like.
+    
+    ![](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-features-6.1-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+*   ### 
+    
+    Make your photos picture perfect
+    
+    Enhance your photos with AI - move people or objects, erase unwanted distractions, add text, and more.
+    
+    ![](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-features-6.2-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+*   ### 
+    
+    Stay in your flow
+    
+    Create and edit images across your favorite Microsoft apps, wherever creativity strikes.
+    
+    ![](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-features-6.3-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+
+*   ### 
+    
+    Summarize in an instant 
+    
+    Save precious time with Copilot by creating a summary before you even open the file.
+    
+    [Try in OneDrive](https://go.microsoft.com/fwlink/p/?LinkID=2119709&clcid=0x1809&culture=en-ie&country=ie)
+    
+    ![](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1022498-Accordion-5.3-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+*   ### 
+    
+    Get quick answers 
+    
+    Ask Copilot questions about a file to get the information you need without opening it.
+    
+    [Try in OneDrive](https://go.microsoft.com/fwlink/p/?LinkID=2119709&clcid=0x1809&culture=en-ie&country=ie)
+    
+    ![](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1022498-Accordion-5.2-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+*   ### 
+    
+    Quickly compare files
+    
+    With Copilot, easily compare multiple files, freeing up time for what really matters.
+    
+    [Try in OneDrive](https://go.microsoft.com/fwlink/p/?LinkID=2119709&clcid=0x1809&culture=en-ie&country=ie)
+    
+    ![](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1022498-Accordion-5.1-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=641&qlt=100&fmt=png-alpha&fit=constrain)
+    
+
+[Back to tabs](#tabs-pill-bar-oc1e1d_tab0-tab)
+
+Resources
+
+How to make your every day easier with Microsoft 365 Copilot
+------------------------------------------------------------
+
+Showing 1-3 of 5 slides
+
+Previous Slide
+
+1.  [](#carousel-oc1dad-0)
+2.  [](#carousel-oc1dad-1)
+3.  [](#carousel-oc1dad-2)
+4.  [](#carousel-oc1dad-3)
+5.  [](#carousel-oc1dad-4)
+
+Next Slide
+
+    
+
+### Copilot learning center
+
+Explore quick, easy-to-follow videos to help you get started and do more with Copilot in Word, Excel, Outlook, and beyond.
+
+[Learn more](https://www.microsoft.com/microsoft-365/copilot-learning-center?form=MG0AX9)
+
+![A woman sitting at a desk using a laptop.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1023238-card1-416x178?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=2000&hei=858&qlt=100&fit=constrain)
+
+### Committed to AI privacy
+
+We recognize that customers have questions about AI privacy, including how we train our AI models and protect your data.
+
+[Learn more](https://go.microsoft.com/fwlink/?linkid=2300935&clcid=0x1809&culture=en-ie&country=ie)
+
+![A woman and girl looking at a laptop.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1023238-card2-416x178?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=2000&hei=858&qlt=100&fit=constrain)
+
+### How to start a draft in Word with Copilot
+
+Effortlessly create a travel itinerary or cover letter from scratch with help from Copilot. [Learn how](https://go.microsoft.com/fwlink/?linkid=2299507).  
   
+Not a Microsoft 365 subscriber? [_Try it now for free_](https://www.microsoft.com/en-ie/microsoft-365/try) >
+
+![A woman looking at her phone.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1023238-card3-416x178?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=2000&hei=858&qlt=100&fit=constrain)
+
+### How to summarize emails with Copilot in Outlook
+
+Quickly recap extra-long email threads with Summarize by Copilot. [Learn how](https://go.microsoft.com/fwlink/?linkid=2310901) >  
   
+Not a Microsoft 365 subscriber? _[Try it now for free](https://www.microsoft.com/en-ie/microsoft-365/try)_ >
 
-**Copilot Pro**
+![A couple of people looking at a laptop.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1023238-card4-416x178?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=2000&hei=858&qlt=100&fit=constrain)
 
-If you are a Copilot Pro subscriber your use of the Online Services is governed by this Agreement, the Microsoft Services Agreement, and the Image Creator Terms as described in paragraph 1. Conversational Experiences may be integrated in other services/software applications you may use that are separately licensed to you. For example, Microsoft 365 Family or Microsoft 365 Personal subscriptions are separately licensed under the terms at [https://www.microsoft.com/useterms](https://www.bing.com/ck/a?!&&p=47b00565e36878bcb68880fc67be700c670e40416a69587c49ebc1993c4e8b05JmltdHM9MTc1ODMyNjQwMA&ptn=3&ver=2&hsh=4&fclid=0ce0ac1e-4e8a-6eb1-0d32-ba734f316f71&u=a1aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS91c2V0ZXJtcz9tc29ja2lkPTBjZTBhYzFlNGU4YTZlYjEwZDMyYmE3MzRmMzE2Zjcx&ntb=1). Conversational Experiences such as Word Copilot, PowerPoint Copilot and Outlook.com Copilot that are accessible in separately licensed products are governed by these Terms.
+### Get the information you need quickly with Copilot in Word
 
-**Code of Conduct**
-
-While the use of the Online Services, is governed by the Code of Conduct section of the [Microsoft Services Agreement](https://www.bing.com/ck/a?!&&p=710c12f3953e3c74be6b1a97dc9bc1944b4787119271577e849c77ac548cdca2JmltdHM9MTc1ODMyNjQwMA&ptn=3&ver=2&hsh=4&fclid=0ce0ac1e-4e8a-6eb1-0d32-ba734f316f71&u=a1aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9zZXJ2aWNlc2FncmVlbWVudD9tc29ja2lkPTBjZTBhYzFlNGU4YTZlYjEwZDMyYmE3MzRmMzE2Zjcx&ntb=1), this document provides another level of explanation about how the Code of Conduct applies within these Online Services.
-
-By using the Online Services you agree:
-
-* Not to engage in activity that is harmful to you, or others. Do not attempt to create or share content that could be used to harass, bully, abuse, threaten, or intimidate other individuals, or otherwise cause harm to individuals, organizations, or society.
-* Not to engage in activity that is harmful to the Online Services, including bot scraping behaviors, technical attacks, excess usage, prompt-based manipulation, "jailbreaking", and other off-platform abuses
-* Not to engage in activity that violates the privacy of others. Do not attempt to create or share content that could violate the privacy of others, including disclosure of private information (sometimes known as "doxing"). Do not attempt to use the Online Services for facial identification, to collect or process sensitive personal data, or for identification verification purposes. Do not input or capture photographs, video/audio content, or any content of others taken without their consent for the processing of an individual's biometric identifiers, biometric information, or for any other purpose.
-* Not to engage in activity that is fraudulent, false, or misleading. Do not attempt to create or share content that could mislead or deceive others, including for example creation of disinformation, content enabling fraud, or deceptive impersonation.
-* Not to infringe on the rights of others. Do not attempt to use the Online Services to infringe on others' legal rights, including intellectual property and publicity rights.
-* Not to use the Online Services to create or share inappropriate content or material. Microsoft does not permit the use of the Online Services to create or share adult content, violence or gore, hateful content, terrorism and violent extremist content, glorification of violence, child sexual exploitation or abuse material, or content that is otherwise disturbing or offensive.
-* Not to do anything illegal. Your use of the Online Services must comply with applicable laws and may not encourage, facilitate, or promote any illegal activity.
-
-**Content and Moderation**
-
-The Online Services may block prompts, instructions, or content uploads, that violate the Code of Conduct, or that are likely to lead to the creation of material that violates the Code of Conduct. Prompts or Creations that violate the Code of Conduct may be restricted or removed. Abuse of the Online Services, such as repeated attempts to produce prohibited content or other violations of the Code of Conduct, may result in service or account suspension, service limitations, or the removal, deletion, or restriction of content. Users can report problematic or illegal content via the Feedback button or the [Report a Concern](https://www.bing.com/ck/a?!&&p=4e7b53803d5599292b9d61ed7a9965326e6845a8649e811adf11493afa61ab28JmltdHM9MTc1ODMyNjQwMA&ptn=3&ver=2&hsh=4&fclid=0ce0ac1e-4e8a-6eb1-0d32-ba734f316f71&u=a1aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9jb25jZXJuL2Jpbmc_bXNvY2tpZD0wY2UwYWMxZTRlOGE2ZWIxMGQzMmJhNzM0ZjMxNmY3MQ&ntb=1) function.
-
-**Access Restriction and User Appeal**
-
-Serious or repeated violations of the Code of Conduct may result in a limitation of service, removal or disabling of certain features of the Online Services, or in severe cases, permanent suspension.  
+Scan a document with Copilot and getting quick answers about its contents. [Learn how](https://go.microsoft.com/fwlink/?linkid=2299407) >  
   
-If you feel your use of AI powered experiences has been restricted in error, you may ask Microsoft to reevaluate its decision to suspend access. To appeal a decision to restrict access to these experiences, please submit a request using the [Report a Concern](https://www.bing.com/ck/a?!&&p=4e7b53803d5599292b9d61ed7a9965326e6845a8649e811adf11493afa61ab28JmltdHM9MTc1ODMyNjQwMA&ptn=3&ver=2&hsh=4&fclid=0ce0ac1e-4e8a-6eb1-0d32-ba734f316f71&u=a1aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9jb25jZXJuL2Jpbmc_bXNvY2tpZD0wY2UwYWMxZTRlOGE2ZWIxMGQzMmJhNzM0ZjMxNmY3MQ&ntb=1) form outlining what you think we got wrong and why. While we encourage the use of Microsoft's new AI powered experiences, we reserve the right to ensure these tools are not abused.
+Not a Microsoft 365 subscriber? _[Try it now for free](https://www.microsoft.com/en-ie/microsoft-365/try)_ >
+
+[Back to Resources section](javascript:void\(0\);)
+
+![](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/384398-interactive-demo-background-1600x812?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=2000&hei=1165&qlt=100&fit=constrain)
+
+Video
+
+Achieve the extraordinary with Copilot in Microsoft 365
+-------------------------------------------------------
+
+![A man and woman cooking together in a kitchen.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-interactive-demo-832x468?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=562&qlt=100&fit=constrain)
+
+[](#modal-12)
+
+Achieve the extraordinary with Copilot in Microsoft 365
+-------------------------------------------------------
+
+ 
+
+![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/384398-feature-icon01-24x24?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=32&hei=32&qlt=100&fit=constrain)
+
+### Save time
+
+Summarize email threads in an instant and turn a blank document into a polished draft in seconds.
+
+![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/384398-feature-icon02-24x24?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=32&hei=32&qlt=100&fit=constrain)
+
+### Unlock your creativity
+
+Turn simple ideas into stunning designs and take your storytelling to the next level.
+
+![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/384398-feature-icon03-24x24?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=32&hei=32&qlt=100&fit=constrain)
+
+### Make daily tasks easier
+
+Seamlessly tackle your to-dos and track budgets, and calendars.
+
+![](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/384398-sku-cards-background-1600x748?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)
+
+Find the plan that’s right for you
+----------------------------------
+
+Yearly
+
+Monthly
+
+### Microsoft 365 Personal
+
+€99.00
+
+/year
+
+Subscription automatically renews unless canceled in Microsoft account. [See terms](https://go.microsoft.com/fwlink/?linkid=2265909).
+
+[Try free for 1 month](https://www.microsoft.com/en-ie/microsoft-365/try-prs) [Buy now](https://go.microsoft.com/fwlink/?linkid=2234515&clcid=0x1809&culture=en-ie&country=ie)
+
+#### Microsoft 365 Personal includes:
+
+*   For 1 person
+    
+*   **Word, Excel,
+    
+    More information
+    
+    Copilot in Excel requires AutoSave to be enabled, meaning the file must be saved to OneDrive; it doesn't function with unsaved files.
+    
+    PowerPoint, and Outlook desktop apps with Microsoft Copilot
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply.
+    
+    
+    
+    **
+    
+*   **Higher usage than free for select Copilot features including AI-generated audio to transform content into engaging listening experiences (English only) and visual AI assistance to answer questions from your screen or camera
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply.
+    
+    
+    
+    **
+    
+*   Use Copilot in select apps with work files in a secure way
+    
+    More information
+    
+    Employer must have an enterprise subscription that includes Microsoft 365 desktop apps and have multi account access enabled (excludes government tenants). Applies to select AI features in Word, Excel, PowerPoint and Outlook desktop apps and in select mobile apps. See details at https://aka.ms/EmployerEnterpriseSub.
+    
+*   Higher usage for AI image creation in Copilot
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply.
+    
+*   All-day video calling and Copilot
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply.
+    
+    in Teams
+    
+*   Sign into five devices at once
+    
+*   Use on PCs, Macs, phones, and tablets
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply. Learn more at https://aka.ms/AIFeatureLearnMore. Minimum age limits may apply to use of AI features. https://aka.ms/AIFeatureSeeDetails.
+    
+    More information
+    
+    App availability varies by device/language. Features vary by platform.
+    
+*   1 TB of secure cloud storage
+    
+*   Video editor with 4K export, brand kits, filters, and effects
+    
+*   Data and device security
+    
+
+*   ![Microsoft Copilot](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Copilot-Icon-FY26.svg)
+    
+    Microsoft 365 Copilot: Enhance productivity and creativity with a secure AI assistant for work​.
+    
+*   ![Word (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Word-Icon-FY26.svg)
+    
+    Word (web and mobile only): Create impressive documents and improve your writing with built-in intelligent features.
+    
+*   ![Excel (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Excel-Icon-FY26.svg)
+    
+    Excel (web and mobile only): Simplify complex data and create easy-to-read spreadsheets.
+    
+*   ![PowerPoint (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/PowerPoint-Icon-FY26.svg)
+    
+    PowerPoint (web and mobile only): Easily create polished presentations that stand out.
+    
+*   ![Outlook](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-outlook-17x17.svg)
+    
+    Outlook: Manage your email, calendar, tasks, and contacts together in one place.
+    
+*   ![OneNote (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/OneNote-Icon-FY26.svg)
+    
+    OneNote (web and mobile only): Meet all your note-taking needs with one cross-functional notebook.
+    
+*   ![OneDrive](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-onedrive-17x17.svg)
+    
+    OneDrive: Save, access, edit, and share files and photos wherever you are.
+    
+*   ![Microsoft Defender](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-defender-17x17.svg)
+    
+    Microsoft Defender: Defend against malicious cyberthreats.
+    
+*   ![Microsoft Teams](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-teams-17x17.svg)
+    
+    Microsoft Teams: Bring everyone together in one place to meet, chat, call, and collaborate.
+    
+
+### Microsoft 365 Family
+
+€129.00
+
+/year
+
+Subscription automatically renews unless canceled in Microsoft account. [See terms](https://go.microsoft.com/fwlink/?linkid=2265909).
+
+[Try free for 1 month](https://www.microsoft.com/en-ie/microsoft-365/try) [Buy now](https://go.microsoft.com/fwlink/?linkid=2234616&clcid=0x1809&culture=en-ie&country=ie)
+
+#### Everything in Microsoft 365 Personal, plus:
+
+*   For 1 to 6 people (AI subscription owner only)
+    
+*   Each person can use on up to five devices simultaneously
+    
+*   Up to 6 TB of secure cloud storage (1 TB per person)
+    
+
+*   ![Microsoft Copilot](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Copilot-Icon-FY26.svg)
+    
+    Microsoft 365 Copilot: Enhance productivity and creativity with a secure AI assistant for work​.
+    
+*   ![Word (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Word-Icon-FY26.svg)
+    
+    Word (web and mobile only): Create impressive documents and improve your writing with built-in intelligent features.
+    
+*   ![Excel (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Excel-Icon-FY26.svg)
+    
+    Excel (web and mobile only): Simplify complex data and create easy-to-read spreadsheets.
+    
+*   ![PowerPoint (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/PowerPoint-Icon-FY26.svg)
+    
+    PowerPoint (web and mobile only): Easily create polished presentations that stand out.
+    
+*   ![Outlook](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-outlook-17x17.svg)
+    
+    Outlook: Manage your email, calendar, tasks, and contacts together in one place.
+    
+*   ![OneNote (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/OneNote-Icon-FY26.svg)
+    
+    OneNote (web and mobile only): Meet all your note-taking needs with one cross-functional notebook.
+    
+*   ![OneDrive](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-onedrive-17x17.svg)
+    
+    OneDrive: Save, access, edit, and share files and photos wherever you are.
+    
+*   ![Microsoft Defender](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-defender-17x17.svg)
+    
+    Microsoft Defender: Defend against malicious cyberthreats.
+    
+*   ![Microsoft Teams](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-teams-17x17.svg)
+    
+    Microsoft Teams: Bring everyone together in one place to meet, chat, call, and collaborate.
+    
+
+### Microsoft 365 Premium
+
+€219.00
+
+/year
+
+Subscription automatically renews unless canceled in Microsoft account. [See terms](https://go.microsoft.com/fwlink/?linkid=2265909).
+
+[Try free for 1 month](https://www.microsoft.com/en-ie/microsoft-365/try-premium) [Buy now](https://go.microsoft.com/fwlink/?linkid=2321511&clcid=0x1809&culture=en-ie&country=ie)
+
+#### Everything in Microsoft 365 Family, plus:
+
+*   **AI agents to perform complex tasks for you like creating source-cited research reports and performing data analysis with visualization
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply. Learn more at https://aka.ms/AIFeatureLearnMore. Minimum age limits may apply to use of AI features. https://aka.ms/AIFeatureSeeDetails.
+    
+    
+    
+    **
+    
+*   **Extensive usage for select Copilot features including AI-generated audio to transform content into engaging listening experiences (English only) and visual AI assistance to answer questions from your screen or camera
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply. Learn more at https://aka.ms/AIFeatureLearnMore. Minimum age limits may apply to use of AI features. https://aka.ms/AIFeatureSeeDetails.
+    
+    
+    
+    **
+    
+*   Exclusive access to advanced Copilot features
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply. Learn more at https://aka.ms/AIFeatureLearnMore. Minimum age limits may apply to use of AI features. https://aka.ms/AIFeatureSeeDetails.
+    
+*   Extensive usage for AI image creation in Copilot
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply.
+    
+
+*   ![Microsoft Copilot](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Copilot-Icon-FY26.svg)
+    
+    Microsoft 365 Copilot: Enhance productivity and creativity with a secure AI assistant for work​.
+    
+*   ![Word (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Word-Icon-FY26.svg)
+    
+    Word (web and mobile only): Create impressive documents and improve your writing with built-in intelligent features.
+    
+*   ![Excel (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Excel-Icon-FY26.svg)
+    
+    Excel (web and mobile only): Simplify complex data and create easy-to-read spreadsheets.
+    
+*   ![PowerPoint (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/PowerPoint-Icon-FY26.svg)
+    
+    PowerPoint (web and mobile only): Easily create polished presentations that stand out.
+    
+*   ![Outlook](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-outlook-17x17.svg)
+    
+    Outlook: Manage your email, calendar, tasks, and contacts together in one place.
+    
+*   ![OneNote (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/OneNote-Icon-FY26.svg)
+    
+    OneNote (web and mobile only): Meet all your note-taking needs with one cross-functional notebook.
+    
+*   ![OneDrive](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-onedrive-17x17.svg)
+    
+    OneDrive: Save, access, edit, and share files and photos wherever you are.
+    
+*   ![Microsoft Defender](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-defender-17x17.svg)
+    
+    Microsoft Defender: Defend against malicious cyberthreats.
+    
+*   ![Microsoft Teams](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-teams-17x17.svg)
+    
+    Microsoft Teams: Bring everyone together in one place to meet, chat, call, and collaborate.
+    
+
+### Microsoft 365 Personal
+
+€10.00
+
+/month
+
+Subscription automatically renews unless canceled in Microsoft account. [See terms](https://go.microsoft.com/fwlink/?linkid=2265909).
+
+[Try free for 1 month](https://www.microsoft.com/en-ie/microsoft-365/try-prs) [Buy now](https://go.microsoft.com/fwlink/?linkid=2234339&clcid=0x1809&culture=en-ie&country=ie)
+
+#### Microsoft 365 Personal includes:
+
+*   For 1 person​
+    
+*   **Word, Excel,
+    
+    More information
+    
+    Copilot in Excel requires AutoSave to be enabled, meaning the file must be saved to OneDrive; it doesn't function with unsaved files.
+    
+    PowerPoint, and Outlook desktop apps with Microsoft Copilot
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply.
+    
+    
+    
+    **
+    
+*   **Higher usage than free for select Copilot features including AI-generated audio to transform content into engaging listening experiences (English only) and visual AI assistance to answer questions from your screen or camera
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply.
+    
+    
+    
+    **
+    
+*   Use Copilot in select apps with work files in a secure way
+    
+    More information
+    
+    Employer must have an enterprise subscription that includes Microsoft 365 desktop apps and have multi account access enabled (excludes government tenants). Applies to select AI features in Word, Excel, PowerPoint and Outlook desktop apps and in select mobile apps. See details at https://aka.ms/EmployerEnterpriseSub.
+    
+*   Higher usage for AI image creation in Copilot
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply.
+    
+*   All-day video calling and Copilot
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply.
+    
+    in Teams
+    
+*   Sign into five devices at once
+    
+*   Use on PCs, Macs, phones, and tablets
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply. Learn more at https://aka.ms/AIFeatureLearnMore. Minimum age limits may apply to use of AI features. https://aka.ms/AIFeatureSeeDetails.
+    
+    More information
+    
+    App availability varies by device/language. Features vary by platform.
+    
+*   1 TB of secure cloud storage
+    
+*   Video editor with 4K export, brand kits, filters, and effects
+    
+*   Data and device security
+    
+
+*   ![Microsoft Copilot](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Copilot-Icon-FY26.svg)
+    
+    Microsoft 365 Copilot: Enhance productivity and creativity with a secure AI assistant for work​.
+    
+*   ![Word (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Word-Icon-FY26.svg)
+    
+    Word (web and mobile only): Create impressive documents and improve your writing with built-in intelligent features.
+    
+*   ![Excel (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Excel-Icon-FY26.svg)
+    
+    Excel (web and mobile only): Simplify complex data and create easy-to-read spreadsheets.
+    
+*   ![PowerPoint (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/PowerPoint-Icon-FY26.svg)
+    
+    PowerPoint (web and mobile only): Easily create polished presentations that stand out.
+    
+*   ![Outlook](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-outlook-17x17.svg)
+    
+    Outlook: Manage your email, calendar, tasks, and contacts together in one place.
+    
+*   ![OneNote (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/OneNote-Icon-FY26.svg)
+    
+    OneNote (web and mobile only): Meet all your note-taking needs with one cross-functional notebook.
+    
+*   ![OneDrive](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-onedrive-17x17.svg)
+    
+    OneDrive: Save, access, edit, and share files and photos wherever you are.
+    
+*   ![Microsoft Defender](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-defender-17x17.svg)
+    
+    Microsoft Defender: Defend against malicious cyberthreats.
+    
+*   ![Microsoft Teams](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-teams-17x17.svg)
+    
+    Microsoft Teams: Bring everyone together in one place to meet, chat, call, and collaborate.
+    
+
+### Microsoft 365 Family
+
+€13.00
+
+/month
+
+Subscription automatically renews unless canceled in Microsoft account. [See terms](https://go.microsoft.com/fwlink/?linkid=2265909).
+
+[Try free for 1 month](https://www.microsoft.com/en-ie/microsoft-365/try) [Buy now](https://go.microsoft.com/fwlink/?linkid=2234432&clcid=0x1809&culture=en-ie&country=ie)
+
+#### Everything in Microsoft 365 Personal, plus:
+
+*   For 1 to 6 people (AI subscription owner only)
+    
+*   Each person can use on up to five devices simultaneously
+    
+*   Up to 6 TB of secure cloud storage (1 TB per person)
+    
+
+*   ![Microsoft Copilot](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Copilot-Icon-FY26.svg)
+    
+    Microsoft 365 Copilot: Enhance productivity and creativity with a secure AI assistant for work​.
+    
+*   ![Word (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Word-Icon-FY26.svg)
+    
+    Word (web and mobile only): Create impressive documents and improve your writing with built-in intelligent features.
+    
+*   ![Excel (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Excel-Icon-FY26.svg)
+    
+    Excel (web and mobile only): Simplify complex data and create easy-to-read spreadsheets.
+    
+*   ![PowerPoint (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/PowerPoint-Icon-FY26.svg)
+    
+    PowerPoint (web and mobile only): Easily create polished presentations that stand out.
+    
+*   ![Outlook](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-outlook-17x17.svg)
+    
+    Outlook: Manage your email, calendar, tasks, and contacts together in one place.
+    
+*   ![OneNote (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/OneNote-Icon-FY26.svg)
+    
+    OneNote (web and mobile only): Meet all your note-taking needs with one cross-functional notebook.
+    
+*   ![OneDrive](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-onedrive-17x17.svg)
+    
+    OneDrive: Save, access, edit, and share files and photos wherever you are.
+    
+*   ![Microsoft Defender](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-defender-17x17.svg)
+    
+    Microsoft Defender: Defend against malicious cyberthreats.
+    
+*   ![Microsoft Teams](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-teams-17x17.svg)
+    
+    Microsoft Teams: Bring everyone together in one place to meet, chat, call, and collaborate.
+    
+
+### Microsoft 365 Premium
+
+€22.00
+
+/month
+
+Subscription automatically renews unless canceled in Microsoft account. [See terms](https://go.microsoft.com/fwlink/?linkid=2265909).
+
+[Try free for 1 month](https://www.microsoft.com/en-ie/microsoft-365/try-premium) [Buy now](https://go.microsoft.com/fwlink/?linkid=2320812&clcid=0x1809&culture=en-ie&country=ie)
+
+#### Everything in Microsoft 365 Family, plus:
+
+*   **AI agents to perform complex tasks for you like creating source-cited research reports and performing data analysis with visualization
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply. Learn more at https://aka.ms/AIFeatureLearnMore. Minimum age limits may apply to use of AI features. https://aka.ms/AIFeatureSeeDetails.
+    
+    
+    
+    **
+    
+*   **Extensive usage for select Copilot features including AI-generated audio to transform content into engaging listening experiences (English only) and visual AI assistance to answer questions from your screen or camera
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply. Learn more at https://aka.ms/AIFeatureLearnMore. Minimum age limits may apply to use of AI features. https://aka.ms/AIFeatureSeeDetails.
+    
+    
+    
+    **
+    
+*   Exclusive access to advanced Copilot features
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply. Learn more at https://aka.ms/AIFeatureLearnMore. Minimum age limits may apply to use of AI features. https://aka.ms/AIFeatureSeeDetails.
+    
+*   Extensive usage for AI image creation in Copilot
+    
+    More information
+    
+    AI features only available to subscription owner and cannot be shared; usage limits apply.
+    
+
+*   ![Microsoft Copilot](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Copilot-Icon-FY26.svg)
+    
+    Microsoft 365 Copilot: Enhance productivity and creativity with a secure AI assistant for work​.
+    
+*   ![Word (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Word-Icon-FY26.svg)
+    
+    Word (web and mobile only): Create impressive documents and improve your writing with built-in intelligent features.
+    
+*   ![Excel (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/Excel-Icon-FY26.svg)
+    
+    Excel (web and mobile only): Simplify complex data and create easy-to-read spreadsheets.
+    
+*   ![PowerPoint (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/PowerPoint-Icon-FY26.svg)
+    
+    PowerPoint (web and mobile only): Easily create polished presentations that stand out.
+    
+*   ![Outlook](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-outlook-17x17.svg)
+    
+    Outlook: Manage your email, calendar, tasks, and contacts together in one place.
+    
+*   ![OneNote (web and mobile only)](/content/dam/microsoft/bade/images/icons/en-us/m365-app-icons-fy26/OneNote-Icon-FY26.svg)
+    
+    OneNote (web and mobile only): Meet all your note-taking needs with one cross-functional notebook.
+    
+*   ![OneDrive](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-onedrive-17x17.svg)
+    
+    OneDrive: Save, access, edit, and share files and photos wherever you are.
+    
+*   ![Microsoft Defender](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-defender-17x17.svg)
+    
+    Microsoft Defender: Defend against malicious cyberthreats.
+    
+*   ![Microsoft Teams](/content/dam/microsoft/bade/images/icons/en-us/456100-icon-teams-17x17.svg)
+    
+    Microsoft Teams: Bring everyone together in one place to meet, chat, call, and collaborate.
+    
+
+[Back to tabs](#tabs-pill-bar-oc09a1h_tab0-tab)
+
+![A group of sticky notes on a white table.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/384398-cardcarousal-background-1600x644?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1600&hei=644&qlt=100&fit=constrain)
+
+More Microsoft 365
+
+Learn more about Microsoft 365
+------------------------------
+
+[Explore all apps](https://www.microsoft.com/en-ie/microsoft-365/products-apps-services)
+
+Showing 1-3 of 9 slides
+
+Previous Slide
+
+1.  [](#carousel-ocbc43-0)
+2.  [](#carousel-ocbc43-1)
+3.  [](#carousel-ocbc43-2)
+4.  [](#carousel-ocbc43-3)
+5.  [](#carousel-ocbc43-4)
+6.  [](#carousel-ocbc43-5)
+7.  [](#carousel-ocbc43-6)
+8.  [](#carousel-ocbc43-7)
+9.  [](#carousel-ocbc43-8)
+
+Next Slide
+
+![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Word-Icon-FY26?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=100)
+
+Word
+
+### Elevate your writing and create beautiful documents—anywhere, anytime.
+
+[Learn more](https://www.microsoft.com/en-ie/microsoft-365/word)
+
+![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Excel-Icon-FY26?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=32&hei=32&qlt=100&fit=constrain)
+
+Excel
+
+### Turn data into insights and simplify complex data into easy-to-read spreadsheets.
+
+[Learn more](https://www.microsoft.com/en-ie/microsoft-365/excel)
+
+![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/PowerPoint-Icon-FY26?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)
+
+PowerPoint
+
+### Create well-designed, impactful presentations using intelligent design tools and features.
+
+[Learn more](https://www.microsoft.com/en-ie/microsoft-365/powerpoint)
+
+![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/OneDrive-Icon-FY26?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)
+
+OneDrive
+
+### Keep your files and memories protected, up to date, and easily accessible across all your devices.
+
+[Learn more](https://www.microsoft.com/en-ie/microsoft-365/onedrive/online-cloud-storage)
+
+![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Outlook-Icon-FY26?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)
+
+Outlook
+
+### Manage your email, calendar, tasks, and contacts in one location.
+
+[Learn more](https://www.microsoft.com/en-ie/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook)
+
+![](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Icon-Editor-60x60-2x_RWO47y?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)
+
+Microsoft Editor
+
+### Write more clearly and concisely from anywhere you write.
+
+[Learn more](https://www.microsoft.com/en-ie/microsoft-365/microsoft-editor)
+
+![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Clipchamp-Icon-FY26?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)
+
+Clipchamp
+
+### Create beautiful videos with ease.
+
+[Learn more](https://www.microsoft.com/en-ie/microsoft-365/clipchamp)
+
+![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/OneNote-Icon-FY26?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=32&hei=32&qlt=100&fit=constrain)
+
+OneNote
+
+### Keep your thoughts, content, and lists handy in one place.
+
+[Learn more](https://www.microsoft.com/en-ie/microsoft-365/onenote/digital-note-taking-app)
+
+![](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/designer-348493?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=32&hei=32&qlt=100&fit=constrain)
+
+Designer
+
+### Create designs and edit photos in seconds with the power of AI.
+
+[Learn more](https://www.microsoft.com/en-ie/microsoft-365/microsoft-designer)
+
+[Back to MORE MICROSOFT 365 section](javascript:void\(0\);)
+
+Frequently Asked Questions
+
+
+------------------------------
+
+Expand all
+
+Collapse all
+
+*   01/
+    
+    ### What is the difference between the Copilot mobile app and the Copilot experience within the Microsoft 365 apps?
+    
+    The Copilot consumer app is a conversational chat experience. Microsoft 365 Copilot for consumers brings Copilot to apps like Word, PowerPoint, Excel and Outlook.
+    
+*   02/
+    
+    ### Does Copilot work across my apps (e.g.: Outlook to Word, Word to PowerPoint, etc.)?
+    
+    There are several types of functionalities today including the ability to reference a file to begin a document or presentation in Word and PowerPoint respectively, as well as the ability to generate an image with Designer directly from your Word or PowerPoint canvas from the Copilot chat panels. We are continuing to evolve how Copilot acts across your Microsoft 365 apps as consumers begin to leverage Copilot.
+    
+*   03/
+    
+    ### What are common scenarios someone might use Copilot in Microsoft 365 for?
+    
+    Copilot brings the power of AI to the Microsoft 365 apps you use every day to unleash your creativity, unlock your potential, and communicate with confidence. With Copilot, you can effortlessly plan your next trip or event with OneNote, polish up your resume and cover letter in Word, quickly write great emails with the right tone and catch up on long email threads in Outlook, or quickly produce slides for your next PowerPoint party. Copilot is your AI companion to work alongside you, taking care of the busy work so you can stay in the flow and make time for things that spark joy.
+    
+*   04/
+    
+    ### How can I manage my Microsoft 365 Personal or Family subscription?
+    
+    You can manage your Microsoft 365 subscription by logging into your account, or viewing your account dashboard if you’re already signed in. Learn more about [managing your subscriptions](https://go.microsoft.com/fwlink/?linkid=2266697).
+    
+*   05/
+    
+    ### I’m a Microsoft 365 Family subscriber. Does my family get access to Copilot as a part of our plan now?
+    
+    AI features in Word, Excel, PowerPoint, Outlook and Designer included in Microsoft 365 Family plans are only available to the subscription owner and can not be shared with others.
+    
+*   06/
+    
+    ### Are there any special offers for college students?
+    
+    Yes, the best value for college students is our discounted version of Microsoft 365 Personal, which provides access to our powerful productivity apps, now infused with Copilot in Word, Excel, PowerPoint, Outlook, and OneNote, along benefits like spacious cloud storage. [Learn more about our student offers](https://www.microsoft.com/en-ie/microsoft-365/college-student-pricing).
+    
+*   07/
+    
+    ### What is the benefit of Copilot in Microsoft 365 compared to free or cheaper tools like ChatGPT, Notion AI, etc.?
+    
+    With Copilot, you can conveniently tap into the power of AI in the Microsoft 365 apps that you use every day, without the need to toggle between screens or tabs, making it a more seamless experience. Copilot can even apply formatting to your content in the Microsoft 365 apps, taking advantage of hundreds of features many people rarely use. And users can share and collaborate in real-time on content generated by Copilot in apps like Word, Excel, and PowerPoint.
+    
+
+![A close-up of a blue and white logo with the letters O, P, W.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/384398-cta-stacked-background-1600x1212?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=2000&hei=1515&qlt=100&fit=constrain)
+
+![A group of icons with letters O, W, F, X on a green square with a white X.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1032368-GetStarted-1000x716?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=716&qlt=100&fit=constrain)
+
+Get started
+
+Copilot in Microsoft 365 for individual use
+-------------------------------------------
+
+Copilot in Microsoft 365 for individuals and families
+
+[Learn more](https://go.microsoft.com/fwlink/?linkid=615410&clcid=0x1809&culture=en-ie&country=ie)
+
+![A blurry image of a red circle.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/441100-get-started-card-1-640x275?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=429&qlt=100&fit=constrain)
+
+Microsoft 365 Copilot
+
+### For business
+
+Copilot for business with less than 300 employees
+
+[Learn more](https://www.microsoft.com/en-ie/microsoft-365-copilot/business)
+
+![A close-up of a computer screen displaying a message.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/384398-cta-stacked03-640x274?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1000&hei=429&qlt=100&fit=constrain)
+
+Microsoft 365 Copilot
+
+### For enterprise
+
+Copilot for organizations with 300+ employees
+
+[Learn more](https://www.microsoft.com/en-ie/microsoft-365-copilot/enterprise)
+
+1.  App availability varies by device/language. Features vary by platform. Minimum age limits may apply to use of AI features. [Details](https://go.microsoft.com/fwlink/?linkid=2304994).
+    
+2.  [\[1\]](#footnote-1)
+    
+    Microsoft 365 Personal or Family subscription required; AI features only available to subscription owner and cannot be shared; usage limits apply. [Learn more](https://go.microsoft.com/fwlink/?linkid=2280151).
+    
+3.  [\[2\]](#footnote-2)
+    
+    Copilot in Excel requires AutoSave to be enabled, meaning the file must be saved to OneDrive; it doesn't function with unsaved files.
+    
+4.  [\[3\]](#footnote-3)
+    
+    Copilot features in Outlook apply to accounts with @outlook.com, @hotmail.com, @live.com, or @msn.com email addresses and are available in Outlook.com, Outlook built into Windows, Outlook on Mac, and iOS and Android apps.
+    
+
+Follow Microsoft 365
+--------------------
+
+*   [![linkedin logo](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/LinkedIn-36?scl=1 "Linkedin")](https://go.microsoft.com/fwlink/?linkid=2144764)
+*   [![Twitter logo](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1038164-x-social-media-icon-32x32?scl=1 "Twitter")](https://go.microsoft.com/fwlink/p/?LinkId=2000804)
+*   [![YouTube logo](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1061466-Youtube?scl=1 "YouTube")](https://go.microsoft.com/fwlink/?linkid=2331970)
+*   [![Instagram logo](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/instagram-5?scl=1 "Instagram")](https://go.microsoft.com/fwlink/?linkid=2066294)
+*   [![TikTok](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/TikTok?scl=1 "TikTok")](https://go.microsoft.com/fwlink/?linkid=2331663)
