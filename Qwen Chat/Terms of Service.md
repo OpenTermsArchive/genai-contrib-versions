@@ -1,237 +1,226 @@
-Qwen Chat Terms of Service
-==========================
+Service Agreement
 
-Last updated: March 1, 2025
----------------------------
+Effective Date: September 10, 2026
 
-Thank you for using Qwen Chat! Before you access our services, please read these terms of service.
+[Previous Versions](https://p.qwen.com/140092c1/terms-service?hideNavBar=true&inFullScreen=1&qwcontainer=qk&webCompassApp=true&uc_biz_str=OPT%3AIMMERSIVE%401&lang=en-US)
 
-These terms of service (“**Terms**”) govern your access and use of Qwen Chat and other services accessible via chat.qwenlm.ai (collectively “**Services**”), made available by Alibaba Cloud (Singapore) Private Limited (“**Alibaba**”, “**we**”, “**our**”). These Terms explain what rights you have with respect to your inputs and generated content, your use of the Services, and other important topics.
+Thank you for using our Services! Please read this Service Agreement (the “Agreement”) before accessing our Services.
 
-Please carefully read these Terms, along with our [Privacy Policy](https://chat.qwen.ai/legal-agreement/privacy-policy), and all other documents referenced in these Terms. By using or accessing our Services, you agree to be bound by these Terms, as may be updated from time to time.
+This Service Agreement (“Agreement”) applies to your use of Qwen, Qwenstudio, and other Services provided by Qwen for individual users, including related applications and websites (collectively referred to as the “Service”).
 
-We may at any time at our sole and absolute discretion, update these Terms, and/or any other terms we may have prescribed in connection with the Services. We may notify you of changes to our Terms by updating the Terms on our website at \[chat.qwenlm.ai\], via email to you, and/or through any other means that we believe to be appropriate. If you do not accept any such changes, you must immediately instruct us in writing to terminate your account and you must immediately cease to access and/or use our Services. If you continue to maintain your account, or access and/or use Services, after such notification, you shall be deemed to have agreed to the updated Terms.
+This Agreement constitutes a legally binding agreement between you and **Nth Power Global Tech Singapore Pte. Ltd.** (a company incorporated under the laws of Singapore, hereinafter referred to as “Qwen”, “we/us”, or “the Company”) and includes important provisions regarding applicable law and dispute resolution. Your use of our Service constitutes your agreement to be bound by this Agreement. By using the Company's Services, you acknowledge that you have read, understood, and agreed to be bound by this Agreement.
 
-1. I. Account Registration and Security
-    
-    * **1\. Minimum Age.** You must be at least 18 years old or the age of majority in your jurisdiction, whichever is higher, in order to access or use the Services. If you are younger than 18 years old or the age of majority in your jurisdiction, you must not access or use the Services.
-    * **2\. Account Registration.** To access our Services, we may require you to apply for an account and log into the Services using your account. You agree that we have sole and absolute discretion whether or not to create an account for you, and we have no obligation to provide any reasons for or information in connection with any unsuccessful application for an account or the restriction, suspension, or termination of any account.
-        
-        You agree that, if you apply for an account:
-        
-        * (a) we may require you to meet certain eligibility criteria that we set from time to time;
-        * (b) you shall provide us with such information, materials, documentation, and assistance as we may require or as may be required under applicable law from time to time; and
-        * (c) you represent, warrant, and undertake to us now and on an ongoing basis that:
-            * (i) all information, materials, documentation that you provide or make available to us are accurate, up-to-date, and complete;
-            * (ii) you are not subject to any economic, financial, trade, immigration, aircraft, shipping, or other sanctions, export controls, trade embargoes, or restrictive measures ("Sanctions") imposed, administered or enforced in any jurisdiction; and
-            * (iii) you are not listed on or owned or controlled by any person listed on any list issued or maintained by any government or regulatory agency, department, or authority in any jurisdiction responsible for the imposition, administration, or enforcement of Sanctions.
-    * **3\. Account Security.** We employ industry-standard security measures to protect your account. Your account is personal to you and is meant only for your usage. You must not share your account credentials or allow anyone else to access or use your account, or borrow, rent, transfer, or sell any account. If you become aware of any unauthorized access to your account, have reason to believe that your account credentials have been compromised, or that your account has been accessed or used by a third party, you must notify us immediately through the contact details set out at the bottom of these Terms. You agree and acknowledge that:
-        
-        * (a) it is your sole responsibility to maintain the security and confidentiality of your account and to keep your account credentials secure and confidential;
-        * (b) you are solely responsible for all activities that are attributable to your account; and
-        * (c) we shall not be liable for any unauthorised access or use of your account, regardless of whether we have been notified of any suspicious or unauthorised activity, or compromise of your credentials.
-    * **4\. Restriction, Suspension or Termination.**Alibaba shall have the right to take any enforcement actions as it deems appropriate at Alibaba’s sole discretion, including but not limited to giving a written warning to you, removing any User Content submitted or published by you to the relevant features or functions of the Services, recovering damages or other monetary compensation from you, suspending or terminating your account with Alibaba. We shall also have the right to restrict, suspend, or terminate your account in relation to, your access to, and/or your use of any other products or services provided by Alibaba, and/or prohibit you from applying to create an account or accessing or using any of our products or services now or in the future.
-        
-        Without limiting the generality of the foregoing, we have the right to restrict, suspend or terminate your account and/or your access to or use of the Services (or any features within the Services), and/or remove any content stored on any systems associated with the Services, at our sole and absolute discretion, with or without notice to you, and with or without providing any explanation, including without limitation where: (a) required under applicable law; (b) any of our service providers are unable to support your use thereof; (c) in our sole and absolute opinion, you are in breach of these Terms or any other terms as between you and us; or (d) we have reason to believe that you may have or are likely to circumvent any controls or restrictions in connection with the Services, or abuse any features, offers, promotions which we may offer from time to time in connection with the Services.
-        
-2. II. Use of Our Services
-    
-    You agree that you shall access and use our Services only in compliance with all applicable laws as well as these Terms, third party rights (including without limitation contractual and Intellectual Property Rights), any documentation, guidelines, or policies we may post on or make available via the Services, and any additional terms and conditions as we may specify from time to time.
-    
-    * **1\. What You Cannot Do.** Without prejudice to the generality of the foregoing, you shall not do or attempt to do any of the following:
-        
-        * (a) recompile, decompile, disassemble, reverse engineer, or determine or attempt to determine any source code, algorithms, methods, techniques, or any underlying components (including without limitation the training data, model, parameters, or weights);
-        * (b) interact with, extract, or download any information, data or content from the Services (including without limitation the Outputs) in an automated manner;
-        * (c) scrape, mine, or distil any information, data or content from the Services (including without limitation the Outputs) whether using scripts, engines, software, tools, agents, devices, data mining tools, scraping techniques, distillation techniques, or other means or mechanisms, in each case whether manual or automated;
-        * (d) create, recreate, distribute, or advertise an index of any significant portion of the information, data, or content (including without limitation the Outputs) made available via the Services;
-        * (e) use any information, data, or content (including without limitation the Outputs) made available via the Services to develop or improve any products or services (including without limitation any models) that compete with or are similar in functionality to the Services (or any aspect thereof);
-        * (f) use the Services or Outputs to obtain unauthorized access to any system or information or to deceive any person;
-        * (g) access or use the Services or Outputs in any way that may infringe, misappropriate, or violate any applicable law or third party rights (including without limitation any Intellectual Property Rights or rights of publicity or privacy);
-        * (h) probe, scan, test the vulnerability of or attempt to circumvent any security or authentication measures or features, functionalities, data, information or content that you are not authorised to access;
-        * (i) interfere with, 'jailbreak', or disrupt the proper working of the Services (or any part thereof), and/or any website or any networks connected to the Services, whether via 'prompt injections' or otherwise;
-        * (j) access or use the Services or Outputs in any way that may abuse, harm, interfere with, or disrupt the integrity or performance of our Services or any person's enjoyment or legitimate use of the same; and/or
-        * (k) engage in any conduct that restricts or inhibits any person from using or enjoying our Services, or that we reasonably believe exposes us or any of our users, affiliates, or any other third party to any liability, damages, or detriment of any type, including reputational harm.
-    * **2\. Usage Policy.**You agree that it is a continuing condition of your access and/or use of the Services that you comply at all times with our Usage Policy or via such other means as we may specify from time to time. Please review our Usage Policy carefully before using our Services. We may use automated detection and monitoring mechanisms to identify and act upon non-compliance with our Usage Policy. Without prejudice to generality of the foregoing, you further agree that:
-        
-        * 2.1 Do not compromise critical infrastructure or national security;
-        * 2.2 Do not use the Services to generate any content for political campaigns;
-        * 2.3 Do not Incite, facilitate, or promote violent extremism, terrorism, or hateful behavior;
-        * 2.4 Do not submit content or create any sexually explicit or suggestive content, and other visually shocking or disturbing content;
-        * 2.5 Do not compromise children’s safety;
-        * 2.6 Do not compromise someone’s privacy or identity;
-        * 2.7 Do not submit content or create any content that are inherently disrespectful, aggressive, hateful, or otherwise abusive;
-        * 2.8 Do not spread misinformation;
-        * 2.9 Do not perform or facilitate the activities that may significantly affect the safety, wellbeing, or rights of others, such as providing tailored legal, medical/health, or financial advice, making automated decisions in domains that affect an individual’s rights or well-being, etc.
-    * **3\. Non-commercial Use.**You acknowledge and agree that our Services (including without limitation any Outputs) are solely for your personal learning, research, and experimental purposes. You shall not, without our prior written consent, use our Services (including without limitation any Outputs) for any commercial purposes.
-    * **4\. Third Party Services.** Our Services may include or be provided via or through third party software, products, or services (“**Third Party Services**”). Any such Third Party Services are subject to their own terms, and we disclaim all liability in connection with the same.
-3. III. User Content
-    
-    * **1\. User Content.**We may, from time to time and at our sole and absolute discretion, allow you to submit text, documents, or other materials to our Services for processing (“**Prompts**”). Information, data, documents, images, and/or other material may be generated at your request, based on your Prompts (“**Outputs**”). Prompts and Outputs are collectively referred to in these Terms as “**User Content**”.
-        
-        You are responsible for all Prompts you submit to our Services. By submitting Prompts to our Services, you represent and warrant that:
-        
-        * (a) you have all rights, licenses, clearances, consents, and permissions that are necessary for you to submit the Prompts to us for all purposes described or contemplated under these Terms, for us to process the Prompts under our Terms, and for you to grant us all rights described or contemplated under these Terms;
-        * (b) your submitting Prompts to us or our processing of any Prompts as described or contemplated in these Terms: (i) will not violate our Terms, applicable law, or any third party rights (including without limitation any intellectual property, confidentiality, or contractual rights); and (ii) will not require us to comply with any additional licence or contractual terms beyond those set out herein, including without limitation any obligations to disclose, redistribute, or provide access to any source code, licence any material to any third party, or redistribute any material at no charge;
-        * (c) the Prompts (in whole or in part):
-            
-            * (i) are not offensive, inappropriate, illegal, or objectionable in any way;
-            * (ii) are not pornographic, nor do they contain profanity;
-            * (iii) are not defamatory or libellous;
-            * (iv) are not inaccurate, false, or misleading;
-            * (v) are not confidential or proprietary;
-            * (vi) do not contain any harmful inputs, code, or files that contain viruses, trojans, worms, time bombs, logic bombs or other material that is malicious or technologically harmful;
-            * (vii) do not contain any 'prompt injections' or other inputs intended or likely to circumvent any controls or restrictions in connection with the Services, or cause the Services to behave in an unexpected or unintended manner;
-            * (viii) meet all requirements applicable in relation to content published on the Internet or other electronic platforms, including without limitation under applicable law and codes of practice issued by competent government authorities and agencies; and
-            * (ix) will not expose us or any of our users to any harm or liability of any kind.
-        
-        You further agree and acknowledge that:
-        
-        * (a) we shall have no liability in respect of any User Content. We do not represent or warrant the accuracy, integrity, appropriateness, quality of any User Content, nor that the User Content does not infringe any Intellectual Property Rights, and under no circumstances shall we be liable in any way for any User Content (including for the avoidance of doubt any third party materials incorporated in User Content);
-        * (b) you are solely responsible for the form, content and accuracy of all User Content. User Content is not verified or approved by us. We do not assume any obligation to remove, validate, screen, verify or edit any User Content;
-        * (c) all User Content shall be deemed to be non-confidential and non-proprietary. We shall not be under any obligation of confidentiality to you regarding any User Content unless agreed otherwise in a separate direct contract between you and us or required under applicable law;
-        * (d) we, or third parties we authorise, shall have the right to cut, crop, modify, adapt, edit, and/or refuse to publish, store, or make available, User Content at our or their sole and absolute discretion. We may, but are not obliged to, remove, disallow, block or delete any User Content: (i) that we believe may be in breach of these Terms; or (ii) in response to complaints from other users or third parties, with or without notice to you, with or without providing any reason, and without any liability to you;
-        * (e) we may process any User Content to improve our services and/or develop new products and services (including without limitation for our internal business purposes and/or for other customers). You hereby expressly authorise and consent to us: (i) using and storing User Content that is not personal data to develop and improve our machine-learning and artificial-intelligence technologies; and (ii) processing and storing such User Content outside of the jurisdiction where you are using the Services;
-        * (f) we may collect performance and usage metrics and data regarding your access and/or use of the Services, including model versions, inferences, upload times, as well as processing, diagnostic and other data, and we may use such metrics and data to improve the quality and other aspects of the Services and its underlying technologies; and
-        * (g) if you activate functions of Services (as applicable, and we may in our sole and absolute discretion make available from time to time) which permit public sharing of any User Content, you agree and acknowledge that despite any provision under these Terms, anyone with whom you have shared such content may access, use, save, reproduce, distribute, display, and transmit such content freely, and we shall not be liable to you in connection with the foregoing.
-    * **2\. Ownership of User Content.**As between you and Alibaba, and to the extent permitted by applicable law, you retain any right, title, and interest that you have in the Prompts you submit. Subject to your compliance with our Terms, we assign to you all of our right, title, and interest—if any—in Outputs generated at your request and provided to you in response to Prompts submitted by you. You agree and acknowledge that the Outputs may not be unique and may be similar or identical across users, and your rights in certain Outputs (if any) may not extend to other Outputs generated at the request of other users.
-    * **3\. Our Use of User Content.** We generally use User Content to provide, maintain, develop, and improve our Services, comply with applicable law, enforce our terms and policies, and keep our Services safe. If you have concerns or questions about our use of User Content, please write to us via the contact details set out at the bottom of these Terms.
-        
-        You shall (or shall procure and ensure, if you are not the owner of the User Content) that we and our affiliates are granted an unconditional, irrevocable, non-exclusive, royalty-free, fully transferable, sub-licensable, perpetual, worldwide licence, to access, use, host, modify, communicate, reproduce, adapt, make derivative works of, publish, perform, and/or distribute any User Content, and/or authorise any of the foregoing, in any format and on any platform, either now known or hereinafter invented. You further grant us an unconditional, irrevocable, non-exclusive, royalty-free, fully transferable, sub-licensable, perpetual, worldwide licence to use your user name(s), image(s), and likeness(es) to identify you as the source of any User Content. We shall also have the right to disclose your identity to third parties, including without limitation our advisors, sub-contractors, any third party who is claiming that any User Content constitutes a violation of their IPR or other rights.
-        
-        In each case,in connection with the User Content,or any portion thereof,you hereby waive (and/or shall procure and ensure the same):
-        
-        * (a) any rights to prior inspection or approval of any marketing or promotional materials related to User Content;
-        * (b) any and all rights of privacy or publicity;
-        * (c) moral rights as defined under the Copyright Act 2021 of Singapore, the rights described in Article 6bis of the Berne Convention for Protection of Literary and Artistic Works 1886, or any other rights of a similar nature.
-        
-        To the extent any such rights cannot be waived, you hereby undertake (or shall procure and ensure the same) that any and all such rights shall not be asserted or enforced, and that you shall not support, maintain or permit any action based on any such rights in connection with any User Content.
-        
-    * **4\. Reliance on Outputs.**You acknowledge and agree that artificial intelligence and large language models are emerging technologies that are under rapid development and hence are still improving in accuracy, reliability and safety. You therefore agree and acknowledge that:
-        
-        * (a) Outputs may: (i) be inaccurate, misleading, incomplete, erroneous, or lack context; and (ii) contain inappropriate, unintended, and/or offensive elements;
-        * (b) you shall be solely responsible for preparing, selecting, and inputting appropriate Prompts to produce your desired Outputs, and reviewing the Outputs, and verifying their accuracy, appropriateness, reliability, and fitness for your specific use case;
-        * (c) you accept the sole risk of any misunderstandings, inaccuracies, and/or lack of context in the Outputs;
-        * (d) you agree that any Output is generated by you, at your request, and will not necessarily reflect our views, opinions, or beliefs;
-        * (e) you must not depend solely on the Outputs from our Services for any factual information or as a definitive source of truth; and
-        * (f) any and all Outputs:
-            
-            * (i) shall not constitute (nor be treated as), nor be a substitute for, any professional, medical, legal, reliable, or accurate advice or information;
-            * (ii) shall not be used as a basis for making any professional, medical, legal, business, or financial decisions;
-            * (iii) shall not be used for any purposes that could legally or substantially affect any person, such as making decisions related to credit, education, employment, housing, insurance, legal matters, medical issues, or other significant decisions, assessments, or judgments concerning any person; and
-            * (iv) are not intended for use in, or in association with, any regulated uses, including without limitation in any dangerous environments or in relation to any critical systems that may lead to serious bodily injury or death or cause environmental, property, or other damage.
-4. IV. User Feedback
-    
-    We appreciate feedback. If you provide us with any feedback, comments, suggestions, and/or responses to any surveys, or rate any Outputs (such as by using the thumbs up/thumbs down button next to Outputs) (“**User Feedback**”), by providing such User Feedback to us, you agree that:
-    
-    * (a) we may store your User Feedback, we shall own all right, title, and interest in and to such User Feedback, and we may use such User Feedback however we choose without any obligation or payment to you. You shall do, execute, or procure to be done and executed all such further acts, deeds, things, and documents as may be necessary to assign all rights, title, and interest in and to such User Feedback to us;
-    * (b) we have no obligation to review, consider, address, or act upon any User Feedback, or to return all or part of any User Feedback; and
-    * (c) you have provided such User Feedback provided on a non-confidential basis, and we are not under any obligation to keep the User Feedback confidential or to refrain from using or disclosing it in any way.
-5. V. Intellectual Property Rights
-    
-    * 1\. Save in respect of User Content, Alibaba and its affiliates are the sole owner or lawful licensee of all rights and interests (including Intellectual Property Rights) in the Services, including without limitation any documentation, software, images, videos, audio, text, models, databases, content and any other materials forming part of or used in connection with the Services. All rights not expressly granted to you are reserved by us. “ALIBABA”, “ALICLOUD”, “ALIYUN”, “QWEN”, “TONGYI” and related icons and logos are registered trademarks or trademarks or service marks of Alibaba Group Holding Limited in various jurisdictions and are protected under applicable copyright, trade mark and other proprietary rights laws. The unauthorized copying, modification, use or publication of these marks is strictly prohibited.
-        
-        Subject to your full and timely compliance with these Terms, we grant you a personal, limited, revocable, non-exclusive, and non-sublicensable licence to use our Intellectual Property Rights strictly to the extent necessary to allow you to access and/or use the Services in accordance with these Terms.
-        
-    * 2\. “**Intellectual Property Rights**” includes without limitation:
-        
-        * 2.1 all rights, title and interest in and to all intellectual property rights, including any and all copyrights, patents, trade marks, service marks, logos, get-up, trade names, internet domain names, rights in designs, rights in computer software, database rights, semi-conductor topography rights, utility models and rights in know-how, in each case whether registrable or not, and including any applications for registration, and all rights or forms of protection having equivalent or similar effect anywhere in the world, and across all platforms and mediums whether now known or in the future invented;
-        * 2.2 all rights under licenses, consents, orders, statutes or otherwise in relation to any of the rights referenced in sub-paragraph 2.1 above;
-        * 2.3 all rights of the same or similar effect or nature as or to those in sub-paragraphs 2.1 and 2.2 which now or in the future may subsist;
-        * 2.4 all rights to income, royalties, damages, claims and payments now or hereafter due or payable with respect thereto; and
-        * 2.5 all rights at law or in equity to sue for past or future infringements of any of the foregoing rights.
-6. VI. Personal Data Protection
-    
-    You agree that:
-    
-    * (a) it is a continuing condition of your access and/or use of the Services that you agree to our prevailing Privacy Policy, accessible at [https://chat.qwen.ai/legal-agreement/privacy-policy](https://chat.qwen.ai/legal-agreement/privacy-policy) or via such other means as we may specify from time to time.
-    * (b) your consents herein supplement and do not supersede nor replace, and are without prejudice to, cumulative and additional to, any other consents which you may have provided us and any other rights which we may have to collect, use, and/or disclose your personal data, with or without your consent, to the extent permitted under applicable law.
-    
-    You agree that any processing of personal data which you disclose or make available to us is for your purposes and on your behalf only, and you remain responsible for complying with all applicable data protection requirements in relation to such personal data. Without limiting the generality of the foregoing, you represent, warrant, and undertake (at your sole cost and expense) that:
-    
-    * (a) you have obtained all necessary rights and consents in relation to the personal data, information or other material you upload, provide, store or share via the Services, including without limitation express consent from any applicable individuals to disclose and transfer such personal data, information, or other material to us:
-        
-        * (i) for the purposes of using these services, including without limitation as may be described or contemplated herein; and
-        * (ii) for the purposes referred to in our Privacy Policy; and
-    * (b) you shall provide all necessary notices to, and obtain any necessary consents from relevant third parties (such as any individuals) for the collection, use, processing, disclosure, and storage of the personal data (including without limitation by us and our affiliates).
-7. VII. Disclaimer of warranties
-    
-    TO THE MAXIMUM EXTENT PERMITTED UNDER APPLICABLE LAW:
-    
-    * (a) OUR SERVICES ARE PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS ONLY;
-    * (b) WE AND OUR AFFILIATES AND LICENSORS MAKE NO GUARANTEES, REPRESENTATIONS, WARRANTIES, OR UNDERTAKINGS (EXPRESS, IMPLIED, STATUTORY OR OTHERWISE) WITH RESPECT TO THE SERVICES (INCLUDING WITHOUT LIMITATION ANY OUTPUTS), AND DISCLAIM ALL GUARANTEES, REPRESENTATIONS, WARRANTIES, AND UNDERTAKINGS IN CONNECTION WITH THE SAME, INCLUDING, BUT NOT LIMITED TO, WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, SATISFACTORY QUALITY, NON-INFRINGEMENT, RELIABILITY, UNBIASEDNESS, CONSISTENCY, INTEROPERABILITY, COMPLIANCE WITH DESCRIPTION OR OTHER REQUIREMENTS, SPECIFICATIONS, PARAMETERS, OR CRITERIA, COMPLIANCE WITH APPLICABLE LAW AND THIRD PARTY RIGHTS (INCLUDING WITHOUT LIMITATION DATA PROTECTION AND EXPORT LAWS AND INTELLECTUAL PROPERTY RIGHTS), AND QUIET ENJOYMENT, FREEDOM FROM ANY MALICIOUS, ERRONEOUS, MANIPULATED, INAPPROPRIATE, POISONED, OR HARMFUL CODE OR DATA, AND ANY WARRANTIES ARISING OUT OF ANY COURSE OF DEALING OR TRADE USAGE;
-    * (c) WE DO NOT WARRANT THAT THE SERVICES WILL BE UNINTERRUPTED, ACCURATE OR ERROR FREE, OR THAT ANY CONTENT WILL BE SECURE OR NOT LOST OR ALTERED; AND
-    * (d) YOU ACCEPT AND AGREE THAT ANY USE OF OUTPUTS FROM OUR SERVICE IS AT YOUR SOLE RISK AND YOU WILL NOT RELY ON OUTPUT AS A SOLE SOURCE OF TRUTH OR FACTUAL INFORMATION, OR AS A SUBSTITUTE FOR PROFESSIONAL ADVICE.
-8. VIII. Liability
-    
-    * 1\. OUR SERVICES ARE PROVIDED “AS IS.” EXCEPT TO THE EXTENT PROHIBITED BY LAW, WE AND OUR AFFILIATES AND LICENSORS MAKE NO WARRANTIES (EXPRESS, IMPLIED, STATUTORY OR OTHERWISE) WITH RESPECT TO THE SERVICES, AND DISCLAIM ALL WARRANTIES INCLUDING, BUT NOT LIMITED TO, WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, SATISFACTORY QUALITY, NON-INFRINGEMENT, AND QUIET ENJOYMENT, AND ANY WARRANTIES ARISING OUT OF ANY COURSE OF DEALING OR TRADE USAGE. WE DO NOT WARRANT THAT THE SERVICES WILL BE UNINTERRUPTED, ACCURATE OR ERROR FREE, OR THAT ANY CONTENT WILL BE SECURE OR NOT LOST OR ALTERED.
-    * 2\. YOU ACCEPT AND AGREE THAT ANY USE OF OUTPUTS FROM OUR SERVICE IS AT YOUR SOLE RISK AND YOU WILL NOT RELY ON OUTPUT AS A SOLE SOURCE OF TRUTH OR FACTUAL INFORMATION, OR AS A SUBSTITUTE FOR PROFESSIONAL ADVICE.
-9. VIII. Liability
-    
-    * 1\. YOU HEREBY IRREVOCABLY AGREE TO INDEMNIFY AND HOLD ALIBABA, ITS AFFILIATES, AND EACH OF THEIR RESPECTIVE DIRECTORS, OFFICERS AND EMPLOYEES HARMLESS FROM AND AGAINST ANY AND ALL LOSSES, CLAIMS, LIABILITIES WHICH MAY ARISE FROM YOUR ACCESS TO OR USE OF THE SERVICES (INCLUDING BUT NOT LIMITED TO THE DISPLAY OF YOUR INFORMATION ON THE SERVICE PLATFORM, THE SUBMISSION OF UNLAWFUL USER CONTENT TO THE SERVICE OR THE RELEVANT ANCILLARY FEATURES OF ANY SERVICES, AND ETC.) OR FROM YOUR BREACH OF ANY OF THE TERMS, INCLUDING WITHOUT LIMITATION:
-        
-        * (a) ANY USER CONTENT OR INFORMATION, DATA, OR OTHER MATERIAL WHICH YOU PROVIDED OR MADE ACCESSIBLE TO US THAT WAS OR LATER BECAME FALSE, MISLEADING OR INCOMPLETE;
-        * (b) ANY USER CONTENT (INCLUDING WITHOUT LIMITATION ANY DEFAMATORY, OFFENSIVE OR ILLICIT MATERIAL) WHICH YOU SUBMITTED OR MADE AVAILABLE TO US;
-        * (c) ANY BREACH OF APPLICABLE LAW OR THIRD PARTY RIGHTS, INCLUDING WITHOUT LIMITATION ANY ACT OR OMISSION BY YOU WHICH CAUSES US OR OUR AFFILIATES, OR ANY OF OUR RESPECTIVE DIRECTORS, OFFICERS, OR EMPLOYEES TO BE IN BREACH OF THE SAME; OR
-        * (d) ANY ACT OR OMISSION BY YOU, AND ANY NEGLIGENCE, DEFAULT, AND/OR MISCONDUCT ON YOUR PART.
-        
-        ALIBABA RESERVES THE RIGHT TO ASSUME THE EXCLUSIVE DEFENSE AND CONTROL OF ANY MATTER OTHERWISE SUBJECT TO INDEMNIFICATION BY YOU, IN WHICH EVENT YOU SHALL COOPERATE WITH ALIBABA IN ASSERTING ANY AVAILABLE DEFENSES AND INDEMNIFY AND HOLD ALIBABA HARMLESS AGAINST THE REASONABLE LEGAL FEES INCURRED BY ALIBABA IN THAT REGARD.
-        
-        TO THE MAXIMUM EXTENT PERMITTED UNDER APPLICABLE LAW, ALIBABA SHALL NOT BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, PUNITIVE, INCIDENTAL OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER (INCLUDING BUT NOT LIMITED TO DAMAGES FOR LOSS OF PROFITS OR SAVINGS, BUSINESS INTERRUPTION, LOSS OF INFORMATION), WHETHER IN CONTRACT, NEGLIGENCE, TORT, EQUITY OR OTHERWISE OR ANY OTHER DAMAGES, INCLUDING WITHOUT LIMITATION RESULTING FROM ANY OF THE FOLLOWING:
-        
-        * 1.1 YOUR USE OR INABILITY TO USE THE SERVICES; ANY DEFECT IN DATA, INFORMATION OR SERVICES OBTAINED FROM YOU OR ANY OTHER THIRD PARTY THROUGH THE SERVICES;
-        * 1.2 YOUR VIOLATION OF ANY THIRD-PARTY RIGHTS, OR CLAIMS AGAINST YOU BY ANY PARTY THAT THEY ARE ENTITLED TO DEFENSE OR INDEMNIFICATION IN RELATION TO ASSERTIONS OF RIGHTS, DEMANDS OR CLAIMS BY ANY THIRD-PARTY CLAIMANTS;
-        * 1.3 UNAUTHORIZED ACCESS BY THIRD PARTIES TO YOUR DATA OR PRIVATE INFORMATION;
-        * 1.4 YOUR STATEMENTS OR CONDUCT; OR
-        * 1.5 ANY MATTERS RELATING TO SERVICES HOWEVER ARISING, INCLUDING NEGLIGENCE.
-    * 2\. WITHOUT PREJUDICE TO THE FOREGOING, THE AGGREGATE LIABILITY OF ALIBABA, ITS AFFILIATES, AND EACH OF THEIR RESPECTIVE EMPLOYEES, AGENTS, REPRESENTATIVES OR ANYONE ACTING ON THEIR BEHALF WITH RESPECT TO YOU FOR ANY AND ALL CLAIMS ARISING FROM OR IN CONNECTION WITH THE SERVICES OR ANY USE OR INABILITY TO USE THE SAME DURING ANY CALENDAR YEAR SHALL BE LIMITED TO, IN AGGREGATE, THE GREATER OF: (A) THE AMOUNT OF FEES YOU HAVE PAID TO ALIBABA OR ITS AFFILIATES FOR THE SERVICES DURING THE CALENDAR YEAR; (B) USD100. THE PRECEDING SHALL NOT PRECLUDE ANY REQUIREMENT FOR YOU TO PROVE ACTUAL DAMAGES. ALL CLAIMS AGAINST ALIBABA IN CONNECTION WITH THESE TERMS OR ANY MATTER REFERENCED HEREIN MUST BE FILED WITHIN ONE (1) YEAR FROM THE DATE THE CAUSE OF ACTION AROSE.
-    * 3\. THE LIMITATIONS AND EXCLUSIONS OF LIABILITY TO YOU UNDER THE TERMS SHALL APPLY TO THE MAXIMUM EXTENT PERMITTED BY LAW AND SHALL APPLY WHETHER OR NOT ALIBABA HAS BEEN ADVISED OF OR SHOULD HAVE BEEN AWARE OF THE POSSIBILITY OF ANY SUCH LOSSES ARISING.
-10. IX. Force Majeure
-    
-    Unless otherwise provided in the terms and conditions of the relevant Services, under no circumstances shall Alibaba be held liable for any delay, failure, interruption, or disruption in the Services or in the performance of our obligations under these Terms resulting directly or indirectly from acts of nature, forces or causes beyond our reasonable control or which render the performance of such obligation impossible or impractical, including without limitation, Internet failures, computer, computer viruses, cyber-attacks, telecommunications or any other equipment failures, electrical power failures, strikes, labour disputes, riots, insurrections, civil disturbances, shortages of labour or materials, fires, flood, storms, explosions, acts of God, war, governmental actions, orders of domestic or foreign courts or tribunals or non-performance of third parties.
-    
-11. X. Notice and Procedure for Making Claims of Copyright Infringement
-    
-    * 1\. If you believe that your work has been copied in a way that constitutes copyright infringement, you may provide written notice to Alibaba in the form prescribed by and contain the information required under the Copyright Act 2021 of Singapore, to be submitted to our designated representative, as follows:
-        
-        Name: Alibaba Cloud (Singapore) Private Limited
-        
-        Address: 26th Floor, Tower One, Times Square, 1 Matheson Street, Causeway Bay, Hong Kong
-        
-        Email: ipr-QwenChat-intl@service.aliyun.com
-        
-        Attention: Qwen Compliance Team
-        
-    * 2\. Alibaba will only process notices in the English language that comply with the requirements under the Copyright Act 2021 of Singapore, other applicable laws and these Terms. Any notices that do not comply with the above may not be processed.
-    * 3\. We will duly consider all notices submitted in accordance with the requirements above. You agree that you shall not take any legal action or exercise any legal remedy you may have against us in respect of any infringing material, unless you have first given us notice in accordance with the requirements above, and a reasonable and sufficient opportunity to remove the infringing material following your notice to us. Where we remove the infringing material in response to your notice, you agree not to exercise and you hereby waive, any right of action against us under applicable law which you may have in respect of any infringing material appearing on our Services prior to such removal by us.
-        
-        You agree and acknowledge that we have no control and are not responsible or liable for any content or material on third party platforms or services.
-        
-12. XI. General
-    
-    * 1\. The Terms constitute the entire agreement, arrangement, and understanding between you and Alibaba relating to the Services and any other subject matter of these Terms, superseding any prior written or oral agreements in relation to the same.
-    * 2\. We are continuously working to develop and improve our Services. We may update these Terms or our Services (or any part thereof) accordingly from time to time. For example, we may make changes to these Terms or the Services due to:
-        
-        * 2.1 Changes to the law or regulatory requirements;
-        * 2.2 Security or safety reasons;
-        * 2.3 Circumstances beyond our reasonable control;
-        * 2.4 Changes we make in the usual course of developing our Services; or
-        * 2.5 To adapt to new technologies.
-        
-        We may notify you of changes to our Terms by updating the Terms on our website, via email to you, and/or through any other means that we believe to be appropriate.
-        
-        All other changes to these Terms will be effective as soon as these Terms are updated on our website. If you do not agree to the changes, you must immediately stop accessing and using our Services, and must immediately instruct us in writing to terminate your account. If you continue to access and/or use the Services after such notification, you shall be deemed to have agreed to updated Terms.
-        
-    * 3\. You and Alibaba are independent contractors, and no agency, partnership, joint venture, employee-employer or franchiser-franchisee relationship is intended or created by this Agreement.
-    * 4\. We may decide to discontinue our Services without advance notice.
-    * 5\. The illegality, invalidity or unenforceability of any provision of these Terms under the law of any jurisdiction shall not affect its legality, validity or enforceability under the law of any other jurisdiction nor the legality, validity or enforceability of any other provision. The provisions of these Terms are severable, and if any provision, or any portion thereof, is determined by a competent court or tribunal to be illegal, invalid or unenforceable for any reason, any remaining portion of that provision, and all other provisions of these Terms, shall remain legal, valid, and enforceable to the fullest extent permitted by applicable law in order to give effect to the parties' intentions.
-    * 6\. Alibaba’s omission or delay in enforcing any or part of our rights in relation to these Terms shall not operate as a waiver thereof. Alibaba’s omission or delay in acting with respect to any breach in relation to these Terms will not waive that right nor waive Alibaba’s right to act with respect with subsequent or similar breaches. Unless any right or remedy of ours is expressed to be an exclusive right or remedy, all of our rights and remedies under these Terms shall be without prejudice to our other rights and remedies at law and/or in equity.
-    * 7\. You shall not delegate, assign, sub-license or sub-contract any of the rights and/or obligations under these Terms to any third party without our prior written consent.
-    * 8\. You shall do and execute or procure to be done and executed all such further acts, deeds, things and documents as may be necessary to give effect to the terms of this Agreement.
-    * 9\. Save for Alibaba and its affiliates, a person who is not a party to this Agreement has no right under the Contracts (Rights of Third Parties) Act 2001 (or other analogous rights of third parties arising under any law, regardless whether under judicial or statutory law, or under any treaty that exist or that may come to exist anywhere in the world) to enforce any aspect of these Terms.
-13. XII. Governing Law and Dispute Resolution
-    
-    The Terms and any dispute, action, or claim arising out of or in connection with it, its subject matter, and/or its formation (including tortious or non-contractual disputes, actions, or claims) shall be governed by the laws of Singapore. You hereby irrevocably submit to the exclusive jurisdiction of the courts of Singapore.
-    
-14. XIII. How to Contact Us
-    
-    If you have any questions or comments about the content of this Agreement, you may contact us by \[sending an email to DPO\_qwenlm-intl@service.alibaba.com\].
+Our Privacy Policy explains how we collect and use personal information. Although the Policy does not form part of this Agreement, it is an important document that you should read.
+
+### I. Account Registration, Access, and Management
+
+1.  **Minimum age requirement.** You must be at least 18 years old or meet the minimum age required to consent to using this Service in your location, whichever is **greater**.
+2.  **Registration.** You must provide accurate and complete information when registering an account and using our Service. You shall not share your account credentials or make your account available to others, and you shall be responsible for all activities that occur under your account. If you create an account or use the Services on behalf of another person or entity, you must have legal authority to accept this Agreement on their behalf.
+3.  **Log in through Third-Party Services.** If you choose to log in to our Service using a third-party service such as Google and Apple, you grant us permission to access, use, and store your information from the Service, which may include login credentials and/or access tokens for the service, as permitted by the service.
+4.  **Service availability.** The Services are for private and non-commercial use only. We do not guarantee that the Services are available, or will continue to be available, in any particular jurisdiction. The functions or features of the Services may also vary among jurisdictions.
+5.  **Account deletion.** An account deletion feature is provided for you. You may request the deletion of your account through the online deletion procedures offered by Qwen.
+
+### II. Service Usage Rules
+
+1.  **What you may do.** Subject to your compliance with this Agreement, you may access and use our Services. When using the Service, you must comply with all applicable laws, our Use Policy, and any documents, guidelines, or policies we provide to you on our website or through other means.
+2.  **What you may not do.** You shall not use our Service for any illegal, harmful, or abusive activities, including but not limited to:
+
+*   Attempting to reverse engineer, decompile, or seek the source code or underlying components of our Service (including our algorithms or systems), or assisting others in doing so (unless such restrictions are prohibited by applicable law).
+*   Alter or impair the integrity of the Services we provide. Interfere in any way with the display of the source pages of the Services we provide, including by obstruction, insertion, or pop-ups. Circumvent any rate limit or access restriction, or any safeguards or security mitigations we implement for the Services.
+*   Interfering with or attempting to interfere with any user's or any other party's access to the Service.
+*   Modifying, copying, leasing, selling, distributing, or manipulating our Service; using bots to access the Service.
+*   Extracting data or outputting content through automated or programmatic means.
+*   Attempting to probe, scan, test vulnerabilities in our Service systems or networks, or otherwise engaging in activities that compromise network security.
+*   Using the Service and content generated by the Service to develop products and models that compete with Qwen products and services, including developing or training any artificial intelligence or machine learning algorithms or models.
+*   Using our Service in a manner that infringes upon, misappropriates, or violates the rights of any person, such as violating copyright, trademark, or other intellectual property laws; infringing upon others' rights to privacy or portrait/reputation; or engaging in sexualization or exploitation involving children.
+*   Misleading others or lacking transparency in the use of AI, such as falsely representing AI-generated output as human-generated.
+*   Using output involving an individual, without human review, in decision-making scenarios that may have legal or material impacts on such an individual, such as decisions regarding credit, education, employment, housing, insurance, legal matters, and healthcare.
+*   Using the Service to provide advice that shall be rendered by professionals (such as lawyers or doctors) without the corresponding professional qualifications or service credentials.
+
+3.  **Use Policy.** You must also comply with the Use Policy when using the Services. This policy explains how you should use our Service and products.
+4.  **Third-Party Services and Software.** Our Service may include or integrate third-party software, products, or services, which are governed by their own terms, and for which we assume no liability. Our software may include open-source software governed by its own licenses.
+
+### III. Scope and Grant of Software License
+
+1.  **Scope of Software**
+    1.  **Licensed software. We grant you a personal, non-transferable, and non-exclusive license for software, such as applications for Qwen Products.** In order to improve user experience and enhance Service offerings, we will continuously strive to develop new Services and periodically provide you with software updates (which may take the form of software replacement, modification, feature enhancement, version upgrades, etc.).
+    2.  **Reservation of Rights.** All other rights not expressly granted under this Agreement are reserved by us, and you must obtain our prior written permission to exercise any of these rights. Our failure to exercise any of the foregoing rights does not constitute a waiver of that right.
+2.  **Uninstallation of Software**
+
+If you no longer need to use Qwen products or need to install a new version of the software, you can uninstall it yourself. If you are willing to help us improve our product and Service, we would greatly appreciate your feedback on the reasons for uninstalling the software.
+
+### IV. Contents, Intellectual Property, and Other Rights
+
+1.  The intellectual property rights in the content provided by the Company through the Services, including but not limited to software, technology, programs, web pages, text, photographs, images, audio, video, graphics, layout designs, and electronic documents, belong to the Company. The copyrights, trademark rights, patent rights, trade secrets, and other intellectual property rights in the software on which Qwen relies to provide the Services belong to the Company. Without the Company's permission, no person may use or transfer any content in Qwen Products and related Services without authorization, including but not limited to monitoring, copying, distributing, displaying, mirroring, uploading, or downloading such content through any bots, spiders, or other programs or devices.
+2.  You may provide input to this Service (“Input”) and receive output generated based on the input (“Output”); the input and output are collectively referred to as **“Content”**. You represent and warrant that all Inputs, including but not limited to text, images, documents, code repositories, and the code, scripts, configuration files, and other content therein that you input when using the Services, are either originated by you or lawfully authorized by the rights holder, including any sublicenses and authorization that cover processing through the Services; do not infringe any person's intellectual property rights, portrait rights, reputation rights, name rights, privacy rights, personal information rights, trade secrets, or other lawful rights and interests; and do not contain sensitive data such as keys or access credentials.
+3.  **The intellectual property rights and/or related rights and interests in content you input through the Services belong to you or the original rights holder. With respect to “Output,” as between you and the Company, we assign to you any rights, title, and interest, if any, in the content output by the Services.**
+4.  **Similarity of content.** Due to the nature of artificial intelligence, output content may not be unique, and different users may receive similar outputs from our Service. Your rights in Output do not extend to the rights of others.
+5.  **Our use of content.** We may use content to provide, maintain, and improve the Services and to develop other products and Services, including to train models.
+6.  **Opt-Out.** You may opt out of model training by notifying us at privacy@qwen.com. After you opt out, we will no longer use your content for model training, but feedback you provide regarding content will still be used for model training.
+7.  Under no circumstances shall you use, without authorization, any of the Company's trademarks, service marks, trade names, domain names, website names, or other distinctive brand features (collectively referred to as “Marks”), including “Qwen” and “Alibaba”. Without the Company's prior written consent, you may not display or use the foregoing marks referred to in this Agreement, whether separately or in combination, or otherwise process such marks.
+8.  **Feedback.** We welcome user feedback, including comments and suggestions for improvement and evaluations of Output generated for particular inputs, such as ratings through thumbs-up or thumbs-down actions (collectively, “Feedback” below). If you provide Feedback on particular Output, we will retain the corresponding conversation content and store it as part of the Feedback you provide. You are under no obligation to provide us with Feedback; however, if you choose to provide Feedback, you agree that we may use it in any manner we choose, without any obligation or payment to you.
+
+### V. Limitations of AI
+
+1.  **Qwen Products and their Services are a new technology. Such technology is still continuously improving, and, like many popular artificial intelligence systems on the market, Qwen's outputs are inherently unpredictable. Its outputs may include content not specified in the input while excluding content that was specified, and may occasionally produce inaccurate, inappropriate, or offensive information. Such information does not reflect the views of the Company. Although we have made every effort, due to the objective limitations of the current stage of scientific and technological development, we cannot guarantee the authenticity, accuracy, or reliability of Qwen Output. Please exercise your own judgment and carefully review and verify any information you consider important.**
+2.  We have equipped Qwen with the ability to conduct real-time Internet searches to obtain more current and accurate information, reducing the risk of hallucinations resulting from reliance solely on the model's static training data. **Specifically, when you use Qwen for conversations, if we identify that you intend to conduct an Internet search or you actively select the Internet search function, the Services will automatically search for information from publicly available third-party sources without manual retrieval, so that the model can obtain and learn more information and respond to your input prompts. Qwen will display reference sources and related content on the response page. Please note that the public information displayed in the reference sources, such as web pages, is created by third parties, and the response content is an automated, intelligent integration by a large artificial intelligence model of content from public sources based on cross-domain knowledge and natural language understanding capabilities. This does not mean that the Company endorses the information, response content, or positions in the public sources. Please also note that responses may still contain errors even when reference sources are identified.**
+3.  **You should not treat the output of the Service as the sole source of truth or factual information, nor should you treat such output as a substitute for professional advice. You are responsible for evaluating the accuracy and suitability of the output, including conducting human review and oversight, before using or sharing it.**
+
+### VI. Subscriptions, Plans, and Fees
+
+1.  **Payment Terms. Qwen** offers multiple payment methods, which may vary depending on the paid service, your device and/or operating system, your geographic location, or other factors. To the extent available (Qwen may offer various payment methods from time to time), these payment methods may include using the “in-app payment” functionality provided by Google or Apple, or making web payments through Qwen’s third-party payment processor, Stripe (http://www.stripe.com/, hereinafter **“Stripe”**). When making a payment, you expressly agree to: (1) pay the listed price for paid subscription services, as well as any additional amounts related to applicable taxes, credit card processing fees, bank fees, foreign transaction fees, foreign exchange fees, and exchange rate fluctuations; and (2) comply with any applicable terms of service, privacy policies, or other legal agreements or restrictions imposed by Google, Apple, or Stripe, as Qwen's third-party payment processors, in connection with your use of a particular payment method. For example, if you choose to pay through Apple's in-app purchase feature, you agree to comply with any applicable terms, requirements, and/or restrictions imposed by Apple. Any personal data you provide when using paid subscription services, including but not limited to payment-related data, will be processed in accordance with the Qwen Privacy Policy. Qwen may share your payment information with payment service providers to process payments; prevent, detect, and investigate fraud or other prohibited activities; facilitate dispute resolution, such as chargebacks or refunds; and for other purposes related to accepting credit cards and debit cards. You are responsible for ensuring that your bank, credit card, debit card, and/or other payment information remains current, complete, and accurate at all times. If you pay for paid subscription services, we may receive information about your transaction, such as when it occurred, the subscription's scheduled expiration or automatic renewal time, the platform on which you made the purchase, and other information. Qwen is not responsible for any errors or delays caused by payment processors, the Apple App Store or Google Play Store, your bank, credit card company, and/or any payment network.
+2.  **Plans and Allowances.** This service offers subscription plans in different tiers **(“plans”)**, with each plan providing different features and benefits, as well as a usage allowance for each subscription period **(“allowance”)**. The specific details are subject to the information displayed on the page at the time of purchase and the in-app description. We may periodically adjust the features, allowances, or other benefits included in each plan and do not guarantee that any particular feature or allowance will continue to be offered in the same form. Unless otherwise stated, allowances for the current period reset at the end of the subscription period, and unused portions do not carry over to the next period.
+3.  **Subscription term and automatic renewal.** Subscriptions take effect for the period you select, such as monthly or annually, and your payment method will be automatically charged on each scheduled recurring billing date until you cancel your subscription. When the current subscription term expires, your subscription will automatically renew for another period of the same duration as the original term and will continue to be billed until you cancel.
+4.  **Cancellation at Any Time.** If you subscribe through the website, you may manage your subscription through the Subscription Management page in your account settings or contact our customer service at feedback@qwen.com. If you subscribe through an app distributor, such as the Apple App Store or Google Play, you must cancel on that distributor's platform in accordance with its rules.
+
+To avoid renewal charges and billing for the next renewal period, you must cancel your subscription at least 24 hours before the last day of the initial subscription term or any renewal term.
+
+If you cancel your subscription, fees already paid are nonrefundable, but you may continue to access the Services until the end of the subscription term for which you previously paid.
+
+5.  **Upgrades or Downgrades.** On iOS, if you upgrade from your previously subscribed platform, namely iOS, to a higher-priced tier, you will receive a prorated refund for the remaining period of your previous subscription. If you downgrade to another tier, your subscription and associated features will remain available until the end of the current billing period, after which they will switch to the new subscription tier. When you downgrade, you will not receive a refund for any portion of your previous subscription unless otherwise required by law. When you downgrade, you will be charged at the new tier's price starting at the end of the current billing period.
+
+When subscribing to this App through the Google Play Store on Android, if you upgrade your current subscription to a higher-priced plan, the new plan will generally take effect immediately after the purchase is completed. Google Play will calculate the unused remaining value of your current plan in accordance with its billing rules and apply it to offset the cost of the new plan or adjust the next billing date. If you downgrade to a lower-priced plan, the new plan will generally take effect at the start of the next billing period. Until then, you may continue to use the benefits of your current plan. The effective date, amount charged, treatment of remaining value, and next billing date are subject to the Google Play purchase confirmation page and order records.
+
+On the web, if you upgrade from your previously subscribed platform, namely the web, to a higher-priced tier, a credit for the corresponding remaining benefits of your previous subscription will be added to your account and automatically applied to future payments, and your new subscription will begin immediately. If you downgrade to a lower-priced plan, the new plan will generally take effect at the start of the next billing period. Until then, you may continue to use the benefits of your current plan.
+
+6.  **Fee Adjustments.** We may periodically adjust the fees applicable to your subscription due to changes in the costs of operations, maintenance, or technology provision; business considerations; fees charged by third parties; or changes in statutory fees. However, we will not adjust those fees during your current initial subscription term or renewal period. If the adjustment increases the fees payable by you, we will provide reasonable advance notice, for example through notifications in Qwen Products or an email sent to the email address associated with your account. For subscription services, price changes will take effect at the beginning of the next subscription period after the price change date. If you do not agree to the increased fees, you have the right to reject the change by canceling your subscription before the price change takes effect, as described in the “Cancel your subscription at any time” section above. If you do not cancel within that period, you will be deemed to agree to pay the increased fees.
+7.  **Refunds and Statutory Rights.** Because the Services take effect immediately after payment, all fees paid are nonrefundable, and you agree to waive any such right to a refund to the extent permitted by applicable law. Please carefully review the plan, period, and pricing information before confirming your order.
+
+If mandatory laws in your jurisdiction, meaning legal provisions that cannot be excluded or limited by agreement, grant you a right of withdrawal, a cooling-off period, right to a refund, or other consumer protection rights not expressly set out in this Agreement:
+
+1.  Such statutory rights are not affected by this Agreement and continue to apply as required by law; to the extent this Agreement is inconsistent with such mandatory legal provisions, those mandatory legal provisions prevail, and the remaining provisions remain effective;
+2.  If you have actually used the Services before exercising the above rights, we will provide you with a prorated refund of the amount you paid based on the remaining subscription term or benefits under a credit plan, as applicable.
+3.  Where you are entitled to a refund by law:
+
+*   If you purchased through the website, we will issue the refund without undue delay and, within 14 days of receiving your notice, return it through your original payment method at no cost to you. If you believe that the laws of your jurisdiction grant you such rights and wish to exercise them, please complete the refund request form below and send it to feedback@qwen.com to make a clear declaration to us. In the body of the email, state your location and the basis for your claim, and we will verify and process it in accordance with applicable law.
+
+**Cancellation/refund request form**
+
+(Complete and submit this form only if you wish to cancel your order/request a refund)
+
+To: Nth Power Global Tech Singapore Pte. Ltd.
+
+Address: 51 Bras Basah Road, #03-06 Lazada One, Singapore 189554
+
+Email: feedback@qwen.com
+
+I/We \[\*\] hereby give notice that I/we cancel my/our purchase order for the following goods,
+
+Order date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Order number: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Email Address for Qwen Account Registration: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Service purchased: Paid subscription services
+
+User name: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+User contact address/email: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+User signature (required only when this form is submitted in paper form or as an email attachment): \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+\* Please delete any portions that do not apply based on the actual circumstances.
+
+Note: This application form should be added as an email attachment.
+
+*   If you purchased a paid subscription through an in-app purchase from Apple or Google and wish to exercise your right of withdrawal in accordance with Apple’s or Google’s refund policy, you must notify Apple or Google directly, as applicable. All such refunds are handled separately by Apple or Google (and not Qwen) and are subject to the refund policies of Apple or Google.
+
+### VII. Termination, Suspension, and Discontinuation
+
+1.  **Termination.** You may freely stop using our Services and close your account at any time. We reserve the right to suspend or terminate your access to the Service, or delete your account, without prior notice, if we determine at our sole discretion that any of the following has occurred:
+
+*   You have violated this Agreement or our “Use Policy”.
+*   We must do this in order to comply with legal requirements.
+*   Your use of the Service may pose risks or cause harm to Qwen, our users, or any other person.
+
+2.  **Appeals.** If you believe your account was suspended or terminated in error, you may submit an appeal by contacting feedback@qwen.com.
+3.  **Service Suspension.** We may decide to suspend the provision of the Services. In the event of such discontinuation, we will provide you with notice.
+
+### VIII. Warranty Disclaimer
+
+1.  To the maximum extent permitted by law, the Services are provided on an “as is” and “as available” basis, and your use of the Services is at your own risk. Except where prohibited by law, we, our affiliates, and licensors make no warranties of any kind regarding the Services, whether express, implied, statutory, or otherwise, and expressly disclaim all warranties, including, without limitation, implied warranties of merchantability, fitness for a particular purpose, satisfactory quality, and non-infringement; neither we nor our officers, directors, employees, or agents warrant that the functions or features of the Services will be uninterrupted, accurate, error-free, or completely secure, or that any defects will be corrected or that content will not be lost or altered. You understand and agree that artificial intelligence and machine learning are probabilistic, and their output may not accurately reflect real people, places, or facts and may sometimes provide incomplete, inaccurate, or offensive information. Accordingly, you accept that the risks of using output from the Services, including any content, materials, or output, are borne solely by you, and you agree not to rely on output as the sole source of truth or factual information or as a substitute for professional advice, including legal, medical, or financial advice.
+2.  **Non-binding nature of output.** You understand and agree that any output generated by the Services, particularly information that appears to constitute an offer, promise, warranty, or gift (for example, a promise to provide a prize, give a gift, grant a reward, provide a specific service, or complete a transaction), is automatically generated by algorithmic models without human intervention and may be fabricated or inaccurate. Such content does not represent the Company's actual intent and does not constitute any form of legally binding offer or promise to you or any third party. The Company will not honor any of the foregoing non-genuine promises automatically generated by the Services. We understand that this may cause you inconvenience, but please understand that we cannot be responsible for any issues arising from reliance on such unofficial information.
+3.  The disclaimer of warranties under this Agreement does not affect any rights or protections you are entitled to under mandatory laws in your jurisdiction that cannot be excluded or limited by agreement. To the extent that this Agreement is inconsistent with such mandatory legal provisions, such mandatory legal provisions shall prevail, and the remaining provisions shall continue in effect.
+
+### IX. Limitation of Liability
+
+1.  To the fullest extent permitted by law, we, our affiliates, and licensors are not liable for any indirect, incidental, special, consequential, exemplary, or punitive damages arising from the use of or inability to use the Service or any part thereof, including but not limited to damages for loss of profits, goodwill, use rights, data, or other intangible losses, even if the Service provider has been informed of the possibility of such damages. Under this Agreement, the total cumulative amount of damages for which we are liable to you shall in no event exceed the greater of: the amount, if any, you have paid us under this Agreement, or one hundred U.S. dollars (US$100.00).
+2.  All limitations in this section apply only to the maximum extent permitted by applicable law. Since the laws of certain jurisdictions do not allow the exclusion of certain warranties or the limitation of specific damages, if the laws of your place of residence grant you additional statutory rights, our liability under this Agreement is limited only to the maximum extent permitted by such laws.
+
+### X. Indemnification
+
+To the fullest extent permitted by law, you agree to defend, indemnify, and hold harmless us, our parent company, subsidiaries, affiliates, and our employees from and against any third-party claims, losses, liabilities, costs, and expenses (including but not limited to reasonable attorneys' fees) arising out of or related to: (i) your use of the Service and output content; (ii) your input content or any materials you provide to us; (iii) your breach of this Agreement or applicable laws; or (iv) any activities attributable to your account.
+
+### XI. Governing Law and Dispute Resolution
+
+Unless otherwise expressly agreed in the “Supplemental Terms for Specific Regions” below, these terms apply to your use of the Service.
+
+1.  **General Rules**
+2.  **Applicable law.** This Agreement and its subject matter, formation (conclusion), interpretation, and performance shall be governed by **Singapore law** (excluding its conflict of laws rules).
+3.  **Amicable Consultation.** Any dispute arising out of this Agreement or relating to this Agreement, including any question concerning the existence, validity, or termination of this Agreement, shall first be resolved by the parties through amicable consultation. The negotiation period shall be **thirty (30) days** from the date on which one party sends the other party a dispute notice through the customer service channels we have made available, such as in-app customer service or email.
+4.  **Default Dispute Resolution (Singapore Arbitration)** Unless otherwise provided in the “Supplemental Terms for Specific Regions”, if the dispute remains unresolved upon expiry of the negotiation period, it shall be submitted to and finally **resolved by arbitration at the Singapore International Arbitration Centre (SIAC) in accordance with its arbitration rules in effect at the time; such rules are deemed incorporated into this Agreement by reference.****  
+    The seat of arbitration shall be Singapore**; the arbitral tribunal shall consist of **one (1) arbitrator**; the language of arbitration shall be **English**. The arbitral award shall be final and binding on both parties.
+5.  **Mandatory Consumer Rights Reservation**  
+    Notwithstanding anything to the contrary in this Agreement, this Agreement does not affect any rights or remedies you may have under the **mandatory consumer protection laws** applicable in your habitual residence or where you use the Service. If any provision of this Agreement conflicts with such mandatory provisions, the mandatory provisions will prevail to the extent of the conflict, and this Agreement will be adjusted to the minimum extent necessary to ensure enforceability.  
+    If applicable law grants consumers a right to choose a dispute resolution method, a right of withdrawal, or other statutory rights (for example, the option to seek relief from a court or competent authority in their place of residence, or to withdraw from a pre-agreed arbitration arrangement), you may exercise such rights in accordance with the law, and this Agreement does not limit such rights to the extent of any conflict.  
+    In addition, this Agreement does not limit your right to file complaints or reports with competent authorities or seek administrative remedies in accordance with the law. For example:
+
+Consumers residing in Indonesia may submit complaints to the Ministry of Trade: https://www.lapor.go.id/instansi/kementerian-perdagangan.
+
+Directorate General of Consumer Protection and Trade Compliance (Direktorat Jenderal Perlindungan Konsumen dan Tertib Niaga)
+
+Ministry of Trade of the Republic of Indonesia (Kementerian Perdagangan Republik Indonesia) WhatsApp: 0853 1111 1010
+
+1.  **Supplementary Terms for Specific Regions**
+
+These terms apply when you are located in or ordinarily reside in the following countries/regions during your use of this Service; in the event of any conflict with the “General Rules”, these supplementary terms shall prevail.
+
+**Mexico**  
+If you use the Services in Mexico: This Agreement and its subject matter, formation, interpretation, and performance are governed by **Mexican federal law**. If the dispute remains unresolved after the amicable negotiation period expires, it shall be submitted to **a Mexican court with jurisdiction** for resolution.  
+Language precedence: To comply with relevant Mexican consumer protection requirements, the terms in the **Spanish-language version** shall prevail; other language versions are for reference only.
+
+**Brazil**  
+If you use the Services in Brazil: this Agreement and its subject matter, formation, interpretation, and performance are governed by **Brazilian law**. If the dispute remains unresolved after the amicable negotiation period expires, it shall be submitted to **the Brazilian courts with jurisdiction** for resolution (to the extent permitted by law, jurisdictional arrangements that are more convenient for consumers, such as the courts of the consumer’s domicile or residence, shall be preferred).  
+Language precedence: The terms of the **Portuguese version** shall prevail; versions in other languages are for reference only.
+
+**Indonesia**  
+If you use the Services in Indonesia: this Agreement and its subject matter, formation, interpretation, and performance are governed by **Indonesian law**. If the dispute remains unresolved after the expiration of the period for amicable negotiations, it shall be submitted to **the court in Indonesia with jurisdiction,** or resolved in accordance with the procedures of a legally established consumer dispute resolution mechanism.  
+Where permitted by applicable law and separately expressly agreed by you and us, the dispute may also be submitted to **arbitration before the Indonesian National Arbitration Board (BANI) in accordance with its rules then in effect, with Jakarta as the seat of arbitration**, and the language of arbitration shall be **English**. If an arbitral award needs to be enforced in Indonesia, both parties agree to cooperate in completing the necessary registration/enforcement procedures to the extent permitted by applicable law.  
+Language priority: We will provide Indonesian users with an Indonesian-language version of this Agreement. If versions in other languages are also provided for reference and there is any inconsistency or difference in interpretation among the versions, the **Indonesian-language version** shall prevail.
+
+**With respect to the rights and obligations relating to the termination or suspension of accounts under this Agreement, you and we expressly agree that, to the extent applicable Indonesian law requires a court ruling to terminate an agreement, both parties waive such requirement so that the termination/suspension mechanism provided for in this Agreement may take effect directly in accordance with the Agreement without a separate judicial ruling.**
+
+### XII. Copyright Complaints
+
+If you believe your intellectual property rights have been infringed and such content is accessible through this Service, you agree to first notify our copyright agent as instructed below or complete \[[this form](https://cs-center.qwen.com/xcustomer/index?instance=qwenbqjf_zh-CN&uc_param_str=einibicppfmivefrlantcunwsssvjbktchnnsndddsut&uuid=36ea61d39e4c4d438af8f5f176c8ad25)\]. Where feasible, we may, at our sole discretion, remove or disable content that we believe violates this Agreement or is suspected of infringement, and terminate the accounts of repeat infringers.
+
+You may contact our copyright agent via email. Recipient:\[Legal Department\], Email:\[legal@qwen.com\].
+
+Written claims of copyright infringement must include all of the following information:
+
+*   Handwritten or electronic signature of the authorized agent of the copyright owner;
+*   Description of the copyrighted work you claim has been infringed;
+*   A description of the specific location of the allegedly infringing material on the website (to enable us to locate it);
+*   Your address, phone number, and email address;
+*   A statement issued by you declaring that you honestly believe the disputed use was not authorized by the copyright owner, its agent, or the law;
+*   A statement issued by you declaring that the information stated above in the notice is accurate and confirming that you are either the copyright owner or authorized to act on behalf of the copyright owner, with acknowledgment that you may be subject to penalties for perjury if false.
+
+### XIII. General Terms
+
+1.  **Assignment.** You may not assign or transfer any rights or obligations under this Agreement, and any attempt to do so is void. We may assign or transfer our rights or obligations under this Agreement to any affiliate, subsidiary, or successor in interest to any business related to our Service.
+2.  **Amendment to This Agreement.** The Company may amend the terms of this Agreement from time to time in response to changes in legal or regulatory requirements, to protect consumer rights and interests, or to optimize Qwen's business model and Service offerings. We will update the Terms on our websites (qwen.com and qwen.ai), and you should review this Agreement periodically to stay informed of such changes. For changes to the Terms that materially adversely affect you, we will use commercially reasonable efforts to notify you by email or through in-product notifications in Qwen products. We will also update the “Effective Date” at the top of this Agreement. Your continued access to or use of the Services after the effective date of the new Agreement constitutes your acceptance of the new Agreement. If you do not agree to the new Agreement, you must stop accessing or using the Services.
+3.  **Components of this Agreement.** Due to the rapid development of the internet and artificial intelligence industries, the terms set forth in this Agreement between you and us cannot fully enumerate or cover all of your and our rights and obligations, and the existing arrangements cannot guarantee that they will fully meet future development needs. Accordingly, Qwen has established the Use Policy, terms of use for certain service modules, and separate rules to supplement and improve these provisions. The foregoing constitute valid and integral parts of this Agreement and have the same legal effect as this Agreement. Your use of Qwen or related Services constitutes your acceptance of all of the foregoing agreements. 
+4.  **Severability.** If any term of this Agreement is held to be void, invalid, or unenforceable, such term shall be deemed severable and shall not affect the validity or enforceability of the remaining terms of this Agreement.
+5.  **Export Controls and Economic Sanctions (Trade Controls).** You understand and agree that your access to and use of the Services, including, without limitation, submitting any input information to the Services, obtaining any output through the Services, and downloading, using, or receiving software, technology, data, or materials related to the Services, may be subject to applicable export control and economic sanctions laws and regulations (collectively, “Trade Control Laws”). Trade Control Laws may include, without limitation, the relevant laws and regulations of the jurisdiction in which the Services or related generative AI models/servers are located, which may include the United States, and the jurisdiction in which you access, use, or receive the Services. You are solely responsible for complying with all Trade Control Laws applicable to you. You represent and warrant, and agree, that you will not directly or indirectly cause the Services to be used in any of the following circumstances:
+
+*   Comprehensively sanctioned/embargoed regions: Using this Service, or providing benefits therefrom, in any country or region subject to comprehensive sanctions or embargoes under applicable trade control laws;
+*   Restricted parties: Providing the Service to, benefiting, or permitting access to/use of the Service by any individual or entity included on restricted or prohibited trade lists under applicable trade control laws;
+*   Prohibited/restricted uses: Using this Service for any end use prohibited or restricted under applicable trade control laws, or to circumvent, violate, or assist others in circumventing or violating trade control laws;
+*   Export/transfer restrictions: Exporting, re-exporting, transferring, providing, or otherwise making this Service or its associated technology/materials (or any derivatives thereof) accessible to the aforementioned restricted regions or restricted parties, or for the aforementioned prohibited/restricted uses without obtaining prior licenses, approvals, or authorizations from the applicable government (if required).
+
+We reserve the right, to the extent permitted by law, to take measures, including restricting, suspending, or terminating your access to and use of the Service, if we reasonably determine that doing so is necessary to comply with trade control laws or as required by a competent authority, and we may request that you provide reasonable information or declarations relevant to compliance.
+
+6.  **Contact Information.** For questions about this agreement, please contact us at legal@qwen.com. If you have any questions about the service, please contact us at feedback@qwen.com.
