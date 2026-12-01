@@ -1,15 +1,17 @@
 Terms of Service
 ================
 
-Last Updated: June 13, 2025
+Last updated September 3, 2026
 
-* * *
-
-Welcome, and thank you for your interest in Anysphere, Inc. (“**Anysphere**,” “**we**,” or “**us**”), makers of the Cursor software platform. These Terms of Service (“**Terms**”) govern your access to and use of Anysphere's software, platform, APIs, Documentation, and related tools, including the website [www.cursor.com](http://www.cursor.com/), and all related software made available by Anysphere to build, deploy, host, and manage software projects (collectively, the “**Service**”). By using the Service, you agree to these Terms.
+Welcome, and thank you for your interest in Anysphere, Inc. (“**Anysphere**,” “**we**,” or “**us**”), makers of the Cursor software platform. These Terms of Service (“**Terms**”) govern your access to and use of Anysphere's software, platform, APIs, Documentation, and related tools, including the website [www.cursor.com](http://www.cursor.com/), and all related software made available by Anysphere to build, deploy, host, and manage software projects (collectively, the “**Service**”). By using the Service, you agree to these Terms including our [Acceptable Use Policy](https://cursor.com/acceptable-use-policy).
 
 Please also read our [Privacy Policy⁠](https://www.cursor.com/privacy), which explains how we collect, use, disclose, and process personal data.
 
+Please also carefully read the sections below regarding Limitation of Liability and Dispute Resolution, which affect your rights.
+
 If you are using the Service as part of your work for a company or organization that has a Master Services Agreement (“**MSA**”) with Anysphere, your use of the Service is governed by that MSA.
+
+If you enable or access Grok Bot, your use of Grok Bot is also subject to the [Grok Bot Terms](https://cursor.com/terms/grok-bot).
 
 If you are entering into these Terms on behalf of an entity, you represent that you have the legal authority to bind that entity.
 
@@ -69,12 +71,18 @@ If you are entering into these Terms on behalf of an entity, you represent that 
 
 **11\. Copyright complaints.** If you believe that your intellectual property rights have been infringed, please send notice to [legal@cursor.com](mailto:legal@cursor.com). We may delete or disable content that we believe violates these Terms or is alleged to be infringing and will terminate accounts of repeat infringers where appropriate. Written claims concerning copyright infringement must include the following information:
 
-* A physical or electronic signature of the person authorized to act on behalf of the owner of the copyright interest.
-* A description of the copyrighted work that you claim has been infringed upon.
-* A description of where the allegedly infringing material is located in the Service so we can find it.
-* Your address, telephone number, and e-mail address.
-* A statement by you that you have a good-faith belief that the disputed use is not authorized by the copyright owner, its agent, or the law.
-* A statement by you that the above information in your notice is accurate and, under penalty of perjury, that you are the copyright owner or authorized to act on the copyright owner’s behalf.
+*   A physical or electronic signature of the person authorized to act on behalf of the owner of the copyright interest.
+    
+*   A description of the copyrighted work that you claim has been infringed upon.
+    
+*   A description of where the allegedly infringing material is located in the Service so we can find it.
+    
+*   Your address, telephone number, and e-mail address.
+    
+*   A statement by you that you have a good-faith belief that the disputed use is not authorized by the copyright owner, its agent, or the law.
+    
+*   A statement by you that the above information in your notice is accurate and, under penalty of perjury, that you are the copyright owner or authorized to act on the copyright owner’s behalf.
+    
 
 **12\. Privacy.** Please read the Anysphere [Privacy Policy](https://cursor.com/privacy) (“**Privacy Policy**”) carefully for information relating to our collection, use, storage, and disclosure of your personal data.
 
@@ -88,36 +96,109 @@ If you are entering into these Terms on behalf of an entity, you represent that 
 
 **15.2. LIABILITY CAP.** TO THE FULLEST EXTENT PERMITTED BY LAW, THE AGGREGATE LIABILITY OF THE ANYSPHERE ENTITIES TO YOU FOR ALL CLAIMS, DAMAGES AND LOSSES ARISING OUT OF OR RELATING TO THESE TERMS, THE SERVICE, AND CONTENT, WHETHER IN CONTRACT, TORT, OR OTHERWISE, IS LIMITED TO THE GREATER OF: (A) THE AMOUNT YOU HAVE PAID TO ANYSPHERE FOR ACCESS TO AND USE OF THE SERVICE IN THE SIX (6) MONTHS PRIOR TO THE EVENT OR CIRCUMSTANCE GIVING RISE TO THE CLAIM OR, IF GREATER, (B) $100. THE FOREGOING LIMITATIONS ARE ESSENTIAL TO THESE TERMS, AND WE WOULD NOT OFFER THE SERVICE TO YOU UNDER THESE TERMS WITHOUT THESE LIMITATIONS. THE LIMITATIONS IN THIS SECTION WILL APPLY EVEN IF ANY LIMITED REMEDY FAILS OF ITS ESSENTIAL PURPOSE.
 
+**15.3. Limitations Period.** You and Anysphere agree that you must initiate any proceeding or action asserting a federal claim within one (1) year of the date of the occurrence of the event or facts giving rise to a dispute that is arising out of or related to these Terms or the Service, or if such limitation period is unenforceable under applicable law, then the shortest limitation period permitted by applicable law. You and Anysphere agree that you must initiate any proceeding or action asserting a state law claim within two (2) years of the date of the occurrence of the event or facts giving rise to a dispute that is arising out of or related to these Terms or the Service. Otherwise, to the extent permitted by applicable law, you forever waive the right to pursue any claim or cause of action, of any kind or character, based on such events or facts, and such claims or causes of action are permanently barred.
+
 **16\. DISPUTE RESOLUTION**
 
 PLEASE READ THIS SECTION CAREFULLY AS IT AFFECTS YOUR RIGHTS.
 
-**16.1. Agreement to Arbitrate.** This Dispute Resolution by Binding Arbitration section is referred to in these Terms as the “**Arbitration Agreement**.” You agree that any and all disputes or claims that have arisen or may arise between you and Anysphere, whether arising out of or relating to these Terms (including any alleged breach thereof), the Service, any advertising, or any aspect of the relationship or transactions between us, will be resolved exclusively through final and binding arbitration, rather than a court, in accordance with the terms of this Arbitration Agreement, except that you may assert individual claims in small claims court, if your claims qualify. Further, this Arbitration Agreement does not preclude you from bringing issues to the attention of federal, state, or local agencies, and such agencies can, if the law allows, seek relief against us on your behalf. You agree that, by entering into these Terms, you and Anysphere are each waiving the right to a trial by jury or to participate in a class action. Your rights will be determined by a neutral arbitrator, not a judge or jury. The Federal Arbitration Act governs the interpretation and enforcement of this Arbitration Agreement. You may opt out of arbitration within 30 days of account creation or of any updates to these arbitration terms within 30 days after the update has taken effect, by sending an email to [legal@cursor.com](mailto:legal@cursor.com) from the email address used to create your account, and providing your first and last name and a clear statement of intent that you intend to exercise your right to opt out of mandatory arbitration.
+**16.1. Governing Law, Forum Selection, Jurisdiction, and Venue.** Unless prohibited by your country’s applicable law, the laws of the State of Texas, excluding its choice of law provisions, will govern these Terms and any dispute that arises between you and Anysphere, notwithstanding any other agreement between you and us to the contrary. Notwithstanding any other agreement to the contrary, unless prohibited by your country’s applicable law, all disputes related to these Terms, the Service, or any patents – including without limitation disputes related to or arising from any Content (whether your or others' Content), or your or others' use of the Service or the complete or partial termination thereof – shall be brought and must proceed exclusively in the federal or state courts located in Wichita County or Tarrant County, Texas, United States, and you and Anysphere consent to personal jurisdiction in those forums and waive any objection as to inconvenient forum. For the avoidance of doubt, the choice of law and forum selection provisions of this paragraph shall apply regardless of whether a dispute or any claims contained therein are based in contract, tort, statute, common law, or otherwise, and the choice of law and forum selection provisions of this paragraph shall apply to pending and future disputes and shall apply to your dispute regardless of when the conduct relating to the dispute arose or occurred. The choice of law and forum selection provisions of this paragraph shall also extend to disputes involving our U.S. corporate affiliates, who consent to and are intended third-party beneficiaries of this paragraph.
 
-**16.2. Prohibition of Class and Representative Actions and Non-Individualized Relief.** YOU AND ANYSPHERE AGREE THAT EACH OF US MAY BRING CLAIMS AGAINST THE OTHER ONLY ON AN INDIVIDUAL BASIS AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS OR REPRESENTATIVE ACTION OR PROCEEDING. UNLESS BOTH YOU AND ANYSPHERE AGREE OTHERWISE, THE ARBITRATOR MAY NOT CONSOLIDATE OR JOIN MORE THAN ONE PERSON’S OR PARTY’S CLAIMS AND MAY NOT OTHERWISE PRESIDE OVER ANY FORM OF A CONSOLIDATED, REPRESENTATIVE, OR CLASS PROCEEDING. ALSO, THE ARBITRATOR MAY AWARD RELIEF (INCLUDING MONETARY, INJUNCTIVE, AND DECLARATORY RELIEF) ONLY IN FAVOR OF THE INDIVIDUAL PARTY SEEKING RELIEF AND ONLY TO THE EXTENT NECESSARY TO PROVIDE RELIEF NECESSITATED BY THAT PARTY’S INDIVIDUAL CLAIM(S), EXCEPT THAT YOU MAY PURSUE A CLAIM FOR AND THE ARBITRATOR MAY AWARD PUBLIC INJUNCTIVE RELIEF UNDER APPLICABLE LAW TO THE EXTENT REQUIRED FOR THE ENFORCEABILITY OF THIS PROVISION.
+**16.2. Prohibition of Class and Representative Actions and Non-Individualized Relief.** YOU AND ANYSPHERE AGREE THAT EACH OF US MAY BRING CLAIMS AGAINST THE OTHER ONLY ON AN INDIVIDUAL BASIS AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS OR REPRESENTATIVE ACTION OR PROCEEDING. UNLESS BOTH YOU AND ANYSPHERE AGREE OTHERWISE, YOU AND ANYSPHERE AGREE NOT TO SEEK TO CONSOLIDATE OR JOIN MORE THAN ONE PERSON’S OR PARTY’S CLAIMS AND NOT TO OTHERWISE SEEK ANY FORM OF A CONSOLIDATED, REPRESENTATIVE, OR CLASS PROCEEDING. ALSO, YOU AND ANYSPHERE AGREE TO SEEK RELIEF (INCLUDING MONETARY, INJUNCTIVE, AND DECLARATORY RELIEF) ONLY IN FAVOR OF THE INDIVIDUAL PARTY SEEKING RELIEF AND ONLY TO THE EXTENT NECESSARY TO PROVIDE RELIEF NECESSITATED BY THAT PARTY’S INDIVIDUAL CLAIM(S), EXCEPT THAT YOU AND ANYSPHERE MAY PURSUE A CLAIM FOR PUBLIC INJUNCTIVE RELIEF UNDER APPLICABLE LAW TO THE EXTENT REQUIRED FOR THE ENFORCEABILITY OF THIS PROVISION.
 
-**16.3. Pre-Arbitration Dispute Resolution.** Anysphere is always interested in resolving disputes amicably and efficiently, and most customer concerns can be resolved quickly and to the customer’s satisfaction by emailing [legal@cursor.com](mailto:legal@cursor.com). If such efforts prove unsuccessful, a party who intends to seek arbitration must first send to the other, by certified mail, a written Notice of Dispute (“**Notice**”) to Anysphere, Inc., 2261 Market Street STE 86466, San Francisco, CA 94114, with an electronic copy additionally sent to [legal@cursor.com](mailto:legal@cursor.com). The Notice must (i) describe the nature and basis of the claim or dispute and (ii) set forth the specific relief sought. If Anysphere and you do not resolve the claim within sixty (60) calendar days after the Notice is received, you or Anysphere may commence an arbitration proceeding. During the arbitration, the amount of any settlement offer made by Anysphere or you will not be disclosed to the arbitrator until after the arbitrator determines the amount, if any, to which you or Anysphere is entitled.
-
-**16.4. Arbitration Procedures.** Arbitration will be conducted by a neutral arbitrator in accordance with the American Arbitration Association’s (“AAA”) rules and procedures, including the AAA’s Consumer Arbitration Rules (collectively, the “AAA Rules”), as modified by this Arbitration Agreement. For information on the AAA, please visit its website, [https://www.adr.org](https://www.adr.org/). Information about the AAA Rules and fees for consumer disputes can be found at the AAA’s consumer arbitration page, [https://www.adr.org/consumer](https://www.adr.org/consumer). If there is any inconsistency between any term of the AAA Rules and any term of this Arbitration Agreement, the applicable terms of this Arbitration Agreement will control unless the arbitrator determines that the application of the inconsistent Arbitration Agreement terms would not result in a fundamentally fair arbitration. The arbitrator must also follow the provisions of these Terms as a court would. All issues are for the arbitrator to decide, including issues relating to the scope, enforceability, and arbitrability of this Arbitration Agreement. Although arbitration proceedings are usually simpler and more streamlined than trials and other judicial proceedings, the arbitrator can award the same damages and relief on an individual basis that a court can award to an individual under these Terms and applicable law. Decisions by the arbitrator are enforceable in court and may be overturned by a court only for very limited reasons. Unless Anysphere and you agree otherwise, any arbitration hearings will take place in a reasonably convenient location for both parties with due consideration of their ability to travel and other pertinent circumstances. If the parties are unable to agree on a location, the determination will be made by AAA. If your claim is for $10,000 or less, Anysphere agrees that you may choose whether the arbitration will be conducted solely on the basis of documents submitted to the arbitrator, through a telephonic hearing, or by an in-person hearing as established by the AAA Rules. If your claim exceeds $10,000, the right to a hearing will be determined by the AAA Rules. Regardless of the manner in which the arbitration is conducted, the arbitrator will issue a reasoned written decision sufficient to explain the essential findings and conclusions on which the award is based.
-
-**16.5. Costs of Arbitration.** Payment of all filing, administration, and arbitrator fees (collectively, the “**Arbitration Fees**”) will be governed by the AAA Rules, unless otherwise provided in this Arbitration Agreement. To the extent any Arbitration Fees are not specifically allocated to either Anysphere or you under the AAA Rules, Anysphere and you shall split them equally; provided that if you are able to demonstrate to the arbitrator that you are economically unable to pay your portion of such Arbitration Fees or if the arbitrator otherwise determines for any reason that you should not be required to pay your portion of any Arbitration Fees, Anysphere will pay your portion of such fees. In addition, if you demonstrate to the arbitrator that the costs of arbitration will be prohibitive as compared to the costs of litigation, Anysphere will pay as much of the Arbitration Fees as the arbitrator deems necessary to prevent the arbitration from being cost-prohibitive. Any payment of attorneys’ fees will be governed by the AAA Rules.
-
-**16.6. Confidentiality.** All aspects of the arbitration proceeding, and any ruling, decision, or award by the arbitrator, will be strictly confidential for the benefit of all parties.
-
-**16.7. Severability.** If a court or the arbitrator decides that any term or provision of this Arbitration Agreement (other than the subsection above titled “Prohibition of Class and Representative Actions and Non-Individualized Relief”) is invalid or unenforceable, the parties agree to replace such term or provision with a term or provision that is valid and enforceable and that comes closest to expressing the intention of the invalid or unenforceable term or provision, and this Arbitration Agreement will be enforceable as so modified. If a court or the arbitrator decides that any of the provisions of the subsection above titled “Prohibition of Class and Representative Actions and Non-Individualized Relief” are invalid or unenforceable, then the entirety of this Arbitration Agreement will be null and void, unless such provisions are deemed to be invalid or unenforceable solely with respect to claims for public injunctive relief. The remainder of these Terms will continue to apply.
-
-**16.8. Future Changes to Arbitration Agreement.** Notwithstanding any provision in these Terms to the contrary, Anysphere agrees that if it makes any future change to this Arbitration Agreement (other than a change to the Notice Address) while you are a user of the Service, you may reject any such change by sending Anysphere written notice within thirty (30) calendar days of the change to the Notice Address provided above. By rejecting any future change, you are agreeing that you will arbitrate any dispute between us in accordance with the language of this Arbitration Agreement as of the date you first accepted these Terms (or accepted any subsequent changes to these Terms).
+**16.3. Dispute Resolution.** Anysphere is always interested in resolving disputes amicably and efficiently, and most customer concerns can be resolved quickly and to the customer’s satisfaction by emailing [legal@cursor.com](mailto:legal@cursor.com). In the event of a dispute, claim or controversy relating to this Agreement (“**Dispute**”), the Parties will first attempt in good faith to informally resolve the matter. The Party raising the Dispute must notify the other party (“**Dispute Notice**”), who will have thirty (30) days from the date of delivery of the Dispute Notice to propose a time for the Parties to meet to attempt to resolve the Dispute. If the Parties have not resolved the dispute within forty-five (45) days of delivery of the Dispute Notice, either Party may seek to resolve the dispute through litigation as stated in Section 16.1.
 
 **17\. Miscellaneous**
 
 **17.1. General.** These Terms, including the Privacy Policy, and any other agreements expressly incorporated by reference into these Terms, are the entire and exclusive understanding and agreement between you and Anysphere regarding your use of the Service. You may not assign or transfer these Terms or your rights under these Terms, in whole or in part, by operation of law or otherwise, without our prior written consent. We may assign these Terms and all rights granted under these Terms, including with respect to your Content, at any time without notice or consent. The failure to require performance of any provision will not affect our right to require performance at any other time after that, nor will a waiver by us of any breach or default of these Terms, or any provision of these Terms, be a waiver of any subsequent breach or default or a waiver of the provision itself. If any part of these Terms is held to be invalid or unenforceable, then the unenforceable part will be given effect to the greatest extent possible, and the remaining parts will remain in full force and effect.
 
-**17.2. Governing Law.** California law will govern these Terms except for its conflicts of laws principles. Except as provided in the Dispute Resolution section above, all claims arising out of or relating to these Terms will be brought exclusively in the federal or state courts of San Francisco, California.
+**17.2. Consent to Electronic Communications.** By using the Service, you consent to receiving certain electronic communications from us as further described in our Privacy Policy. Please read our Privacy Policy to learn more about our electronic communications practices. You agree that any notices, agreements, disclosures, or other communications that we send to you electronically will satisfy any legal communication requirements, including that those communications be in writing.
 
-**17.3. Consent to Electronic Communications.** By using the Service, you consent to receiving certain electronic communications from us as further described in our Privacy Policy. Please read our Privacy Policy to learn more about our electronic communications practices. You agree that any notices, agreements, disclosures, or other communications that we send to you electronically will satisfy any legal communication requirements, including that those communications be in writing.
+**17.3. Contact Information.** You may contact us by sending correspondence to Anysphere, Inc., 2261 Market Street STE 86466, San Francisco, CA 94114, or by emailing us at [hi@cursor.com](mailto:hi@cursor.com).
 
-**17.4. Contact Information.** You may contact us by sending correspondence to Anysphere, Inc., 2261 Market Street STE 86466, San Francisco, CA 94114, or by emailing us at [hi@cursor.com](mailto:hi@cursor.com).
+**17.4. No Support.** We are under no obligation to provide support for the Service. In instances where we may offer support, the support will be subject to published policies.
 
-**17.5. No Support.** We are under no obligation to provide support for the Service. In instances where we may offer support, the support will be subject to published policies.
+**17.5. Export and Trade Controls.** You must comply with all applicable trade laws, including sanctions and export control laws. The Service may not be used in or for the benefit of, or exported or re-exported to (a) any U.S. embargoed country or territory or (b) any individual or entity with whom dealings are prohibited or restricted under applicable trade laws. Our Service may not be used for any end use prohibited by applicable trade laws, and your Input may not include material or information that requires a government license for release or export.
 
-**17.6. Export and Trade Controls.** You must comply with all applicable trade laws, including sanctions and export control laws. The Service may not be used in or for the benefit of, or exported or re-exported to (a) any U.S. embargoed country or territory or (b) any individual or entity with whom dealings are prohibited or restricted under applicable trade laws. Our Service may not be used for any end use prohibited by applicable trade laws, and your Input may not include material or information that requires a government license for release or export.
+Consumer Addendum to Terms of Service
+-------------------------------------
+
+Last Updated: August 13, 2026
+
+This Consumer Addendum ("Addendum") supplements the Anysphere Terms of Service ("Terms") and applies to you if you are a consumer resident in the European Economic Area ("EEA"), Switzerland, the United Kingdom ("UK"), Brazil, Mexico, South Korea (Republic of Korea), or Taiwan. You are a consumer if you are acting wholly or mainly outside your trade, business, craft, or profession in using the Service. In the event of any conflict between this Addendum and the Terms, this Addendum shall take precedence for consumers in the jurisdictions listed above. Capitalized terms used but not defined in this Addendum shall have the meanings given in the Terms.
+
+### Part A: EEA, Switzerland, and UK Consumers
+
+Sections 1 through 5 of this Addendum apply to you if you are a consumer resident in the EEA, Switzerland, or UK.
+
+**1\. Cancellation Rights for Subscription Service.**
+
+**(a) Right to Cancel.** You have a legal right to cancel your Subscription Service within 14 days of entering into the Subscription Service without giving a reason.
+
+**(b) How to Cancel.** To exercise the right to cancel, you must inform us of your decision by making a clear statement before the cancellation period has expired. You may do this by contacting us at [hi@cursor.com](mailto:hi@cursor.com) or using the Model Cancellation Form in Appendix A. We will acknowledge your cancellation.
+
+**(c) Reimbursement.** If you cancel under Section 1(a), we will reimburse all payments received from you for the cancelled Subscription Service without undue delay, and not later than 14 days after the day on which we are informed of your decision to cancel. We will use the same means of payment as you used for the initial transaction; you will not incur any fees as a result of the reimbursement. If you have utilized the Subscription Service within the initial 14-day cancellation window, we reserve the right to withhold a proportional amount based on the services provided until the time we were notified of your cancellation, or you stop using the Service, whichever is the later.
+
+**(d) No Reset.** The 14-day cancellation period will not reset if you change subscription tiers or cancel and then resubscribe, as you have already had an opportunity to test the Service.
+
+**2\. Changes to the Service and Terms; Termination Right.**
+
+We may unilaterally make changes to these Terms (including this Addendum) when it is necessary to do so, particularly as a result of changes of law or to ensure a better functionality of the Service.
+
+Notwithstanding Sections 8 and 10 of the Terms, where feasible, we will provide you with at least 30 days' advance notice either via email, an in-product notification, on our website or otherwise, of any changes to the Service or the Terms that would materially limit or reduce the features, availability, or functionality of the Service, or that are reasonably likely to adversely affect your use of the Service or legal rights. However, there may be urgent situations (such as preventing abuse, responding to legal requirements, or addressing security issues) where providing advance notice is not feasible. If you do not wish to continue using the Service following such changes, you may cancel your Subscription Service by notifying us at [hi@cursor.com](mailto:hi@cursor.com) before the changes take effect. If you exercise this right, we will refund you a portion of the Subscription Fee paid by you for the portion of your Subscription Period remaining after termination.
+
+**3\. Limitation of Liability.**
+
+**(a) No Exclusion.** Nothing in these Terms excludes or limits our liability for: (i) death or personal injury caused by our negligence; (ii) fraud or fraudulent misrepresentation; or (iii) any matter in respect of which it would be unlawful for us to exclude or restrict our liability.
+
+**(b) Foreseeable Loss.** Except as set out in Section 3(a), we are not responsible for any loss or damage that is not foreseeable. Loss or damage is foreseeable if it was an obvious consequence of our breach or if it was contemplated by you and us at the time you accessed the Service or entered into your Subscription Service.
+
+**(c) Liability Cap.** Subject to Section 3(a), the liability cap in Section 15.2 of the Terms applies, except that the minimum amount shall be €100 (or £100 for UK residents) rather than $100.
+
+**4\. Statutory Rights.**
+
+Nothing in these Terms affects your statutory rights. Advice about your statutory rights is available from your local Citizens' Advice Bureau or Trading Standards Office (UK), or your local Citizens' Information Board (EEA/Switzerland).
+
+**5\. Dispute Resolution.**
+
+**(a) Forum Selection Carve-Out.** The governing law, forum selection, consent-to-jurisdiction, and waiver-of-objection provisions in Section 16.1 of the Terms shall not apply to you. Instead, the governing law and jurisdiction provisions set out in Sections 5(c) and 5(d) of this Addendum shall apply. For the avoidance of doubt, Section 16.3 of the Terms (Dispute Resolution) shall continue to apply to you, provided that any litigation following the informal resolution process described therein shall be brought in accordance with Section 5(d) of this Addendum rather than Section 16.1 of the Terms.
+
+**(b) Class Action Waiver.** Section 16.2 of the Terms (Prohibition of Class and Representative Actions and Non-Individualized Relief) shall continue to apply to you to the fullest extent permitted by applicable law.
+
+**(c) Governing Law.** If you are resident in the EEA or Switzerland, these Terms are governed by Irish law. If you are resident in the UK, these Terms are governed by English law. If you are a resident in the EEA, Switzerland or the UK, you will benefit from the applicable mandatory provisions of the law of the country in which you are resident.
+
+**(d) Jurisdiction.** You may bring any dispute to either the competent courts of Ireland (for EEA/Switzerland residents) or England (for UK residents), or to the competent courts of your country of habitual residence. We will bring any dispute to the competent court of your country of habitual residence.
+
+### Part B: Brazil, Mexico, South Korea, and Taiwan Consumers
+
+Section 6 of this Addendum applies to you if you are a consumer resident in Brazil, Mexico, South Korea (Republic of Korea), or Taiwan.
+
+**6\. Cancellation Rights for Subscription Service.**
+
+**(a) Right to Cancel.** You have a legal right to cancel your Subscription Service within 7 days of entering into the Subscription Service without giving a reason.
+
+**(b) How to Cancel.** To exercise the right to cancel, you must inform us of your decision by making a clear statement before the cancellation period has expired. You may do this by contacting us at [hi@cursor.com](mailto:hi@cursor.com) or using the Model Cancellation Form in Appendix A. We will acknowledge your cancellation.
+
+**(c) Reimbursement.** If you cancel under Section 6(a), we will reimburse all payments received from you for the cancelled Subscription Service without undue delay, and not later than 14 days after the day on which we are informed of your decision to cancel. We will use the same means of payment as you used for the initial transaction; you will not incur any fees as a result of the reimbursement. If you have utilized the Subscription Service within the initial 7-day cancellation window, we reserve the right to withhold a proportional amount based on the services provided until the time we were notified of your cancellation, or you stop using the Service, whichever is the later.
+
+**(d) No Reset.** The 7-day cancellation period will not reset if you change subscription tiers or cancel and then resubscribe, as you have already had an opportunity to test the Service.
+
+### Appendix A: Model Cancellation Form
+
+\[Complete and return this form only if you wish to cancel your Subscription Service\]
+
+To: Anysphere, Inc., 2261 Market Street STE 86466, San Francisco, CA 94114, USA Email: [hi@cursor.com](mailto:hi@cursor.com)
+
+I/We hereby give notice that I/We cancel my/our Subscription Service:
+
+*   Service ordered on / received on: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+    
+*   Name of Consumer(s): \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+    
+*   Email address of Consumer(s): \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+    
+*   Address of Consumer(s): \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+    
+*   Signature of Consumer(s) (only if submitted on paper): \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+    
+*   Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
