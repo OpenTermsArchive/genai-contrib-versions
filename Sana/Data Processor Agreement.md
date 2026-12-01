@@ -1,12 +1,10 @@
 Data Processing Agreement
 
-Last updated: 15 April 2025
-
-
+Last updated: 1 December 2026
 
 This Data Processing Agreement, including its Appendices (”DPA”) forms part of the MSA or
 
-other written or electronic agreement between Sana and Subscriber for the purchase of onlineservices (including associated Sana offline or mobile components) from Sana (identified eitheras “Services” or otherwise in the applicable agreement, and hereinafter defined as “Services”)(the “Agreement”) to reflect the following parties’ agreement with regard to the Processing ofPersonal Data:
+other written or electronic agreement between Sana and Subscriber for the purchase of onlineservices (including associated Sana offline or mobile components) from Sana (identified either as“Services” or otherwise in the applicable agreement, and hereinafter defined as “Services”) (the“Agreement”) to reflect the following parties’ agreement with regard to the Processing of PersonalData:
 
 
 
@@ -30,15 +28,15 @@ The above parties are hereinafter each referred to as a “Party” and jointly 
 
 
 
-1.2 To the extent Subscriber uses the Services to Process Personal Data, Subscriber mustensure that necessary consents have been obtained or another legal basis for theProcessing of such Personal Data apply, and Subscriber represents to us thatSubscriber is Processing such Personal Data in accordance with applicable law.
+1.2 To the extent Subscriber uses the Services to Process Personal Data, Subscriber mustensure that necessary consents have been obtained or another legal basis for theProcessing of such Personal Data apply, and Subscriber represents to us that Subscriber isProcessing such Personal Data in accordance with applicable law.
 
 
 
-1.3 Parties understand and agree that Subscriber will use the Services provided by Sana forthe Subscriber and its Affiliates, if applicable, and that the Personal Data that is beingprocessed can therefore belong to any of the Affiliates as defined below. As betweenthe Parties, Subscriber will act as a Controller on behalf of all its Affiliates for the term ofthis Agreement. If Subscriber acts as a Processor on behalf of its Affiliates and isrequired to retain such Processor role when using the Services, the Parties have agreedthat Module 3 of the SCC with specific terms in Appendix C of this DPA shall apply. Ifany deviations are necessary due to mandatory legal requirements applicable on one ofthe Affiliates, Subscriber will provide instructions to Sana.
+1.3 Parties understand and agree that Subscriber will use the Services provided by Sana forthe Subscriber and its Affiliates, if applicable, and that the Personal Data that is beingprocessed can therefore belong to any of the Affiliates as defined below. As between theParties, Subscriber will act as a Controller on behalf of all its Affiliates for the term of thisAgreement. If Subscriber acts as a Processor on behalf of its Affiliates and is required toretain such Processor role when using the Services, the Parties have agreed that Module 3of the SCC with specific terms in Appendix C of this DPA shall apply. If any deviations arenecessary due to mandatory legal requirements applicable on one of the Affiliates,Subscriber will provide instructions to Sana.
 
 
 
-1.4 This DPA regulates Subscriber’s rights and obligations in its capacity as Controller (asdefined below) as well as Sana' rights and obligations in its capacity as Processor (asdefined below) when Sana Processes Personal Data on behalf of Subscriber under theAgreement. If applicable, this DPA also regulates Subscriber’s rights and obligations inits capacity as data processor on behalf of its Affiliates only to the extent related to theprovision of the Services under the Agreement and Sana’s rights and obligations in itscapacity as sub-processor when Sana Processes Personal Data on behalf of Subscriberin its Processor capacity under the Agreement.
+1.4 This DPA regulates Subscriber’s rights and obligations in its capacity as Controller (asdefined below) as well as Sana' rights and obligations in its capacity as Processor (asdefined below) when Sana Processes Personal Data on behalf of Subscriber under theAgreement. If applicable, this DPA also regulates Subscriber’s rights and obligations in itscapacity as data processor on behalf of its Affiliates only to the extent related to theprovision of the Services under the Agreement and Sana’s rights and obligations in itscapacity as sub-processor when Sana Processes Personal Data on behalf of Subscriber inits Processor capacity under the Agreement.
 
 
 
@@ -50,11 +48,7 @@ Concepts, terms, and expressions in this DPA shall be interpreted in accordance 
 
 
 
-“Adequacy Decision” means a decision determining that a country, territory or sector within acountry ensures an adequate level of protection for Personal Data under the EU GDPR or UKGDPR as applicable to the Personal Data Processing activity, which remains valid for the durationof the Agreement;
-
-
-
-“Affiliate” shall have the meaning assigned to it in the MSA;
+“Adequacy Decision” means a decision determining that a country, territory or sector within acountry ensures an adequate level of protection for Personal Data under the EU GDPR, the UK GDPRor the Swiss Federal Act on Data Protection (‘FADP’) as applicable to the Personal Data Processingactivity, which remains valid for the duration of the Agreement;
 
 
 
@@ -62,15 +56,15 @@ Concepts, terms, and expressions in this DPA shall be interpreted in accordance 
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
+
+“Affiliate” shall have the meaning assigned to it in the MSA;
+
+“Applicable Data Protection Laws” means all laws and regulations applicable to the Processing ofPersonal Data under the Agreement and this DPA including, but not limited to, the EU GDPR; the UKGDPR; and the UK Data Protection Act 2018; and US Data Protection Laws (defined herein);
 
 
 
-“Applicable Data Protection Laws” means all laws and regulations applicable to the Processingof Personal Data under the Agreement and this DPA including, but not limited to, the EU GDPR;the UK GDPR; and the UK Data Protection Act 2018; and US Data Protection Laws (defined herein);
-
-
-
-“Authorized Affiliates” means any of Subscriber’s Affiliate(s) which is permitted to use theServices pursuant to the Agreement between Subscriber and Sana, but has not signed its ownService Order Form with Sana;
+“Authorized Affiliates” means any of Subscriber’s Affiliate(s) which is permitted to use the Servicespursuant to the Agreement between Subscriber and Sana, but has not signed its own Service OrderForm with Sana;
 
 
 
@@ -78,7 +72,11 @@ Last updated: 15 April 2025
 
 
 
-“Data Subject” shall have the same meaning as if read in the context of the EU GDPR. For clarity,Data Subjects include “Consumers,” as that term is defined by the CCPA or in other applicablelaw, as the case may be;
+“Data Privacy Framework” means the EU-U.S., Swiss-U.S., and UK-U.S. Extension to the Data PrivacyFramework maintained by the United States Department of Commerce determined to provide anadequate level of protection for Personal Data transfers to certified commercial organizations in theUnited States under (i) the European Commission’s Adequacy Decision 2023/4745 of 10 July 2023and (ii) other Applicable Data Protection Laws.
+
+
+
+“Data Subject” shall have the same meaning as if read in the context of the EU GDPR. For clarity,Data Subjects include “Consumers,” as that term is defined by the CCPA or in other applicable law,as the case may be;
 
 
 
@@ -86,11 +84,11 @@ Last updated: 15 April 2025
 
 
 
-“EU Standard Contractual Clauses” means: (i) the standard contractual clauses adopted by theEuropean Commission on 4th June 2021 for the transfer of Personal Data to third countriespursuant to the GDPR and where (a) "MODULE TWO: Transfer controller to processor" therein isselected and applies where relevant; and/or “MODULE THREE: Transfer processor to processor”therein is selected and applies where relevant; or (ii) such other standard contractual clausesthat are approved by the European Commission for Controller to Processor or Processor toSub-Processor, as applicable, transfers of Personal Data to a third country which has notreceived an Adequacy Decision (and are subsequently incorporated into this DPA);
+“EU Standard Contractual Clauses” means: (i) the standard contractual clauses adopted by theEuropean Commission on 4th June 2021 for the transfer of Personal Data to third countries pursuantto the GDPR and where (a) "MODULE TWO: Transfer controller to processor" therein is selected andapplies where relevant; and/or “MODULE THREE: Transfer processor to processor” therein is selectedand applies where relevant; or (ii) such other standard contractual clauses that are approved by theEuropean Commission for Controller to Processor or Processor to Sub-Processor, as applicable,transfers of Personal Data to a third country which has not received an Adequacy Decision (and aresubsequently incorporated into this DPA);
 
 
 
-“Personal Data” shall have the same meaning as if read in the context of the EU GDPR, exceptwhere the UK GDPR applies to the Personal Data Processing activity, in which case theinterpretation of the term under the UK GDPR shall apply. Personal Data includes "personal data","personally identifiable information", and "personal information" as such terms are defined inApplicable Data Protection Laws;
+“Personal Data” shall have the same meaning as if read in the context of the EU GDPR, except wherethe UK GDPR applies to the Personal Data Processing activity, in which case the interpretation of theterm under the UK GDPR shall apply. Personal Data includes "personal data", "personally identifiableinformation", and "personal information" as such terms are defined in Applicable Data ProtectionLaws;
 
 
 
@@ -98,19 +96,11 @@ Last updated: 15 April 2025
 
 
 
-“Process” / “Processing” / “Processed” shall have the same meaning as if read in the context ofthe EU GDPR, except where the UK GDPR applies to the Personal Data Processing activity, inwhich case the interpretation of the term under the UK GDPR shall apply;
+“Process” / “Processing” / “Processed” shall have the same meaning as if read in the context of theEU GDPR, except where the UK GDPR applies to the Personal Data Processing activity, in which casethe interpretation of the term under the UK GDPR shall apply;
 
 
 
-“Processor” means the entity which Processes Personal Data on behalf of the Controller,including as applicable any “Service Provider” as that term is defined by the US Data ProtectionLaws;
-
-
-
-“Restricted Transfer” means a transfer of Personal Data to a country, a territory or specifiedsector within a country that: (i) is not subject to an Adequacy Decision; or (ii) is not subject toany derogations that would permit the transfer of the Personal Data to the country, territory orsector in accordance with the EU GDPR or UK GDPR (as applicable to the Personal Data transfer);
-
-
-
-“Sell” or “Sale” of Personal Data means the transfer, sale, renting, releasing, disclosing, or makingavailable of Personal Data to a third party in exchange for money or other valuable consideration;
+“Processor” means the entity which Processes Personal Data on behalf of the Controller, includingas applicable any “Service Provider” as that term is defined by the US Data Protection Laws;
 
 
 
@@ -118,11 +108,17 @@ Last updated: 15 April 2025
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
+
+“Restricted Transfer” means a transfer of Personal Data to a country, a territory or specified sectorwithin a country that: (i) is not subject to an Adequacy Decision; or (ii) is not subject to anyderogations that would permit the transfer of the Personal Data to the country, territory or sector inaccordance with the EU GDPR, the UK GDPR or or the Swiss Federal Act on Data Protection (‘FADP’)(as applicable to the Personal Data transfer);
 
 
 
-"Security Measures" means the technical and organizational measures implemented by Sana toprotect the confidentiality, integrity, availability, and resilience of Personal Data processed underthis Agreement. These measures include, but are not limited to: encryption of data at rest and intransit, access controls and authentication mechanisms, regular vulnerability assessments,incident response procedures, and physical security safeguards at processing facilities. TheSecurity Measures are further detailed in Appendix B to this Agreement and are designed toensure a level of security appropriate to the risks associated with the processing of PersonalData, as required by Applicable Data Protection Laws, including Article 32 of the GDPR;
+“Sell” or “Sale” of Personal Data means the transfer, sale, renting, releasing, disclosing, or makingavailable of Personal Data to a third party in exchange for money or other valuable consideration;
+
+
+
+"Security Measures" means the technical and organizational measures implemented by Sana toprotect the confidentiality, integrity, availability, and resilience of Personal Data processed under thisDPA. These measures include, but are not limited to: encryption of data at rest and in transit, accesscontrols and authentication mechanisms, regular vulnerability assessments, incident responseprocedures, and physical security safeguards at processing facilities. The Security Measures arefurther detailed in Appendix B to this DPA and are designed to ensure a level of security appropriateto the risks associated with the processing of Personal Data, as required by Applicable DataProtection Laws, including Article 32 of the GDPR;
 
 
 
@@ -130,33 +126,29 @@ Last updated: 15 April 2025
 
 
 
-“Subscriber” means the entity that executed the Agreement together with its Affiliates (for solong as they remain Affiliates) which have signed Service Order Forms. For the purposes of thisDPA only, and except where indicated otherwise, the term “Subscriber” shall include Subscriberand its Authorized Affiliates;
+“Subscriber” means the entity that executed the Agreement together with its Affiliates (for so longas they remain Affiliates) which have signed Service Order Forms. For the purposes of this DPA only,and except where indicated otherwise, the term “Subscriber” shall include Subscriber and itsAuthorized Affiliates;
 
 
 
-“Subscriber Data” means what is defined in the Agreement as “Subscriber Data” provided thatsuch data is electronic data and information submitted by or for Subscriber to the Services. ThisDPA does not apply to External Content or Non-Sana Services as defined in the Agreement or, if
+“Subscriber Data” means what is defined in the Agreement as “Subscriber Data” provided that suchdata is electronic data and information submitted by or for Subscriber to the Services. This DPAdoes not apply to External Content or Non-Sana Services as defined in the Agreement or, if not
 
-not defined in the Agreement, as defined in the MSA;
-
-
-
-“Sub-processor” means any person or entity engaged by the Processor to Process PersonalData on behalf of the Controller in connection with the provision of the Services;
+defined in the Agreement, as defined in the MSA;
 
 
 
-“Supervisory Authority” means an independent public authority which is established pursuantto Article 51 of the EU GDPR, except where the UK GDPR applies to the Personal Data Processingactivity, in which case the interpretation of the term under the UK GDPR shall apply;
+“Sub-processor” means any person or entity engaged by the Processor to Process Personal Dataon behalf of the Controller in connection with the provision of the Services;
 
 
 
-“UK Approved Addendum” means the template addendum issued by the UK's InformationCommissioner's Office and laid before the UK Parliament in accordance with section 119A of theUK Data Protection Act 2018 on 2 February 2022, as it is revised under section 18 of theMandatory Clauses from time to time. Where the template addendum referred to in thisdefinition, it means the document entitled: International Data Transfer Addendum to the EUCommission Standard Contractual, version B1.0, in force 21 March 2022;
+“Supervisory Authority” means an independent public authority which is established pursuant toArticle 51 of the EU GDPR, except where the UK GDPR applies to the Personal Data Processingactivity, in which case the interpretation of the term under the UK GDPR shall apply;
 
 
 
-“UK GDPR” means the EU GDPR as it forms part of the laws of England and Wales, Scotland andNorthern Ireland by virtue of section 3 of the European Union (Withdrawal) Act 2018 and asamended by the Data Protection, Privacy and Electronic Communications (Amendments etc) (EUExit) Regulations 2019 and 2020 respectively and any legislation in force in the United Kingdomfrom time to time that subsequently amends or replaces the UK GDPR;
+“UK Approved Addendum” means the template addendum issued by the UK's InformationCommissioner's Office and laid before the UK Parliament in accordance with section 119A of the UKData Protection Act 2018 on 2 February 2022, as it is revised under section 18 of the MandatoryClauses from time to time. Where the template addendum referred to in this definition, it means thedocument entitled: International Data Transfer Addendum to the EU Commission StandardContractual, version B1.0, in force 21 March 2022;
 
 
 
-“US Data Protection Laws” means the standard which the Processor shall apply to CustomerPersonal Data sourced from residents in the United States. These laws include the CaliforniaConsumer Privacy Act of 2018, Cal. Civ. Code §§ 1798.100 et seq., and any implementingregulations (“CCPA”), as amended and appended by the California Privacy Rights Act of 2020(“CPRA”). Where data from residents of other states are Processed or held by the Processor, theProcessor shall read the requirements of those states into any references to CCPA; such laws toinclude, but not be limited to: Virginia’s Consumer Data Protection Act (“CDPA”), the ColoradoPrivacy Act (“CPA”), the Personal Information Protection Act and the Biometric Information Act
+“UK GDPR” means the EU GDPR as it forms part of the laws of England and Wales, Scotland andNorthern Ireland by virtue of section 3 of the European Union (Withdrawal) Act 2018 and asamended by the Data Protection, Privacy and Electronic Communications (Amendments etc) (EUExit) Regulations 2019 and 2020 respectively and any legislation in force in the United Kingdom fromtime to time that subsequently amends or replaces the UK GDPR;
 
 
 
@@ -164,13 +156,17 @@ not defined in the Agreement, as defined in the MSA;
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
+
+“US Data Protection Laws” means the standard which the Processor shall apply to CustomerPersonal Data sourced from residents in the United States. These laws include the CaliforniaConsumer Privacy Act of 2018, Cal. Civ. Code §§ 1798.100 et seq., and any implementing regulations(“CCPA”), as amended and appended by the California Privacy Rights Act of 2020 (“CPRA”). Wheredata from residents of other states are Processed or held by the Processor, the Processor shall readthe requirements of those states into any references to CCPA; such laws to include, but not belimited to: Virginia’s Consumer Data Protection Act (“CDPA”), the Colorado Privacy Act (“CPA”), thePersonal Information Protection Act and the Biometric Information Act
 
 
 
-(“BIPA”) of Illinois, as well as other laws that may be passed by the states relating to PersonalData.
+(“BIPA”) of Illinois, as well as other laws that may be passed by the states relating to Personal Data.
 
-With respect to Personal Data not subject to the EU GDPR or the UK GDPR, the definitionsdefined in this Section shall be interpreted in accordance with Applicable Data Protection Laws,to the extent that such definitions are incompatible, and such interpretations are necessary tocomply with Applicable Data Protection Laws.
+
+
+With respect to Personal Data not subject to the EU GDPR or the UK GDPR, the definitions defined inthis Section shall be interpreted in accordance with Applicable Data Protection Laws, to the extentthat such definitions are incompatible, and such interpretations are necessary to comply withApplicable Data Protection Laws.
 
 
 
@@ -180,19 +176,25 @@ With respect to Personal Data not subject to the EU GDPR or the UK GDPR, the def
 
 The following appendices shall form part of the DPA:
 
-- Specification of data processing Appendix A
+
+
+\- Specification of data processing Appendix A
 
 
 
-- Security measures Appendix B
+\- Security measures Appendix B
 
 
 
-- Information required for the EU Standard Contractual Clauses Appendix C
+\- Information required for the EU Standard Contractual Clauses Appendix C
 
 
 
-- Information required for the UK Approved Addendum Appendix D
+\- Information required for the UK Approved Addendum Appendix D
+
+
+
+\- Information required for transfers subject to Swiss data protection law
 
 
 
@@ -200,29 +202,9 @@ The following appendices shall form part of the DPA:
 
 
 
-4.1 Sana undertakes to process Personal Data for the limited and specified businesspurpose set forth in this DPA and in Appendix A and in accordance with Subscriber’swritten instructions, unless otherwise required by Applicable Data Protection Laws towhich Sana is subject, in such a case, Sana shall inform the Subscriber of that legalrequirement before Processing, unless Applicable Data Protection Laws prohibits suchinformation to be shared with SubscriberThe Subscriber’s instructions to Sanaregarding the subject-matter and duration of the Processing, the nature and purpose ofthe Processing, the type of Personal Data and categories of Data Subjects, and therights and obligations of both Parties are set forth in this DPA and in Appendix A. For theavoidance of doubt, the Subscriber does not permit any Sale of Personal Data underany circumstances and Parties acknowledge and agree that Subscriber has not Sold (assuch term is defined herein and by the CCPA) Personal Data to Sana;
+4.1 Sana shall only process Personal Data in accordance with Subscriber’s instructions.Subscriber instructs Sana to process Personal Data for the limited and specified businesspurpose set forth in this DPA and in Appendix A and as further specified via Subscriber’suse of the Services, unless otherwise required by Applicable Data Protection Laws towhich Sana is subject, in such a case, Sana shall inform the Subscriber of that legalrequirement before Processing, unless Applicable Data Protection Laws prohibits suchinformation to be shared with Subscriber. The Subscriber’s instructions to Sana regardingthe subject-matter and duration of the Processing, the nature and purpose of theProcessing, the type of Personal Data and categories of Data Subjects, and the rights andobligations of both Parties are set forth in this DPA and in Appendix A. Sana will complywith additional written instructions issued by Subscriber if they are consistent with theterms and scope of the Agreement. For the avoidance of doubt, the Subscriber does notpermit any Sale of Personal Data under any circumstances and Parties acknowledge andagree that Subscriber has not Sold (as such term is defined herein and by the CCPA)Personal Data to Sana;
 
-4.2 Sana shall also take steps to ensure that any natural person acting under the authorityof Sana who has access to Subscriber Personal Data shall only Process the SubscriberPersonal Data on the documented instructions of the Subscriber.
-
-
-
-4.3 Processing Requirements, as Processor and a Service Provider, Sana agrees to:
-
-
-
-4.3.1 Comply with all Applicable Data Protection Laws and promptly inform Subscriber inwriting if it cannot comply with the requirements of this DPA or Applicable DataProtection Laws;
-
-
-
-4.3.2 Grant Subscriber the right to take reasonable and appropriate steps to stop andremediate unauthorized use of Personal Data upon notification of noncompliance withthe requirements of this DPA or Applicable Data Protection Laws;
-
-
-
-4.3.3 Inform Subscriber promptly (i) if, in Sana’ opinion, an instruction from Subscriberviolates Applicable Data Protection Laws; (ii) if Sana is unable to follow Subscriber’sinstructions for the Processing of Personal Data.
-
-
-
-4.3.4 To the extent that Sana receives de-identified data derived from Personal Data subjectto the CCPA from Subscriber, Sana shall (i) adopt reasonable measures to prevent suchdeidentified data from being used to infer information about, or otherwise being linked
+4.2 Sana shall also take steps to ensure that any natural person acting under the authority ofSana who has access to Subscriber Personal Data shall only Process the Subscriber
 
 
 
@@ -230,19 +212,41 @@ The following appendices shall form part of the DPA:
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
+
+Personal Data on the documented instructions of the Subscriber.
 
 
 
-to, a particular natural person or household; (ii) publicly commit to process data only ina de-identified fashion and not attempt to re-identify data; and (iii) before sharingde-identified data with any other party, including sub-processors, contractuallyobligate any such recipients to comply with the requirements of this provision;
+4.3 Processing Requirements, as Processor and a Service Provider, Sana agrees to:
 
 
 
-4.3.5 For the purposes of US Data Protections Laws, the Processors acts as a ServiceProvider to which the Controller is disclosing Personal Data. Where acting as a ServiceProvider, Sana shall not (i) Sell, retain, use, disclose, or otherwise process Personal Dataexcept as necessary for the business purposes specified in the Agreement or this DPA;(ii) retain, use, disclose, or otherwise process Personal Data in any manner outside ofthe direct business relationship between Sana and Subscriber; or (iii) combine anyPersonal Data with Personal Data that Sana receives from or on behalf of any other thirdparty or collects from Sana’ own interactions with individuals, provided that Sana mayso combine Personal Data for a purpose permitted under the US Data Protection Laws ifdirected to do so by Subscriber or as otherwise permitted by the US Data ProtectionLaws.
+4.3.1 Comply with all Applicable Data Protection Laws and promptly inform Subscriber in writingif it cannot comply with the requirements of this DPA or Applicable Data Protection Laws;
 
 
 
-4.3.6 Sana shall, without undue delay, inform Subscriber of any communication with theSupervisory Authority, other competent authority or third party that relates to or canbe of interest for Sana's Processing of Personal Data under this DPA, and Sana willprovide reasonable assistance to Subscriber if Subscriber receives a request from suchauthority or is subject to a regulatory investigation;
+4.3.2 Grant Subscriber the right to take reasonable and appropriate steps to stop andremediate unauthorized use of Personal Data upon notification of noncompliance with therequirements of this DPA or Applicable Data Protection Laws;
+
+
+
+4.3.3 Inform Subscriber promptly (i) if, in Sana’ opinion, an instruction from Subscriber violatesApplicable Data Protection Laws; (ii) if Sana is unable to follow Subscriber’s instructions forthe Processing of Personal Data.
+
+
+
+4.3.4 To the extent that Sana receives de-identified data derived from Personal Data subject tothe CCPA from Subscriber, Sana shall (i) adopt reasonable measures to prevent suchdeidentified data from being used to infer information about, or otherwise being linked
+
+
+
+to, a particular natural person or household; (ii) publicly commit to process data only in ade-identified fashion and not attempt to re-identify data; and (iii) before sharingde-identified data with any other party, including sub-processors, contractually obligateany such recipients to comply with the requirements of this provision;
+
+
+
+4.3.5 For the purposes of US Data Protections Laws, the Processors acts as a Service Provider towhich the Controller is disclosing Personal Data. Where acting as a Service Provider, Sanashall not (i) Sell, retain, use, disclose, or otherwise process Personal Data except asnecessary for the business purposes specified in the Agreement or this DPA; (ii) retain,use, disclose, or otherwise process Personal Data in any manner outside of the directbusiness relationship between Sana and Subscriber; or (iii) combine any Personal Datawith Personal Data that Sana receives from or on behalf of any other third party or collectsfrom Sana’ own interactions with individuals, provided that Sana may so combine PersonalData for a purpose permitted under the US Data Protection Laws if directed to do so bySubscriber or as otherwise permitted by the US Data Protection Laws.
+
+
+
+4.3.6 Sana shall, without undue delay, inform Subscriber of any communication with theSupervisory Authority, other competent authority or third party that relates to or can be ofinterest for Sana's Processing of Personal Data under this DPA, and Sana will providereasonable assistance to Subscriber if Subscriber receives a request from such authorityor is subject to a regulatory investigation;
 
 
 
@@ -254,19 +258,7 @@ to, a particular natural person or household; (ii) publicly commit to process da
 
 
 
-5.1 Subscriber represents, warrants, and covenants that it has and shall maintainthroughout the term all necessary rights, consents, and authorizations to provide thePersonal Data to Sana and to authorize Sana to use, disclose, retain and otherwiseprocess that Personal Data as contemplated by this DPA, the Agreement and/or otherprocessing instructions provided to Sana. For the avoidance of doubt, Subscriber’sinstructions for the Processing of Personal Data shall comply with Applicable DataProtection Laws. Subscriber shall have sole responsibility for the accuracy, quality, andlegality of Personal Data and the means by which Subscriber acquired Personal Data.
-
-
-
-5.2 Subscriber specifically acknowledges and agrees that its use of the Services will notviolate the rights of any Data Subject, including those that have opted-out from sales orother disclosures of Personal Data, to the extent applicable under Applicable DataProtection Laws.
-
-
-
-5.3 Subscriber shall comply with all Applicable Data Protection Laws. Subscriber shall, in itsuse of the Services, Process Personal Data in accordance with the requirements ofApplicable Data Protection Laws, including any applicable requirement to providenotice to Data Subjects of the use of Sana as Processor (including where the Subscriberis a Processor, by ensuring that the ultimate Controller does so).
-
-
-
-5.4 Without limitation to the foregoing, Subscriber represents, warrants, and covenants thatit shall only transfer Personal Data to Sana using secure, reasonable, and appropriatemechanisms.
+5.1 Subscriber represents, warrants, and covenants that it has and shall maintain throughoutthe term all necessary rights, consents, and authorizations to provide the Personal Data toSana and to authorize Sana to use, disclose, retain and otherwise process that PersonalData as contemplated by this DPA, the Agreement and/or other processing instructions
 
 
 
@@ -274,7 +266,21 @@ to, a particular natural person or household; (ii) publicly commit to process da
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
+
+provided to Sana. For the avoidance of doubt, Subscriber’s instructions for the Processingof Personal Data shall comply with Applicable Data Protection Laws. Subscriber shall havesole responsibility for the accuracy, quality, and legality of Personal Data and the means bywhich Subscriber acquired Personal Data.
+
+
+
+5.2 Subscriber specifically acknowledges and agrees that its use of the Services will notviolate the rights of any Data Subject, including those that have opted-out from sales orother disclosures of Personal Data, to the extent applicable under Applicable DataProtection Laws.
+
+
+
+5.3 Subscriber shall comply with all Applicable Data Protection Laws. Subscriber shall, in itsuse of the Services, Process Personal Data in accordance with the requirements ofApplicable Data Protection Laws, including any applicable requirement to provide notice toData Subjects of the use of Sana as Processor (including where the Subscriber is aProcessor, by ensuring that the ultimate Controller does so).
+
+
+
+5.4 Without limitation to the foregoing, Subscriber represents, warrants, and covenants that itshall only transfer Personal Data to Sana using secure, reasonable, and appropriatemechanisms.
 
 
 
@@ -282,7 +288,7 @@ Last updated: 15 April 2025
 
 
 
-5.6 Subscriber shall not take any action that would (i) render the provision of Personal Datato Sana a “Sale” or a “share” under the US Data Protection Laws; or (ii) render Sana not a“Service Provider” under the US Data Protection Laws.
+5.6 Subscriber shall not take any action that would (i) render the provision of Personal Data toSana a “Sale” or a “share” under the US Data Protection Laws; or (ii) render Sana not a“Service Provider” under the US Data Protection Laws.
 
 
 
@@ -290,27 +296,11 @@ Last updated: 15 April 2025
 
 
 
-6.1 Sana undertakes not to, with the exception of sub-processors that have been approvedby Subscriber in accordance with Section 7 below, without Subscriber’s prior writtenconsent, disclose or otherwise make Personal Data processed under this DPA availableto any third party, unless otherwise provided by applicable Swedish or European law,judicial, or administrative decision.
+6.1 Sana undertakes not to, with the exception of sub-processors that have been approved bySubscriber in accordance with Section 7 below, without Subscriber’s prior written consent,disclose or otherwise make Personal Data processed under this DPA available to any thirdparty, unless otherwise provided by applicable Swedish or European law, judicial, oradministrative decision.
 
 
 
-6.2 If competent authorities or any other third parties request information from Sanaregarding the processing of Personal Data covered by this DPA, Sana shall refer suchrequests to Subscriber to the extent permissible under applicable law. Sana may not inany way act on behalf of or as a representative of Subscriber and may not, without priorinstructions from Subscriber, transfer or in any other way disclose Personal Data or anyother information relating to the processing of Personal Data to any third party to theextent permissible under applicable law. In the event that Sana, according to ApplicableData Protection Laws or other applicable Swedish or European laws and regulations, isrequired to disclose Personal Data processed under this DPA, Sana shall immediatelyinform Subscriber thereof, unless otherwise legally prohibited, and requestconfidentiality in conjunction with the disclosure of requested information. To theextent Sana is prohibited by law from providing such aforementioned notification, Sanashall use commercially reasonable efforts to obtain a waiver of the prohibition to enableSana to communicate as much information as possible, as soon as possible.
-
-
-
-6.3 With regards to requests for Personal Data from Supervisory Authorities or othergovernment authorities, Sana requires an official, signed document issued pursuant tolocal law and rules. Sana's compliance team will review government demands forSubscriber Data and use lawful efforts to ensure the requests are legally binding, rejectthose that are not legally binding and only provide the Subscriber Data specified in thelegal order.
-
-
-
-6.4 For the purposes of clarification to this Section, lawful efforts do not include actionsthat would result in civil or criminal penalty such as contempt of court under theapplicable laws.
-
-
-
-6.5 In the case that Sana receives an order from any third party for compelled disclosure ofany Personal Data that has been transferred under the EU Standard ContractualClauses, Sana will, (i) where possible, redirect the third party to request Personal Datadirectly from Subscriber and provide a copy of the demand unless legally prohibitedfrom doing so; and (ii) use all lawful efforts to challenge the order for disclosure on thebasis of any legal deficiencies under the laws of the requesting party or any relevantconflicts with the law of the European Union or applicable Member State law.
-
-
-
-6.6 Sana will not provide any third party: (a) direct, indirect, blanket or unfettered access toany Personal Data; (b) platform encryption keys used to secure Personal Data or the
+6.2 If competent authorities or any other third parties request information from Sanaregarding the processing of Personal Data covered by this DPA, Sana shall refer suchrequests to Subscriber to the extent permissible under applicable law. Sana may not in anyway act on behalf of or as a representative of Subscriber and may not, without priorinstructions from Subscriber, transfer or in any other way disclose Personal Data or anyother information relating to the processing of Personal Data to any third party to theextent permissible under applicable law. In the event that Sana, according to ApplicableData Protection Laws or other applicable Swedish or European laws and regulations, isrequired to disclose Personal Data processed under this DPA, Sana shall immediatelyinform Subscriber thereof, unless otherwise legally prohibited, and request confidentialityin conjunction with the disclosure of requested information. To the extent Sana isprohibited by law from providing such aforementioned notification, Sana shall usecommercially reasonable efforts to obtain a waiver of the prohibition to enable Sana to
 
 
 
@@ -318,7 +308,25 @@ Last updated: 15 April 2025
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
+
+communicate as much information as possible, as soon as possible.
+
+
+
+6.3 With regards to requests for Personal Data from Supervisory Authorities or othergovernment authorities, Sana requires an official, signed document issued pursuant tolocal law and rules. Sana's compliance team will review government demands forSubscriber Data and use lawful efforts to ensure the requests are legally binding, rejectthose that are not legally binding and only provide the Subscriber Data specified in thelegal order.
+
+
+
+6.4 For the purposes of clarification to this Section, lawful efforts do not include actions thatwould result in civil or criminal penalty such as contempt of court under the applicablelaws.
+
+
+
+6.5 In the case that Sana receives an order from any third party for compelled disclosure ofany Personal Data that has been transferred under the EU Standard Contractual Clauses,Sana will, (i) where possible, redirect the third party to request Personal Data directly fromSubscriber and provide a copy of the demand unless legally prohibited from doing so; and(ii) use all lawful efforts to challenge the order for disclosure on the basis of any legaldeficiencies under the laws of the requesting party or any relevant conflicts with the law ofthe European Union or applicable Member State law.
+
+
+
+6.6 Sana will not provide any third party: (a) direct, indirect, blanket or unfettered access toany Personal Data; (b) platform encryption keys used to secure Personal Data or the
 
 
 
@@ -330,7 +338,7 @@ ability to break such encryption; or (c) access to Personal Data if Sana is awar
 
 
 
-7.1 Sana may engage sub-processors within and outside the EU/EEA and may transfer andin other ways process Personal Data outside the EU/EEA. Sana shall ensure thatsub-processors are bound by written agreements which impose on them dataprocessing obligations no less protective than the obligations under this DPA in respectof data protection, to the extent applicable to the nature of the Services provided bysuch Sub-processor.
+7.1 Sana may engage sub-processors within and outside the EU/EEA and may transfer and inother ways process Personal Data outside the EU/EEA. Sana shall ensure thatsub-processors are bound by written agreements which impose on them data processingobligations no less protective than the obligations under this DPA in respect of dataprotection, to the extent applicable to the nature of the Services provided by suchSub-processor.
 
 
 
@@ -338,25 +346,19 @@ ability to break such encryption; or (c) access to Personal Data if Sana is awar
 
 activities and countries of location, is listed under Sana Sub-processors. Subscriber
 
-hereby consents to these Sub-processors, their locations and processing activities asit pertains to their Personal Data and the Purchased Services.
+hereby consents to these Sub-processors, their locations and processing activities as itpertains to their Personal Data and the Purchased Services.
 
 
 
 7.3 The List of Sana Sub-processors contains a mechanism to subscribe to notifications of
 
-new Sub-processors for each applicable Service, and if Subscriber subscribes, Sanashall provide notification of any change of or new Sub-processor(s).
+new Sub-processors for each applicable Service, and if Subscriber subscribes, Sana shallprovide notification of any change of or new Sub-processor(s) at least thirty (30) daysprior to authorizing any new Sub-processor to Process Personal Data.
 
 
 
-7.4 Subscriber may object to the Processing of Subscriber’s Personal Data, based ongrounds regarding a new Sub-processor’s ability to comply with Applicable DataProtection Laws if the change places the location of the processing outside of the EU /
+7.4 Subscriber may object to the Processing of Subscriber’s Personal Data, based on groundsregarding a new Sub-processor’s ability to comply with Applicable Data Protection Laws ifthe change places the location of the processing outside of the EU / EEA, by providing a
 
-EEA, by providing a written objection to legal@sanalabs.com within thirty (30) business
-
-days following Sana’ notification to Subscriber. Sana shall upon request provideSubscriber with all information that Subscriber may reasonably request to assess theproposed Sub-processor’s ability to comply with Applicable Data Protection Laws. IfSubscriber continues to object to the use of the new Sub-processor after havingconducted the aforementioned assessment, Sana will use reasonable efforts to makeavailable to Subscriber a change in the Services or recommend a commerciallyreasonable change to Subscriber’s configuration or use of the Services to avoidProcessing of Personal Data by the objected-to new Sub-processor withoutunreasonably burdening Subscriber. If Sana is unable to make available such changewithin a reasonable period of time, which shall not exceed sixty (60) days, Subscribermay terminate the applicable Service Order Form(s) with respect only to those Serviceswhich cannot be provided by Sana without the use of the objected-to newSub-processor by providing written notice to Sana. Sana will refund Subscriber anyprepaid fees covering the remainder of the term of such Service Order Form(s)following the effective date of termination with respect to such terminated Services,without imposing a penalty for such termination on Subscriber.
-
-
-
-7.5 Sana shall ensure that all Sub-processors comply with the obligations imposed on Sanaunder this DPA. For the avoidance of doubt, Sana shall be liable for the acts andomissions of its Sub-processors to the same extent Sana would be liable if performingthe services of each Sub-processor directly under the terms of this DPA, unlessotherwise set forth in the Agreement.
+written objection to legal@sanalabs.com within fourteen (14) business days following Sana’
 
 
 
@@ -364,7 +366,13 @@ days following Sana’ notification to Subscriber. Sana shall upon request provi
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
+
+notification to Subscriber. Sana shall upon request provide Subscriber with all informationthat Subscriber may reasonably request to assess the proposed Sub-processor’s ability tocomply with Applicable Data Protection Laws. If Subscriber continues to object to the useof the new Sub-processor after having conducted the aforementioned assessment, Sanawill use reasonable efforts to make available to Subscriber a change in the Services orrecommend a commercially reasonable change to Subscriber’s configuration or use of theServices to avoid Processing of Personal Data by the objected-to new Sub-processorwithout unreasonably burdening Subscriber. If Sana is unable to make available suchchange within a reasonable period of time, which shall not exceed thirty (30) days,Subscriber may terminate the applicable Service Order Form(s) with respect only to thoseServices which cannot be provided by Sana without the use of the objected-to newSub-processor by providing written notice to Sana. Sana will refund Subscriber anyprepaid fees covering the remainder of the term of such Service Order Form(s) followingthe effective date of termination with respect to such terminated Services, withoutimposing a penalty for such termination on Subscriber.
+
+
+
+7.5 Sana shall ensure that all Sub-processors comply with the obligations imposed on Sanaunder this DPA. For the avoidance of doubt, Sana shall be liable for the acts and omissionsof its Sub-processors to the same extent Sana would be liable if performing the servicesof each Sub-processor directly under the terms of this DPA, unless otherwise set forth inthe Agreement.
 
 
 
@@ -372,15 +380,15 @@ Last updated: 15 April 2025
 
 
 
-8.1 If Restricted Transfers of Personal Data will be undertaken in connection with theAgreement, the Parties agree that the EU Standard Contractual Clauses shall bedeemed as incorporated into this DPA and shall apply to such Restricted Transferswithout further need for reference, incorporation or attachment and that by signing ofthe Agreement,, the Controller and the Processor are deemed to have executed thefollowing transfer mechanisms:
+8.1 If Restricted Transfers of Personal Data will be undertaken in connection with theAgreement, the Parties agree that the EU Standard Contractual Clauses shall be deemedas incorporated into this DPA and shall apply to such Restricted Transfers without furtherneed for reference, incorporation or attachment and that by signing of the Agreement, theController and the Processor are deemed to have executed the following transfermechanisms:
 
 
 
-8.1.1 EU Standard Contractual Clauses Module Two (which means EU Standard ContractualClauses sections I, II, III and IV (as applicable) to the extent they reference Module Two(Controller-to-Processor), where Subscriber and/or its Authorized Affiliate is aController and a data exporter, subject to the additional terms in Appendix C.
+8.1.1 EU Standard Contractual Clauses Module Two (which means EU Standard ContractualClauses sections I, II, III and IV (as applicable) to the extent they reference Module Two(Controller-to-Processor), where Subscriber and/or its Authorized Affiliate is a Controllerand a data exporter, subject to the additional terms in Appendix C (and, for SwissRestricted Transfers, Appendix E), except to the extent the transfer is covered by the DataPrivacy Framework or another valid Adequacy Decision).
 
 
 
-8.1.2 EU Standard Contractual Clauses Module Three (which means EU Standard ContractualClauses sections I, II, III and IV (as applicable) to the extent they reference Module Three(Processor-to-Processor), where Subscriber and/or its Authorized Affiliate is aProcessor acting on behalf of a data controller and a data exporter, subject to theadditional terms in Appendix C.
+8.1.2 EU Standard Contractual Clauses Module Three (which means EU Standard ContractualClauses sections I, II, III and IV (as applicable) to the extent they reference Module Three(Processor-to-Processor), where Subscriber and/or its Authorized Affiliate is a Processoracting on behalf of a data controller and a data exporter, subject to the additional terms inAppendix C (and, for Swiss Restricted Transfers, Appendix E), except to the extent thetransfer is covered by the Data Privacy Framework or another valid Adequacy Decision.
 
 
 
@@ -388,27 +396,7 @@ Last updated: 15 April 2025
 
 
 
-8.3 Sana shall closely follow the development regarding Restricted Transfers of PersonalData and, to the extent possible, implement any evolved requirements related to thetransfer of Personal Data to a sub-processor, including the adoption of additionalsecurity measures and the conducting of all required risk assessments of privacy lawsin the jurisdiction where the sub-processor is located, to ensure that the Services andthe use of the Services are compliant with Applicable Data Protection Laws.
-
-
-
-8.4 Sana agrees that it, at the time of concluding this DPA, has no reason to believe that thelegislation applicable to it or its sub-processors, including in any country to whichPersonal Data is transferred either by itself or through a sub-processor, prevents it fromfulfilling the instructions received from Subscriber and its obligations under the EUStandard Contractual Clauses. In the event of a change in this legislation which is likelyto have a substantial adverse effect on the warranties and obligations provided by theEU Standard Contractual Clauses, Sana agrees to notify the change to Subscriber assoon as it is aware, in which case Subscriber is entitled to suspend the transfer of dataand / or terminate the Agreement.
-
-
-
-9 INFORMATION SECURITY AND CONFIDENTIALITY
-
-
-
-9.1 Sana shall protect the Personal Data against accidental or unlawful destruction, loss,alteration, unauthorized disclosure of, or access to Personal Data transmitted, stored, orotherwise processed. The Personal Data shall also be protected against all other formsof unlawful processing.
-
-
-
-9.2 Sana shall assist Subscriber and fulfill its legal obligations regarding information securityunder Applicable Data Protection Laws. Sana shall thereby take appropriate technicaland organizational measures to maintain an adequate level of security for the
-
-protection of Personal Data, as set forth in Appendix B and the Policies. Sana regularly
-
-monitors compliance with Security Measures. Sana shall be obliged to ensure that only
+8.3 Sana shall closely follow the development regarding Restricted Transfers of Personal Data
 
 
 
@@ -416,11 +404,33 @@ monitors compliance with Security Measures. Sana shall be obliged to ensure that
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
+
+and, to the extent possible, implement any evolved requirements related to the transfer ofPersonal Data to a sub-processor, including the adoption of additional security measuresand the conducting of all required risk assessments of privacy laws in the jurisdictionwhere the sub-processor is located, to ensure that the Services and the use of theServices are compliant with Applicable Data Protection Laws.
 
 
 
-such staff and other representatives of Sana that directly require access to PersonalData in order to fulfill Sana' obligations in accordance with this DPA have access to suchinformation. Sana shall ensure that all persons authorized to process the Personal Datahave committed themselves to confidentiality or are under an appropriate statutoryobligation of confidentiality, and that all persons authorized to process Personal Datahave had sufficient and necessary training covering awareness of GDPR and dataprocessing agreements.
+8.4 Sana agrees that it, at the time of concluding this DPA, has no reason to believe that thelegislation applicable to it or its sub-processors, including in any country to whichPersonal Data is transferred either by itself or through a sub-processor, prevents it fromfulfilling the instructions received from Subscriber and its obligations under the EUStandard Contractual Clauses. In the event of a change in this legislation which is likely tohave a substantial adverse effect on the warranties and obligations provided by the EUStandard Contractual Clauses, Sana agrees to notify the change to Subscriber as soon asit is aware, in which case Subscriber is entitled to suspend the transfer of data and / orterminate the Agreement.
+
+
+
+8.5 Workday, Inc. (as the parent entity of Sana) is self-certified to and complies with the DataPrivacy Framework and will remain certified for the term of the Agreement.
+
+
+
+9 INFORMATION SECURITY AND CONFIDENTIALITY
+
+
+
+9.1 Sana shall protect the Personal Data against accidental or unlawful destruction, loss,alteration, unauthorized disclosure of, or access to Personal Data transmitted, stored, orotherwise processed. The Personal Data shall also be protected against all other forms ofunlawful processing.
+
+
+
+9.2 Sana shall assist Subscriber and fulfill its legal obligations regarding information securityunder Applicable Data Protection Laws. Sana shall thereby take appropriate technical andorganizational measures to maintain an adequate level of security for the protection ofPersonal Data, as set forth in Appendix B. Sana will maintain a security program thatconforms to Appendix B and to the controls set forth in the Audit Reports andCertifications. Sana regularly monitors compliance with Security Measures.
+
+
+
+9.3 Sana shall require screening of its personnel who may have access to Personal Data, andshall require such personnel (i) to Process Personal Data in accordance with Subscriber’sinstructions as set forth in this DPA, (ii) to receive appropriate training on theirresponsibilities regarding the handling and safeguarding of Personal Data, and (iii) to besubject to confidentiality obligations which survive their employment termination.
 
 
 
@@ -432,7 +442,17 @@ such staff and other representatives of Sana that directly require access to Per
 
 
 
-10.2 Sana may not respond to a Data Subject Request by itself and Sana may not in any wayact on behalf of or as a representative of Subscriber, except that Subscriber authorizesSana to redirect the Data Subject Request as necessary to allow Subscriber to responddirectly. Sana shall refer any Data Subject Requests to Subscriber to the extentpermissible under applicable law.
+10.2 Sana may not respond to a Data Subject Request by itself and Sana may not in any way act
+
+
+
+9
+
+Data Processing Agreement
+
+Last updated: 1 December 2026
+
+on behalf of or as a representative of Subscriber, except that Subscriber authorizes Sanato redirect the Data Subject Request as necessary to allow Subscriber to respond directly.Sana shall refer any Data Subject Requests to Subscriber to the extent permissible underapplicable law.
 
 
 
@@ -444,47 +464,27 @@ such staff and other representatives of Sana that directly require access to Per
 
 (a) Inform the Data Subject that it is not the Controller of the information,
 
+
+
 (b) Request that the Data Subject sends its request to the Controller, and
+
+
 
 (c) forward the original request to Subscriber without undue delay.
 
 
 
-10.5 To the extent Subscriber, in its use of the Services, does not have the ability to addressa Data Subject Request, Sana shall upon Subscriber’s request provide commerciallyreasonable efforts to assist Subscriber in responding to such Data Subject Request, tothe extent Sana is legally permitted to do so and the response to such Data SubjectRequest is required under Applicable Data Protection Laws. To the extent legallypermitted, Subscriber shall be responsible for any costs arising from Sana’s provision ofsuch assistance.
+10.5 To the extent Subscriber, in its use of the Services, does not have the ability to address aData Subject Request, Sana shall upon Subscriber’s request provide commerciallyreasonable efforts to assist Subscriber in responding to such Data Subject Request, to theextent Sana is legally permitted to do so and the response to such Data Subject Request isrequired under Applicable Data Protection Laws. To the extent legally permitted,Subscriber shall be responsible for any costs arising from Sana’s provision of suchassistance.
 
 
 
-11 DATA BREACH NOTIFICATIONS
+11 PERSONAL DATA BREACH NOTIFICATIONS
 
 
 
-11.1 The Processor shall notify the Controller without undue delay after becoming aware of,and in any event within 48 hours of discovering, any Personal Data Breach. Suchnotification shall as a minimum include the following:
+11.1 The Processor shall notify the Controller without undue delay after becoming aware of anyPersonal Data Breach in line with the Unauthorized Disclosure provision of the MSA.
 
-
-
-(i) a description of the nature of the Personal Data Breach, including: a description ofthe Personal Data Breach; an explanation of how it occurred; the date and time of thePersonal Data Breach; the date and time the Processor became aware of the PersonalData Breach; a description of how the Processor became aware of the Personal DataBreach; the type(s) of Personal Data affected by the Personal Data Breach; and thecategories and approximate number of Data Subjects that have been impacted by thePersonal Data Breach;
-
-
-
-9
-
-Data Processing Agreement
-
-Last updated: 15 April 2025
-
-
-
-(ii) a description of the likely consequences of the Personal Data Breach includingdamage to reputation, the risk of harm, financial loss and/or prejudice to a criminalinvestigation; and
-
-
-
-(iii) the measures taken or proposed by the Processor to address the Personal DataBreach, including, where appropriate, to mitigate its possible adverse effects.
-
-11.2 If for any reason the Processor is unable to provide any of the information referred to inClause 11.1 within the required timescale, the Processor shall provide a writtenexplanation to the Controller and use reasonable endeavours to provide all suchinformation as soon as possible and in any event within 48 hours. Notwithstanding theforegoing and for the avoidance of doubt, even where all information listed in Clause 11.1is not available to the Processor, the Processor shall notify and provide suchinformation that is available to the Controller within a 48 hour time period.
-
-
-
-11.3 In the event of a Personal Data Breach, the Processor will take all steps necessary tosecure and protect Subscriber Personal Data in order to limit the effects and impacts ofany Personal Data Breach, and to reasonably assist the Controller in meeting theController's obligations under applicable law, including in relation to any notification tosupervisory authorities and communications to Data Subjects regarding the PersonalData Breach as may be required under Applicable Data Protection Laws. In addition, theProcessor shall reasonably cooperate with Controller’s investigation into the PersonalData Breach and carry out its own investigation in accordance with Controller’sinstructions.
+11.2 The Processor shall take appropriate measures to address and mitigate the adverseeffects of the Personal Data Breach. To the extent Controller requires additionalinformation from Processor to meet its Personal Data Breach notification obligations underApplicable Data Protection Laws, Processor shall provide reasonable assistance to providesuch information to Controller taking into account the nature of Processing and theinformation available to Processor.
 
 
 
@@ -492,7 +492,7 @@ Last updated: 15 April 2025
 
 
 
-Sana shall, taking into account the nature of the Processing and the informationavailable to Sana, assist Subscriber in fulfilling Subscriber’s obligation to, whenapplicable, carry out data protection impact assessments and prior consultations withthe Supervisory Authority.
+Sana shall, taking into account the nature of the Processing and the information availableto Sana, assist Subscriber in fulfilling Subscriber’s obligation to, when applicable, carry outdata protection impact assessments and prior consultations with the SupervisoryAuthority.
 
 
 
@@ -500,21 +500,11 @@ Sana shall, taking into account the nature of the Processing and the information
 
 
 
-13.1 The Subscriber shall be entitled to take measures necessary, including On-Site Audits(as defined below), to verify that Sana is able to comply with its obligations under thisDPA.
+13.1 Where Sana has obtained the most recently issued security audit reports and othersecurity-relevant assessment reports and certifications for its Services that are preparedby independent third-party auditors or obtained by Sana from other independent thirdparties (“Audit Reports and Certifications”), Sana will make them available to Subscriberfor the applicable Service through the Workday Trust Center at
 
+https://compliance.workday.com (or any successor site) or upon Subscriber’s written
 
-
-13.2 Sana undertakes to make available to Subscriber all information and other assistancenecessary to demonstrate compliance with the obligations laid down in this DPA andallow for and contribute to audits conducted by Subscriber or another auditormandated by Subscriber, provided that the individuals performing the audits enter intoconfidentiality agreements or are bound by statutory obligations of confidentiality.
-
-
-
-13.3 Subscriber may request an on-site inspection of Sana’s Processing activities coveredby this DPA (“On-Site Audit”). An On-Site Audit may be conducted by Subscriber eitheritself or through a third party auditor, who is a third-party independent contractor thatis not a competitor of Sana, selected by Subscriber when:
-
-(a) the information available pursuant to 13.2 is not sufficient to demonstratecompliance with the obligations set out in this DPA and its Appendices;
-
-(b) Subscriber has received a notice from Sana of a Data Breach; or
-
-(c) such an audit is required by Applicable Data Protection Laws or by Subscriber’scompetent Supervisory Authority.
+request, subject to the confidentiality terms set forth in the MSA. The Audit Reports and
 
 
 
@@ -522,33 +512,13 @@ Sana shall, taking into account the nature of the Processing and the information
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
+
+Certifications may be updated from time to time, provided that no update will materiallydecrease the protections provided by the controls set forth in them during the term of theAgreement. The Audit Reports and Certifications constitute Sana’s ConfidentialInformation.
 
 
 
-Any On-Site Audits will be limited to Subscriber Data Processing and storage facilitiesoperated by Sana or any of Sana’s Affiliates.
-
-
-
-13.4 An On-Site Audit shall be conducted by Subscriber or its third-party auditor:
-
-(a) acting reasonably, in good faith, and in a proportional manner, taking into accountthe nature and complexity of the Services used by Subscriber;
-
-(b) up to one time per year with at least three weeks’ advance written notice. If anemergency justifies a shorter notice period, Sana will use good faith efforts toaccommodate the On-Site Audit request; and
-
-(c) during Sana’s normal business hours, under reasonable duration and shall notunreasonably interfere with Sana’s day-to-day operations.
-
-
-
-13.5 Before any On-Site Audit commences, Subscriber and Sana shall mutually agree uponthe scope, timing, and duration of the audit and the reimbursement rate for whichSubscriber shall be responsible. All reimbursement rates shall be reasonable, taking intoaccount the resources expended by or on behalf of Sana. Sana shall have the right toreasonably adapt the scope of any On-Site Audit to avoid or mitigate risks with respectto, and including, service levels, availability, and confidentiality of other Sanasubscribers’ information.
-
-
-
-13.6 Subscriber must promptly provide Sana with information regarding anynon-compliance discovered during the course of an On-Site Audit.
-
-
-
-13.7 Sana shall immediately inform Subscriber if, in its opinion, an instruction provided toSana when Subscriber exercises its rights under this Section 13, infringes ApplicableData Protection Laws.
+13.2 To the extent Sana has not obtained Audit Reports and Certifications for a Service, or thatSubscriber reasonably determines that the Audit Reports and Certifications are notsufficient to demonstrate compliance or to respond to a regulatory audit, Sana will allowSubscriber or an independent auditor appointed by Subscriber to conduct an audit,subject to the following: (a) Subscriber and Sana will mutually agree upon the scope,timing, duration, and control and evidence requirements; (b) Subscriber is responsible forall costs and fees related to such audit and will reimburse Sana for any services performedby Sana at Sana’s then-current rates; and (c) to the extent the audit is conducted by athird-party audit firm, (i) the third-party audit firm is not a competitor of Sana and (ii)Subscriber has, prior to such audit, entered into an agreement with such third-party auditfirm containing confidentiality terms no less protective than the confidentiality terms setforth in the MSA.
 
 
 
@@ -556,19 +526,23 @@ Any On-Site Audits will be limited to Subscriber Data Processing and storage fac
 
 
 
-14.1 The parties acknowledge and agree that, by executing the Agreement, Subscriberenters into this DPA on behalf of itself and, as applicable, in the name and on behalf ofits Authorized Affiliates, thereby establishing a separate DPA between Sana and eachsuch Authorized Affiliate subject to the provisions of the Agreement and this section 14and section 17.
+14.1 The parties acknowledge and agree that, by executing the Agreement, Subscriber entersinto this DPA on behalf of itself and, as applicable, in the name and on behalf of itsAuthorized Affiliates, thereby establishing a separate DPA between Sana and each suchAuthorized Affiliate subject to the provisions of the Agreement and this section 14 andsection 17.
 
 
 
-14.2 Each Authorized Affiliate agrees to be bound by the obligations under this DPA and, tothe extent applicable, the Agreement. For the avoidance of doubt, an AuthorizedAffiliate is not and does not become a party to the Agreement, and is a party only tothis DPA. However, Subscriber shall ensure that all access to and use of the Servicesand Content by Authorized Affiliates comply with the terms and conditions of theAgreement and any violation of the terms and conditions of the Agreement by anAuthorized Affiliate shall be deemed a violation by Subscriber.
+14.2 Each Authorized Affiliate agrees to be bound by the obligations under this DPA and, to theextent applicable, the Agreement. For the avoidance of doubt, an Authorized Affiliate is notand does not become a party to the Agreement, and is a party only to this DPA. However,Subscriber shall ensure that all access to and use of the Services and Content byAuthorized Affiliates comply with the terms and conditions of the Agreement and anyviolation of the terms and conditions of the Agreement by an Authorized Affiliate shall bedeemed a violation by Subscriber.
 
 
 
-14.3 The Subscriber that is the contracting party to the Agreement shall remain responsiblefor coordinating all communication with Sana under this DPA and be entitled to makeand receive any communication in relation to this DPA on behalf of its AuthorizedAffiliates.
+14.3 The Subscriber that is the contracting party to the Agreement shall remain responsible forcoordinating all communication with Sana under this DPA and be entitled to make andreceive any communication in relation to this DPA on behalf of its Authorized Affiliates.
 
 
 
-14.4 Where an Authorized Affiliate becomes a party to this DPA with Sana, it shall to theextent required under applicable Data Protection Laws and Regulations be entitled toexercise the rights and seek remedies under this DPA, subject to the following:
+14.4 Where an Authorized Affiliate becomes a party to this DPA with Sana, it shall to the extentrequired under applicable Data Protection Laws and Regulations be entitled to exercise therights and seek remedies under this DPA, subject to the following:
+
+
+
+14.4.1 Except where applicable Data Protection Laws and Regulations require the AuthorizedAffiliate to exercise a right or seek any remedy under this DPA against Sana directly byitself, the parties agree that (i) solely the Subscriber that is the contracting party to theAgreement shall exercise any such right or seek any such remedy on behalf of theAuthorized Affiliate, and (ii) the Subscriber that is the contracting party to the Agreementshall exercise any such rights under this DPA, not separately for each Authorized Affiliateindividually, but in a combined manner for itself and all of its Authorized Affiliates together
 
 
 
@@ -576,15 +550,13 @@ Any On-Site Audits will be limited to Subscriber Data Processing and storage fac
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
+
+(as set forth, for example, in section 14.4.2, below).
 
 
 
-14.4.1 Except where applicable Data Protection Laws and Regulations require the AuthorizedAffiliate to exercise a right or seek any remedy under this DPA against Sana directly byitself, the parties agree that (i) solely the Subscriber that is the contracting party to theAgreement shall exercise any such right or seek any such remedy on behalf of theAuthorized Affiliate, and (ii) the Subscriber that is the contracting party to theAgreement shall exercise any such rights under this DPA, not separately for eachAuthorized Affiliate individually, but in a combined manner for itself and all of itsAuthorized Affiliates together (as set forth, for example, in section 14.4.2, below).
-
-
-
-14.4.2 The parties agree that the Subscriber that is the contracting party to the Agreementshall, when carrying out an On-Site Audits, pursuant to section 13, of the proceduresrelevant to the protection of Personal Data, take all reasonable measures to limit anysubstantial disruption to Sana and its Sub-Processors by combining, to the extentreasonably possible, several audit requests carried out on behalf of itself and all of itsAuthorized Affiliates in one single audit.
+14.4.2 The parties agree that the Subscriber that is the contracting party to the Agreement shall,when carrying out an audit, pursuant to section 13, of the procedures relevant to theprotection of Personal Data, take all reasonable measures to limit any substantialdisruption to Sana and its Sub-Processors by combining, to the extent reasonablypossible, several audit requests carried out on behalf of itself and all of its AuthorizedAffiliates in one single audit.
 
 
 
@@ -592,7 +564,7 @@ Last updated: 15 April 2025
 
 
 
-The Processor will only Process Subscriber’s Personal Data for the term of the DPA. Theterm of this DPA shall coincide with the commencement of the Agreement and willremain in full force and effect until the later of the following: (a) the expiration ortermination of the Agreement; and (b) the Processor and its Sub-processors (if any) nolonger retain any Personal Data of the Subscriber in their possession or control.
+The Processor will only Process Subscriber’s Personal Data for the term of the DPA. Theterm of this DPA shall coincide with the commencement of the Agreement and will remainin full force and effect until the later of the following: (a) the expiration or termination ofthe Agreement; and (b) the Processor and its Sub-processors (if any) no longer retain anyPersonal Data of the Subscriber in their possession or control.
 
 
 
@@ -600,19 +572,23 @@ The Processor will only Process Subscriber’s Personal Data for the term of the
 
 
 
-16.1 The Processor shall, at the choice of the Controller, upon receipt of a written requestwithin 30 days of the end the provision of the Services relating to Processing, securelydelete or return all Personal Data to Controller. The Processor shall in any event deleteall copies of Personal Data in its systems within 3 months of the effective date oftermination of the Agreement unless Applicable Data Protection Laws require storage ofPersonal Data after termination.
+16.1 The Processor shall, at the choice of the Controller, upon receipt of a written requestwithin 30 days of the end the provision of the Services relating to Processing, securelydelete or return all Personal Data to Controller. The Processor shall in any event delete allcopies of Personal Data in its systems within 3 months of the effective date of terminationof the Agreement unless Applicable Data Protection Laws require storage of Personal Dataafter termination.
 
 
 
-16.2 If return or destruction is impracticable or incidentally prohibited by a valid legal order,Sana shall take measures to inform Subscriber and block such Personal Data from anyfurther processing (except to the extent necessary for its continued hosting orprocessing required by applicable law) and shall continue to appropriately protect thePersonal Data remaining in its possession, custody, or control and, where any authorizedsub-processor continues to possess Personal Data, require the authorizedsub-processor to take the same measures that would be required of Sana.
+16.2 If return or destruction is impracticable or incidentally prohibited by a valid legal order,Sana shall take measures to inform Subscriber and block such Personal Data from anyfurther processing (except to the extent necessary for its continued hosting or processingrequired by applicable law) and shall continue to appropriately protect the Personal Dataremaining in its possession, custody, or control and, where any authorized sub-processorcontinues to possess Personal Data, require the authorized sub-processor to take thesame measures that would be required of Sana.
 
 
 
-16.3 Upon request by Subscriber, Sana shall provide a written notice of the measures takenregarding the Personal Data upon completion of the processing as set out in Section 14.1above.
+16.3 Upon request by Subscriber, Sana shall provide a written notice of the measures takenregarding the Personal Data upon completion of the processing as set out in Section 16.1above.
 
 
 
-16.4 Archival Copies: If Sana is required by law to retain archival copies of Subscriber datafor tax or similar regulatory purposes, Sana shall (i) not use the archived information forany other purpose; and (ii) remain bound by its obligations under this agreement,including, but not limited to, its obligations to protect the information using appropriatesafeguards and to notify Subscriber of any Security Incident involving the information.
+16.4 If Sana is required by law to retain archival copies of Subscriber data for tax or similarregulatory purposes, Sana shall (i) not use the archived information for any other purpose;and (ii) remain bound by its obligations under this agreement, including, but not limited to,its obligations to protect the information using appropriate safeguards and to notifySubscriber of any Personal Data Breach involving the information.
+
+
+
+16.5 All Subscriber data deleted by Sana will be securely deleted using an industry-acceptedpractice designed to prevent data from being recovered using standard disk and filerecovery utilities (e.g., secure overwriting, degaussing of magnetic media in anelectromagnetic flux field of 5000+ GER, shredding, or mechanical disintegration). Withrespect to Subscriber data encrypted in compliance with this DPA, Sana may delete data
 
 
 
@@ -620,11 +596,9 @@ The Processor will only Process Subscriber’s Personal Data for the term of the
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
 
-
-
-16.5 Deletion Standard: All Subscriber data deleted by Sana will be securely deleted using anindustry-accepted practice designed to prevent data from being recovered usingstandard disk and file recovery utilities (e.g., secure overwriting, degaussing of magneticmedia in an electromagnetic flux field of 5000+ GER, shredding, or mechanicaldisintegration). With respect to Subscriber data encrypted in compliance with this DPA,Sana may delete data by permanently and securely deleting all copies of the encryptionkeys.
+by permanently and securely deleting all copies of the encryption keys.
 
 
 
@@ -632,17 +606,7 @@ Last updated: 15 April 2025
 
 
 
-17.1 Each Party’s and all of its Affiliates’ liability, taken together in the aggregate, arising outof or related to this DPA, and all DPAs between Authorized Affiliates and Sana, whetherin contract, tort or under any other theory of liability, shall be subject to the limitationsset out in art. 82 of EU GDPR.
-
-
-
-17.2 Notwithstanding the aforementioned, Sana’s liability towards the Subscriber under thisDPA, whether in contract, tort or under any other theory of liability, shall be subject to
-
-the limitations of liability set out in the MSA as the Liability Super Cap.
-
-
-
-17.3 For the avoidance of doubt, Sana’s and its Affiliates’ total liability for all claims fromSubscriber and all of its Authorized Affiliates arising out of or related to the Agreementand all DPAs shall apply in the aggregate for all claims under both the Agreement and allDPAs established under the Agreement, including by Subscriber and all AuthorizedAffiliates, and, in particular, shall not be understood to apply individually and severally toSubscriber and/or to any Authorized Affiliate that is a contractual party to any suchDPA.
+17.1 Subscriber’s remedies (including those of its Affiliates) with respect to any breach by Sana(including any breach caused by Sana’s Affiliates or sub-processors) of the applicableterms of this DPA, and the overall aggregate liability of Sana and its Affiliates arising out of,or in connection with the Agreement (including this DPA) will be subject to any aggregatelimitation of liability that has been agreed between the Parties under the Agreement.
 
 
 
@@ -652,7 +616,7 @@ the limitations of liability set out in the MSA as the Liability Super Cap.
 
 18.1 This DPA shall be governed by and construed in accordance with Swedish law, withoutregard to the conflict of law rules.
 
-18.2 To the extent that any provisions contained in this DPA or the Agreement conflict withthe EU Standard Contractual Clauses, the provisions of the EU Standard ContractualClauses shall prevail.
+18.2 To the extent that any provisions contained in this DPA or the Agreement conflict with theEU Standard Contractual Clauses, the provisions of the EU Standard Contractual Clausesshall prevail.
 
 
 
@@ -660,99 +624,79 @@ the limitations of liability set out in the MSA as the Liability Super Cap.
 
 
 
-\________________
-
-
-
 13
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
 
 
 
-APPENDIX A.1 - SPECIFICATION OF DATA PROCESSING FOR SANA LEARN
+APPENDIX A - SPECIFICATION OF DATA PROCESSING
 
 
 
-1 Instructions
+A. LIST OF PARTIES
 
 
 
-1.1 Short description of the service and the purposes of the processing
+Data exporter
 
-The purpose of processing is Sana’s provision of Services to the Subscriber under theAgreement. Sana shall only process Personal Data as required to provide the Services inaccordance with the Agreement.
+Data exporter: Subscriber
+
+Relevant activities: Use of Sana Learn.
+
+Signature and Date: By entering into the Agreement, data exporter is deemed to have signed theSCCs incorporated herein as of the effective date of the Agreement.
+
+Data exporter role: Controller, or Processor where section 1.3 of this DPA applies.
 
 
 
-1.2 Categories of Personal Data
+Data importer
 
-● User:
+Data importer: Sana
 
-○ Name
+Relevant activities: Provide and support the Services.
 
-○ Email
+Signature and Date: By entering into the Agreement, data importer is deemed to have signed theSCCs incorporated herein as of the effective date of the Agreement.
 
-○ Username
+Data importer role: Processor (or sub-processor where section 1.3 of this DPA applies).
 
-○ Password
 
-○ Alphanumeric identifier
 
-○ Profile picture
+B. DESCRIPTION OF TRANSFER
 
-○ Custom attributes from Subscriber’s pre-approved integrations
 
-● Content:
 
-○ In-meeting content: video, audio, images, chat, text, recordings, transcriptions,interactive card responses, files
+Categories of data subjects whose personal data is transferred
 
-○ Self-paced content: video, audio, images, chat, text, interactive card responses,files
+Natural persons authorized by Subscriber to administer and use the Services, including:
 
-○ Search queries: end-user’s submitted queries
 
-○ Third-party content: Content from Subscriber’s pre-approved integrations
 
-● Performance:
+1. Subscriber’s employees.
 
-○ Time
+2. Subscriber’s third parties, such as contractors, consultants and advisors.
 
-○ Completion data
+3. Subscriber’s customers.
 
-○ Progress
 
-○ Course and path assignments
 
-○ Favorites
+Categories of personal data transferred
 
-● Device:
+Subscriber determines the categories of Personal Data Processed within the Services. Typically, forall categories of data subjects, the transferred personal data will include the categories of dataidentified below:
 
-○ IP-address
 
-○ City and country
 
-○ Device type
+1. User data: name; email address; username; password; alphanumeric identifier; profilepicture; custom attributes from Subscriber’s pre-approved integrations.
 
-○ MAC address
+2. Content data: in-meeting content (video, audio, images, chat, text, recordings,transcriptions, interactive card responses, files); self-paced content (video, audio,images, chat, text, interactive card responses, files); search queries submitted byend-users; third-party content from Subscriber’s pre-approved integrations.
 
-● Activity:
+3. Performance data: time; completion data; progress; course and path assignments;favorites.
 
-○ Event logs (e.g., action taken, event type, event location, timestamp, client UUID,user ID, and channel ID)
+4. Device data: IP address; city and country; device type; MAC address.
 
-○ Cookies
-
-○ Session information (e.g., frequency, average and actual duration, quantity,quality, network activity, and network connectivity)
-
-○ Session facilitator/participant ID
-
-● Support:
-
-○ Troubleshooting subject
-
-○ Problem description
-
-○ Post-session feedback (score of 1-5 and free text)
+5. Activity data: event logs (e.g., action taken, event type, event location, timestamp, clientUUID, user ID and channel ID); cookies; session information (e.g., frequency, average andactual duration, quantity, quality, network activity and network connectivity); session
 
 
 
@@ -760,39 +704,67 @@ The purpose of processing is Sana’s provision of Services to the Subscriber un
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
+
+facilitator/participant ID.
+
+6. Support data: troubleshooting subject; problem description; post-session feedback(score of 1–5 and free text); user-supplied attachments (e.g., recordings, transcripts,screenshots, text, post-session feedback).
 
 
 
-○ User-supplied attachments (e.g., recordings, transcripts or screenshots, text,post-session feedback)
+Sensitive data transferred (if applicable) and applied restrictions or safeguards that fully takeinto consideration the nature of the data and the risks involved, such as for instance strictpurpose limitation, access restrictions (including access only for staff having followedspecialized training), keeping a record of access to the data, restrictions for onward transfersor additional security measures.
+
+Taking into consideration the nature of the data and the risk of varying likelihood and severity for therights and freedoms of natural persons, Sana has implemented the technical and organizationalmeasures described in Appendix B to ensure an appropriate level of protection for such data.
 
 
 
-1.3 Categories of data subjects
+Frequency of the transfer (e.g. whether the data is transferred on a one-off or continuousbasis)
 
-Sana will process Personal Data regarding Subscriber’s end-users of the Services, whichincludes the following categories of data subjects:
-
-● Natural persons who are authorized to administer and use the Services:
-
-○ Subscriber’s employees
-
-○ Subscriber’s third-parties, such as contractors, consultants, advisors
-
-○ Subscriber’s customers
+Transfers will be made on a continuous basis.
 
 
 
-1.4 Processing operations
+Nature of the processing
+
+Sana acts as a processor for the Personal Data Subscriber submits electronically into the Services orprovides to Sana in connection with the Agreement. Sana will collect, store, organize and analyze thePersonal Data in order to:
 
 
 
-Sana will collect, store, organize, and analyze the Personal Data for the purposeindicated above, as included in the Agreement and in accordance with instructions ofSubscriber.
+1. set up, operate, maintain and support the Services;
+
+2. store Personal Data in secure data centers; and
+
+3. provide the Services.
 
 
 
-1.5 Location of processing operations
+Purpose(s) of the data transfer and further processing
 
-Sweden and as specified in Sana Sub-processors.
+Provision of the Services to Subscriber under the Agreement. Sana shall only process Personal Dataas required to provide the Services in accordance with the Agreement and Subscriber’sdocumented instructions.
+
+
+
+The period for which the personal data will be retained, or, if that is not possible, the criteriaused to determine that period
+
+Personal Data will be retained for the term of this DPA in accordance with section 15 of this DPA, andreturned or deleted in accordance with section 16 of this DPA.
+
+
+
+For transfers to (sub-) processors, also specify subject matter, nature and duration of theprocessing
+
+The subject matter and duration of the processing are set out above within this Appendix A.1.Personal Data is processed in Sweden and in the locations specified in the Sana Sub-processors list(currently located at https://sanalabs.com/download/legal/subprocessors.pdf), which also furtherparticularizes the nature of the specific sub-processing services.
+
+
+
+C. COMPETENT SUPERVISORY AUTHORITY
+
+
+
+Identify the competent supervisory authority/ies in accordance with Clause 13
+
+
+
+The competent supervisory authority is determined in accordance with the “Clause 13 –Supervision” section of Appendix C of this DPA, unless required otherwise by Appendix D (UK
 
 
 
@@ -800,83 +772,9 @@ Sweden and as specified in Sana Sub-processors.
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
 
-
-
-APPENDIX A.2 - SPECIFICATION OF DATA PROCESSING FOR SANA AGENTS
-
-
-
-1 Instructions
-
-
-
-1.1 Short description of the Services and the purposes of the processing
-
-
-
-The Services include:
-
-
-
-1\. Sana Agents, i.e. web-based solutions for:
-
-
-
-● Editing content,
-
-● search and answer,
-
-● generative responses,
-
-● semantic search and source tagging,
-
-● document upload and storage,
-
-● user access controls and permissions,
-
-● meeting transcription and,
-
-● search and usage analytics.
-
-
-
-2\. Support services.
-
-
-
-Sana shall process Personal Data on behalf of the Subscriber for the purpose of providingthe Support Services.
-
-
-
-1.2 Categories of Personal Data
-
-● User: Your name, email, username, password, alphanumeric identifiers, profilepicture, and other attributes that are provided when using the Services. Suchpersonal data might also be collected from third-party systems per the Subscriber'sInstruction.
-
-● Content: Video, text, audio, and image files; end-user’s search queries; third-partycontent from Subscriber’s or Guest’s pre-approved integrations.
-
-● Usage (Support purposes): Data about activity on and use of our Services, such asapp launches within our Services, including page history, search history, productinteraction, crash data, performance and other diagnostic data, and other Usagedata.
-
-● Device (Support purposes): IP address, city and country, device type, MAC address.
-
-● Other Information You Provide to Us for Support Services: Details such as thecontent of your communications with Sana, including interactions with customersupport and contacts through social media channels.
-
-
-
-1.3 Categories of data subjects
-
-
-
-Sana will process Personal Data regarding the Subscriber’s end-users of the Services,which includes the following categories of data subjects:
-
-
-
-Natural persons who are authorized to administer and use the Services:
-
-● Subscriber’s employees
-
-● Subscriber’s third parties, such as contractors, consultants, advisors
+Personal Data) or the provisions applicable to transfers subject to Swiss data protection law.
 
 
 
@@ -884,35 +782,7 @@ Natural persons who are authorized to administer and use the Services:
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
-
-
-
-● Subscriber’s customers
-
-
-
-1.4 Processing operations
-
-
-
-Sana will collect, store, organize, and analyze the Personal Data for the purpose indicatedabove, as included in the Agreement and in accordance with instructions of the Subscriber.
-
-
-
-1.5 Location of processing operations
-
-
-
-Sweden and as specified in Sana Sub-processors.
-
-
-
-17
-
-Data Processing Agreement
-
-Last updated: 15 April 2025
+Last updated: 1 December 2026
 
 
 
@@ -920,315 +790,35 @@ APPENDIX B - SECURITY MEASURES
 
 
 
-Our obligations to Subscriber are to ensure a continuous high quality delivery of our services,built on the highest level of security and resilience. We use the latest technology to make sureour infrastructure is reliable, and Subscriber data is protected.
+The Universal Security Exhibit published at
+
+https://www.workday.com/en-us/legal/universal-contract-terms-and-conditions/index.html (or
+
+any successor location), as updated by Workday from time to time (the “Security Exhibit”), isincorporated by reference into, and forms, this Appendix B, provided that no update willmaterially decrease the protections provided by the controls set forth in the Security Exhibitduring the term of the Agreement.
 
 
 
-This document describes the technical and organizational security measures and controlsimplemented by Sana to protect Personal Data and ensure the ongoing confidentiality, integrityand availability of Sana' products and services.
+For the purposes of construing the Security Exhibit:
 
 
 
-More details on the security measures and controls by Sana to secure Subscriber data are
+1) references to “Workday” shall be read as including Sana, and references to Workday’ssecurity program, employees, workforce members, production systems and businessarrangements shall be read as including those of Sana;
 
-available in the Sana Labs Trust Center.
+2) “Covered Data” means Subscriber Data and any other Personal Data Processed by Sana onbehalf of Subscriber in accordance with the Agreement and this DPA;
 
+3) “Covered Service” means the Services (and, where applicable, any professional or consultingservices) provided by Sana under the Agreement;
 
+4) “Agreement” has the meaning given in this DPA; and
 
-Sana reserves the right to revise these technical and organizational measures at any time,without notice unless required under applicable laws, so long as any such revisions will notmaterially reduce or weaken the protection provided for Personal Data that Sana processes inproviding its products and services.
-
-
-
-Sub-processors
+5) if any updated version of the Security Exhibit uses different terms for the data or services towhich it applies, those terms shall be read as references to Covered Data and the CoveredService respectively, and any reference to “Customer” shall be read as a reference toSubscriber.
 
 
 
-Sana engages carefully vetted sub-processors for specific purposes to enhance Sana Services
-
-provided to Subscribers. For a list of sub-processors, please see Sana Sub-processors.
-
-
-
-Business continuity management
-
-
-
-Data backup is one of the pillars of Sana' IT continuity plan. Trained personnel manage and followup on the automated backup execution to ensure the integrity, confidentiality, and accuracy ofthe backup data. Backups are taken daily. Personal Data is kept in backups for the first 30 days ofthe backup time, after which all Personal Data is removed from the backup, and the originalbackup is securely deleted. .
-
-
-
-Another pillar is the streamlined IT incident response and disaster recovery processes that arecarried out in case a serious incident occurs.
-
-
-
-Sana continually works on keeping processes updated, measured and improved. The continuityplan is tested in tabletop and live exercises annually and based on regular risk assessments.
-
-
-
-Sana has a high degree of IT digitization with all internal services and tools being digitallyaccessible using Google Accounts’ SAML-based Federated SSO. As a result, most employees cancontinue to work from other locations even if Sana' offices are closed or not accessible due to anextreme event.
-
-
-
-Supplier relationship management
-
-
-
-Sana ensures that industry-standard security requirements are met by external suppliers duringthe procurement process. A contract with a chosen supplier addresses the demands on thesupplier's IT environment,information security measures, security certifications in place. Thesupplier shall present and account for their technology, routines, and processes as well asIT,information security policies and continuous improvement of their practices. Non-disclosureagreements and other relevant regulatory agreements are signed by the supplier before theservice is taken into service. Sana conducts regular supplier reviews, control of suppliers' accessrights and other aspects of the agreement with the supplier. Suppliers agree to carry outassignments in accordance with the provisions specified in applicable laws and regulations in thecountry where the assignments are performed.
-
-
-
-18
+17
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
-
-
-
-Information security management
-
-
-
-Sana uses an Information Security Management System (ISMS) certified under ISO/IEC27001:2022 as the basis for all company security routines, procedures and policies.. The ISO/IEC27001:2022 standard provides guidelines and general principles for planning, implementing,maintaining, and continuously improving information security in the organization.
-
-
-
-For technical security implementation and uniform coverage of systems in scope, Sana hasimplemented a set of technical controls and procedures that has been SOC 2 Type 2 certified.
-
-
-
-System access control
-
-
-
-Measures that prevent unauthorized persons from accessing IT systems:
-
-
-
-● When provisioning access, Sana adheres to the principle of least privilege and role-basedaccess control — meaning our employees are only authorized to access data that theyreasonably must handle in order to fulfill their job responsibilities.
-
-● Sana enforces multi-factor authentication for access to systems with highly confidentialdata, including our production environment which handlesPersonal Data.
-
-
-
-Physical access control
-
-
-
-Measures to prevent physical access of unauthorized persons to IT systems that handle PersonalData:
-
-
-
-● Sana partners with industry-leading data center and cloud infrastructure providers.Access to all data centers is strictly controlled. All data centers are equipped with24x7x365 surveillance and biometric access control systems. Additionally, all providersare ISO27001, ISO27017, ISO27018, SOC2 Type II, PCI DSS, and CSA STAR certified.
-
-● Data centers are equipped with at least N+1 redundancy for power, networking, andcooling infrastructure.
-
-● Sana replicates data across four separate, physically independent, and highly securelocations, ensuring high availability, and protection from local failures such as poweroutages and fires.
-
-Measures to prevent physical access of unauthorized persons to physical office locations:
-
-
-
-● Sana ensures that only authorized persons can access physical office locations throughcomprehensive physical and identity access management consisting of redundantkey-card access points, video surveillance, and 24/7 identity management.
-
-● Sana ensures effective and timely onboarding and offboarding of employees, contractors,and third parties, including the provision of relevant security trainings for said personneland immediate return and / or destruction of sensitive documents and access cardsupon termination.
-
-
-
-Data access control in Sana products
-
-
-
-Measures to ensure that persons authorized to use Sana products have access only to thePersonal Data pursuant to their access rights:
-
-
-
-● For local users, Sana utilizes programmatic enforcement of strong passwords that meetindustry-standard complexity requirements..
-
-
-
-19
-
-Data Processing Agreement
-
-Last updated: 15 April 2025
-
-
-
-● Recovery of lost passwords is done by requesting a signed link to the user’s emailaccount so that no passwords are sent in plain text over email, chat, phone, or any othercommunication method.
-
-● Sana ensures passwords for local users are hashed (and salted) securely and stored in asecure database.
-
-● For single sign-on users, authentication is performed using SAML 2.0 protocol - bycontacting the Identity Provider service. This approach ensures that Sana does not storeuser passwords, and relies on a single enterprise identity.
-
-● Sana uses a variety of best-in-breed tools for vulnerability scanning, logging, monitoring,malicious activity detection.
-
-● Sana utilizes firewalls to segregate unwanted traffic from entering the network, andcreate separation between the network zones. A dedicated network segment DMZ forinternet-facing infrastructure is used to further protect internal systems protectingsensitive data and limit any lateral movement from resources in this zone in case of asecurity event.
-
-
-
-Data transmission control in Sana products
-
-
-
-Measures to ensure that Personal Data cannot be read, copied, altered, or deleted byunauthorized persons during electronic transmission or during transport or storage of data, andthat those areas can be controlled and identified where transmission of Personal Data is to bedone via data transmission systems:
-
-
-
-● Subscriber data at rest is encrypted with AES-256, and data in transit is encrypted withTLS 1.2+.
-
-● Encryption keys (for data in rest and data in transit) are stored securely within theEU-located digital infrastructure.
-
-● We also sign the data to ensure its integrity when feasible;
-
-
-
-Entry control
-
-
-
-Measures to ensure that it can be subsequently reviewed and determined if and from whomPersonal Data was entered, altered, or deleted in the IT system:
-
-● Access to production systems is audited and accounted for at all times.
-
-● Logs are centrally stored and indexed. Critical logs, such as security logs, are retained forat least 2 months. Logs can be traced back to unique identities with timestamps toinvestigate nonconformities or security events.
-
-
-
-Availability control
-
-
-
-Measures to ensure that Personal Data are protected against accidental destruction or loss:
-
-
-
-● Sana saves a full backup copy of production data daily to ensure rapid recovery in theevent of a large-scale disaster. Incremental/point-in-time recovery is available for allprimary databases. Backups are encrypted-in-transit and at rest using strongencryption.
-
-● Sana' patch management process ensures that production systems are patched at leastonce every month. Monitoring, alerting, and routine vulnerability scanning occurs toensure that all product infrastructure is patched consistently.
-
-
-
-20
-
-Data Processing Agreement
-
-Last updated: 15 April 2025
-
-
-
-● When necessary, Sana patches infrastructure in an expedited manner in response to thedisclosure of critical vulnerabilities to ensure system uptime is preserved.
-
-● Customer environments are logically separated at all times. Subscribers are not able toaccess accounts other than those given authorization credentials.
-
-
-
-Separation control
-
-
-
-Measures to ensure that Personal Data collected for different purposes can be processedseparately:
-
-
-
-● Sana employs different data processing systems for different purposes. These systemsare architecturally (logical and physically) separated. All systems require validauthorization to be accessed.
-
-● To ensure against the unintentional amalgamation of data, Sana separates development,testing, staging, and production environments.
-
-
-
-Risk management
-
-
-
-Sana conducts the following risk management activities: :
-
-
-
-● Periodic reviews and assessments of risks; monitoring and maintaining compliance withSana' policies and procedures.
-
-● Periodic, effective reporting of information security conditions and compliance to seniorinternal management.
-
-● Periodic security risk management training, including but not limited to data protectionfor all employees, including an initial onboarding training for new employees to review andensure compliance with up-to-date security risk management procedures and policies.
-
-● central IT policy covering guidelines for Internet usage.
-
-
-
-Operations security
-
-
-
-Sana has implemented numerous controls and protections to ensure that the Services,independent of Subscriber Data, will not transmit Malicious Code.
-
-
-
-Measures to ensure the appropriate operations security safeguarding against malicious codeinclude but are not limited to:
-
-
-
-● Sana has different systems and methods to protect the IT infrastructure againstmalicious code, including antivirus scanners, spam filters, timely security updates, andpersonnel security training.
-
-● Sana uses active monitoring to ensure that antivirus scanners and spam filters are activeand updated.
-
-● Sana IT automatically installs the latest security updates on systems and applications tominimize the risk for exploitation of vulnerabilities.
-
-● Sana, as part of basic training, ensures all employees and contractors take periodictraining covering the identification of malicious code, common exploits and malware.
-
-
-
-Measures to ensure that the appropriate operations security safeguarding email in place includebut are not limited to:
-
-
-
-● Sana utilizes world-leading email security services to protect all inbound and outboundemails from malware.
-
-
-
-21
-
-Data Processing Agreement
-
-Last updated: 15 April 2025
-
-
-
-● Sana leverages email spam filtering services to guard against spam, virus, and phishingattacks.
-
-● Employees of Sana are instructed to notify security staff about any emails that reachedtheir inbox and are suspected to be infected or harmful. If confirmed, the email sender isblocked and quarantined. The initial verification and assessment of whether an email ismalicious or not is automated and based on the rules but rather based on thecompetency of each Sana employee — educated on a periodic basis to identify harmfulemails.
-
-
-
-Security regarding personnel
-
-
-
-Sana ensures that personnel complies with the laws and regulations of their employmentcountry, and that they l abide by the relevant terms and conditions of supplier and customeragreements:
-
-
-
-● Sana' personnel are required to conduct themselves in a manner consistent with thecompany’s guidelines regarding confidentiality, business ethics, appropriate usage, andprofessional standards. Sana conducts reasonably appropriate background checks to theextent legally permissible and in accordance with applicable local labor law and statutoryregulations.
-
-● Personnel is required to execute a confidentiality agreement and must acknowledgereceipt of, and compliance with, Sana' confidentiality and privacy policies.
-
-● Personnel is provided with security training. Sana' personnel will not process customerdata without authorization.
-
-
-
-Retention of Personal Data
-
-
-
-Unless otherwise agreed between the During the term of the DPA, the Personal Data processedby Sana will be subject to the retention requirements of the Services and as per this Appendix Band the Agreement with Subscriber. After the termination or expiration of the DPA, Section 15 ofthe DPA shall apply.
-
-
-
-22
-
-Data Processing Agreement
-
-Last updated: 15 April 2025
-
-
+Last updated: 1 December 2026
 
 Appendix C - Information required for the EU Standard Contractual Clauses
 
@@ -1239,8 +829,6 @@ Module Two
 
 
 For the purposes of EU Standard Contractual Clauses Module 2, the Parties agree the following:
-
-
 
 Clause reference Option selected
 
@@ -1260,17 +848,17 @@ final documented instructions at the time of signature of the
 
 Agreement to Sana for the Processing of Personal Data. Any
 
-additional or alternate instructions must be consistent with the
+additional or alternate instructions must be consistent with
 
-terms of this DPA and the Agreement. For the purposes of
+the terms of this DPA and the Agreement. For the purposes of
 
-clause 8.1(a), the instructions by Subscriber to Process Personal
+clause 8.1(a), the instructions by Subscriber to Process
 
-Data are set out in section 4.1 of this DPA and include onward
+Personal Data are set out in section 4.1 of this DPA and
 
-transfers to a third party located outside EU / EEA for the
+include onward transfers to a third party located outside EU /
 
-purpose of the performance of the Services.
+EEA for the purpose of the performance of the Services.
 
 
 
@@ -1288,13 +876,7 @@ Subscriber only upon Subscriber’s written request.
 
 
 
-Clause 8.9 - Audits of SCCs The Parties agree that the audits described in clause 8.9 of the
-
-EU Standard Contractual Clauses shall be carried out in
-
-accordance with the audit provisions as agreed in the
-
-Agreement.
+Clause 8.9 - Audits of SCCs
 
 
 
@@ -1302,27 +884,43 @@ Clause 9(a) –
 
 Use of sub-processors
 
-Option 2 under clause 9 shall apply. For the purposes of clause
-
-9(a), Processor has Controller’s general authorization to engage
-
-Sub-processors in accordance with section 8 of this DPA.
-
-Processor shall make available to Controller the current list of
-
-Sub-processors in accordance with section 8 of this DPA.
 
 
+The Parties agree that the audits described in clause 8.9 of
 
-Pursuant to clause 9(a), Controller acknowledges and expressly
+the EU Standard Contractual Clauses shall be carried out in
 
-agrees that Processor may engage new Sub-processors as
+accordance with the audit provisions as agreed in section 13
 
-described in sections 8 of this DPA. Processor shall inform
+of this DPA.
 
-Controller of any changes to Sub-processors following the
 
-procedure provided for in section 8 of this DPA.
+
+Option 2 under clause 9 shall apply. For the purposes of
+
+clause 9(a), Processor has Controller’s general authorization
+
+to engage Sub-processors in accordance with section 8 of
+
+this DPA. Processor shall make available to Controller the
+
+current list of Sub-processors in accordance with section 8
+
+of this DPA.
+
+
+
+Pursuant to clause 9(a), Controller acknowledges and
+
+expressly agrees that Processor may engage new
+
+Sub-processors as described in sections 8 of this DPA.
+
+Processor shall inform Controller of any changes to
+
+Sub-processors following the procedure provided for in
+
+section 7 of this DPA.
 
 
 
@@ -1334,11 +932,11 @@ This optional redress clause is not selected.
 
 
 
-23
+18
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
 
 
 
@@ -1350,23 +948,23 @@ Clause 13 - Supervision Clause 13 shall apply as follows:
 
 Supervisory Authority with responsibility for ensuring
 
-compliance by Subscriber with EU GDPR as regards the
+compliance by Subscriber with EU GDPR as regards
 
-data transfer shall act as competent Supervisory
+the data transfer shall act as competent Supervisory
 
 Authority.
 
 ● If Subscriber is not established in an EU Member State,
 
-but falls within the territorial scope of application of EU
+but falls within the territorial scope of application of
 
-GDPR in accordance with art. 3.2 and has appointed a
+EU GDPR in accordance with art. 3.2 and has
 
-representative pursuant to art. 27.1, the Supervisory
+appointed a representative pursuant to art. 27.1, the
 
-Authority of the Member State in which the
+Supervisory Authority of the Member State in which
 
-representative within the meaning of art. 27.1 is
+the representative within the meaning of art. 27.1 is
 
 established shall act as competent Supervisory
 
@@ -1374,15 +972,15 @@ Authority.
 
 ● If Subscriber is not established in an EU Member State,
 
-but falls within the territorial scope of application of EU
+but falls within the territorial scope of application of
 
-GDPR in accordance with art. 3.2 without however
+EU GDPR in accordance with art. 3.2 without however
 
-having to appoint a representative pursuant to art. 27.1,
+having to appoint a representative pursuant to art.
 
-the Swedish Authority for Privacy Protection (“IMY”)
+27.1, the Swedish Authority for Privacy Protection
 
-shall act as competent Supervisory Authority.
+(“IMY”) shall act as competent Supervisory Authority.
 
 ● If Subscriber is in the United Kingdom or falls within the
 
@@ -1400,23 +998,35 @@ protection laws and regulations of Switzerland ("Swiss
 
 Data Protection Laws and Regulations”), the Swiss
 
-Federal Data Protection and Information Commissioner
+Federal Data Protection and Information
 
-shall act as competent Supervisory Authority insofar as
+Commissioner shall act as competent Supervisory
 
-the relevant data transfer is governed by Swiss data
+Authority insofar as the relevant data transfer is
 
-protection laws and regulations.
+governed by Swiss data protection laws and
+
+regulations.
 
 
 
-Clause 15(1)(a) - Notification For the purposes of clause 15(1)(a), Sana shall notify Subscriber
+Clause 15(1)(a) - Notification For the purposes of clause 15(1)(a), Sana shall notify
 
-(only) and not the Data Subject(s) in case of government
+Subscriber (only) and not the Data Subject(s) in case of
 
-access requests. Subscriber shall be solely responsible for
+government access requests. Subscriber shall be solely
 
-promptly notifying the Data Subject as necessary.
+responsible for promptly notifying the Data Subject as
+
+necessary.
+
+
+
+19
+
+Data Processing Agreement
+
+Last updated: 1 December 2026
 
 
 
@@ -1428,21 +1038,13 @@ Law section of the Agreement. If the Agreement is not
 
 governed by a EU Member State law, the EU Standard
 
-Contractual Clauses shall be governed by the law of one of the
+Contractual Clauses shall be governed by the law of one of
 
-EU Member States, provided such law allows for third-party
+the EU Member States, provided such law allows for
 
-beneficiary rights. The Parties agree that this shall be the law of
+third-party beneficiary rights. The Parties agree that this shall
 
-Sweden.
-
-
-
-24
-
-Data Processing Agreement
-
-Last updated: 15 April 2025
+be the law of Sweden.
 
 
 
@@ -1460,13 +1062,15 @@ venue section of the Agreement. If the Agreement does not
 
 designate an EU Member State court as having exclusive
 
-jurisdiction to resolve any dispute or lawsuit arising out of or in
+jurisdiction to resolve any dispute or lawsuit arising out of or
 
-connection with this Agreement, the Parties agree that the
+in connection with this Agreement, the Parties agree that the
 
 courts of Sweden shall have exclusive jurisdiction to resolve
 
-any dispute arising from the EU Standard Contractual Clauses.
+any dispute arising from the EU Standard Contractual
+
+Clauses.
 
 
 
@@ -1476,17 +1080,15 @@ Appendix The Appendix shall be completed as follows:
 
 ● The contents of the list of parties in the MSA shall form
 
-Annex I.A to the EU Standard Contractual Clauses.
+Annex I.A to the EU Standard Contractual Clauses. ● The
 
-● The contents of Appendix A of this DPA shall form
+contents of Appendix A of this DPA shall form Annex I.B to
 
-Annex I.B to the EU Standard Contractual Clauses.
+the EU Standard Contractual Clauses. ● The contents of
 
-● The contents of this table section “Clause 13 -
+this table section “Clause 13 - Supervision” shall form
 
-Supervision” shall form Annex I.C to the EU Standard
-
-Contractual Clauses.
+Annex I.C to the EU Standard Contractual Clauses.
 
 ● The contents of Appendix B shall form Annex II to the
 
@@ -1506,51 +1108,57 @@ Additional Terms for EU Standard Contractual Clauses Module 3
 
 For the purposes of SCC Module 3 (only), the Parties agree the following:
 
-
-
 Clause reference Option selected
 
 
 
-Clause 8.1(a) Subscriber hereby informs Sana that it acts as Processor under
+20
 
-the instructions of the relevant Controller in respect of
+Data Processing Agreement
+
+Last updated: 1 December 2026
+
+
+
+Clause 8.1(a) Subscriber hereby informs Sana that it acts as Processor
+
+under the instructions of the relevant Controller in respect of
 
 Personal Data. Subscriber warrants that its Processing
 
-instructions as set out in the Agreement and this DPA, including
+instructions as set out in the Agreement and this DPA,
 
-its authorizations to Sana for the appointment of
+including its authorizations to Sana for the appointment of
 
 Subprocessors in accordance with this DPA, have been
 
-authorized by the relevant Controller. Subscriber shall be solely
+authorized by the relevant Controller. Subscriber shall be
 
-responsible for forwarding any notifications received from Sana
+solely responsible for forwarding any notifications received
 
-to the relevant Controller where appropriate.
+from Sana to the relevant Controller where appropriate.
 
 
 
-Clause 8.6(c) and (d), Sana shall provide notification of a personal data breach
+Clause 8.6(c) and (d),
+
+
+
+Clause 8.9
+
+
+
+Sana shall provide notification of a Personal Data breach
 
 concerning Personal Data Processed by Sana to Subscriber.
 
 
 
-Clause 8.9 All enquiries from the relevant Controller shall be provided to
+All enquiries from the relevant Controller shall be provided to
 
-Sana by Subscriber. If Sana receives an enquiry directly from a
+Sana by Subscriber. If Sana receives an enquiry directly from
 
-Controller, it shall forward the enquiry to Subscriber and
-
-
-
-25
-
-Data Processing Agreement
-
-Last updated: 15 April 2025
+a Controller, it shall forward the enquiry to Subscriber and
 
 
 
@@ -1560,29 +1168,27 @@ such enquiry from the relevant Controller where appropriate.
 
 
 
-Clause 10 Subject to section 9 of this DPA, Sana shall notify Subscriber
+Clause 10 Subject to section 10 of this DPA, Sana shall notify Subscriber
 
-about any request it has received directly from a Data Subject
+about any request it has received directly from a Data
 
-without obligation to handle it (unless otherwise agreed), but
+Subject without obligation to handle it (unless otherwise
 
-shall not notify the relevant Controller. Subscriber shall be
+agreed), but shall not notify the relevant Controller.
 
-solely responsible for cooperating with the relevant Controller
+Subscriber shall be solely responsible for cooperating with
 
-in fulfilling the relevant obligations to respond to any such
+the relevant Controller in fulfilling the relevant obligations to
 
-request.
+respond to any such request.
 
 
 
-26
+21
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
-
-
+Last updated: 1 December 2026
 
 Appendix D - Information required for the UK Approved Addendum
 
@@ -1590,9 +1196,13 @@ In accordance with section 17 of the UK Approved Addendum, the Parties agree tha
 
 
 
-Table reference in UK
+Table reference in
 
-Approved Addendum
+UK Approved
+
+Addendum
+
+
 
 Section Information to complete the table
 
@@ -1608,23 +1218,41 @@ Table 1: Parties Parties'
 
 details
 
-Name and address of the parties can be found at the
+Name and address of the parties can be found at
 
-"Parties" section on the first page of the MSA.
+the "Parties" section on the first page of the MSA.
 
 
 
-Table 2: Addendum EU
+Table 2: Addendum
 
-SCCs
+EU SCCs
 
-Addendum
 
-EU Standard
 
-Contractual
+Table 3: Appendix
 
-Clauses
+Information
+
+
+
+Addendu
+
+m EU
+
+Standard
+
+Contractu
+
+al Clauses
+
+
+
+Annex 1A –
+
+List of
+
+parties
 
 
 
@@ -1638,53 +1266,43 @@ Appendix Information and with only the following
 
 modules, clauses or optional provisions of the EU
 
-Standard Contractual Clauses brought into effect for
+Standard Contractual Clauses brought into effect
 
-the purposes of this Addendum".
-
-
-
-The terms used in the paragraph above have the same
-
-meaning as in the UK Approved Addendum and details
-
-of the "Appendix Information", "clauses" and "optional
-
-provisions" are set out in Appendix C to this DPA.
+for the purposes of this Addendum".
 
 
 
-Table 3: Appendix
+The terms used in the paragraph above have the
 
-Information
+same meaning as in the UK Approved Addendum
 
-Annex 1A –
+and details of the "Appendix Information", "clauses"
 
-List of
+and "optional provisions" are set out in Appendix C
 
-parties
+to this DPA.
 
 
 
 Name, address and contact person’s name, position
 
-and contact details can be found on the first page of
+and contact details can be found on the first page
 
-the MSA and the Service Order Form.
-
-
-
-Activities relevant to the data transferred under these
-
-clauses and the role (controller/processor) can be
-
-found in Appendix A to this DPA.
+of the MSA and the Service Order Form.
 
 
 
-Signature and date can be found in the signatory page
+Activities relevant to the data transferred under
 
-of the Service Order Form.
+these clauses and the role (controller/processor)
+
+can be found in Appendix A to this DPA.
+
+
+
+Signature and date can be found in the signatory
+
+page of the Service Order Form.
 
 
 
@@ -1694,9 +1312,11 @@ Information
 
 Annex 1B –
 
-Description
+Descriptio
 
-of transfer
+n of
+
+transfer
 
 
 
@@ -1712,17 +1332,17 @@ safeguards applied to special categories of Personal
 
 Data can be found in the security measures
 
-referenced for satisfying the completion of Annex II of
+referenced for satisfying the completion of Annex II
 
-the EU standard contractual clauses (see below).
+of the EU standard contractual clauses (see below).
 
 
 
-27
+22
 
 Data Processing Agreement
 
-Last updated: 15 April 2025
+Last updated: 1 December 2026
 
 
 
@@ -1736,9 +1356,11 @@ Technical
 
 and
 
-organisation
+organisati
 
-al measures
+on al
+
+measures
 
 including
 
@@ -1746,15 +1368,19 @@ technical
 
 and
 
-organisation
+organisati
 
-al measures
+on al
+
+measures
 
 to ensure
 
-the security
+the
 
-of the data
+security of
+
+the data
 
 
 
@@ -1778,7 +1404,11 @@ processors
 
 
 
-See Sana Sub-processors.
+For the purposes of Table 4 of Part One of the
+
+Approved Addendum, neither Party may end the UK
+
+Approved Addendum when it changes.
 
 
 
@@ -1790,7 +1420,7 @@ Ending this
 
 Addendum
 
-when the UK
+when the Uk
 
 Approved
 
@@ -1800,12 +1430,134 @@ Changes
 
 
 
-For the purposes of Table 4 of Part One of the UK
-
-Approved Addendum, neither Party may end the UK
-
-Approved Addendum when it changes.
+See Sana Sub-processors.
 
 
 
-28
+23
+
+Data Processing Agreement
+
+Last updated: 1 December 2026
+
+
+
+Appendix E - Information required for transfers subject to Swiss data protection law
+
+
+
+This Appendix E applies to any transfer of Personal Data that is subject to the Swiss Federal Acton Data Protection of 25 September 2020 (SR 235.1) and its implementing ordinances (the“FADP”) to a country or recipient that is not recognised under Annex 1 of the Swiss DataProtection Ordinance (SR 235.11) as providing an adequate level of protection (a “SwissRestricted Transfer”).
+
+
+
+For each Swiss Restricted Transfer, the EU Standard Contractual Clauses, as incorporated undersection 8 of this DPA and completed in accordance with Appendix C of this DPA, shall applywith the adaptations set out in the table below. Where a Swiss Restricted Transfer is alsosubject to the EU GDPR, the EU Standard Contractual Clauses shall apply to it to the standardof the EU GDPR, subject to the adaptations set out in the table below.
+
+
+
+Clause reference Adaptation
+
+
+
+Modules Module Two and/or Module Three of the EU Standard Contractual
+
+Clauses shall apply, as set out in section 8.1 of this DPA.
+
+
+
+Clause 13 and Annex
+
+I.C – Supervision
+
+Where the Swiss Restricted Transfer is governed by the FADP, the
+
+Swiss Federal Data Protection and Information Commissioner
+
+(“FDPIC”) shall act as competent supervisory authority.
+
+Where the Swiss Restricted Transfer is also governed by the EU
+
+GDPR, the FDPIC and the supervisory authority determined in
+
+accordance with Appendix C of this DPA shall act as competent
+
+supervisory authorities in parallel, each within the scope of its own
+
+competence.
+
+
+
+Clause 17 – Governing
+
+law
+
+The law of Sweden, as set out in Appendix C of this DPA, shall apply
+
+to all claims, including claims relating to Swiss Restricted Transfers
+
+that are subject only to the FADP. The Parties confirm that the law of
+
+Sweden allows for and grants rights as a third-party beneficiary.
+
+
+
+Clause 18(b) – Choice
+
+of forum and
+
+jurisdiction
+
+
+
+The courts designated in Appendix C of this DPA shall apply.
+
+
+
+Clause 18(c) – Actions
+
+by Data Subjects
+
+The term “Member State” shall not be interpreted in such a way as to
+
+exclude Data Subjects habitually resident in Switzerland from the
+
+possibility of bringing legal proceedings for their rights in their place
+
+of habitual residence. The courts of Switzerland shall be an
+
+alternative place of jurisdiction for such Data Subjects.
+
+
+
+24
+
+Data Processing Agreement
+
+Last updated: 1 December 2026
+
+Clause reference Adaptation
+
+
+
+References to the EU
+
+GDPR
+
+Insofar as a Swiss Restricted Transfer is subject to the FADP,
+
+references in the EU Standard Contractual Clauses to Regulation
+
+(EU) 2016/679 shall be understood as references to the FADP, and
+
+references to the competent supervisory authority shall be
+
+understood as references to the FDPIC.
+
+
+
+Annexes Annexes I.A, I.B, II and III to the EU Standard Contractual Clauses shall
+
+be completed as set out in Appendix C of this DPA.
+
+
+
+25
