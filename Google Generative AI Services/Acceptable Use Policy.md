@@ -1,7 +1,9 @@
+Note: We are updating the Generative AI Prohibited Use Policy on 5 January 2027. See a [preview of the updated policy](https://policies.google.com/terms/generative-ai/use-policy/update?hl=en-GB&gl=IE).
+
 Generative AI-Prohibited Use Policy
 ===================================
 
-Last modified: 17 December 2024
+Last modified: 17 December 2024 | [Archived versions](https://policies.google.com/terms/generative-ai/use-policy/archive?hl=en-GB&gl=IE)
 
 Generative AI models can help you explore, learn, and create. We expect you to engage with them in a responsible, legal, and safe manner. The following restrictions apply to your interactions with generative AI in the Google products and services that refer to this policy.
 
