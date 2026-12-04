@@ -21,7 +21,7 @@ Contents
 16.  [16\. Contact Us](#16-contact-us)
 17.  [17\. Updates To Privacy Policy](#17-updates-to-privacy-policy)
 
-**First Published: September 14, 2026 | Last Updated: September 22, 2026 | Effective for existing accounts: October 7, 2026 (or later, as described in the Terms)**
+**Last Updated: December 2, 2026 | Prior versions: [September 22, 2026](https://stackblitz.com/privacy-policy-2026-09-22) · [September 14, 2026](https://stackblitz.com/privacy-policy-2026-09-14) · [May 12, 2026](https://stackblitz.com/privacy-policy-2026-05-12)**
 
 ### 1\. Introduction
 
@@ -53,6 +53,8 @@ We collect information you provide directly, including:
 *   billing and payment information,
     
 *   communications with us (support requests, feedback),
+    
+*   if you opt in to text or other mobile messages, your mobile number, your messaging preferences, records of your consent and opt-out requests, and any replies you send to our messages (see Section 8.D),
     
 *   prompts, code, configuration files, and other content submitted through the Services, and related interaction data generated when you use AI Features (such as error messages and correction or “fix” traces).
     
@@ -123,7 +125,7 @@ For accounts to which Section 5.C applies, the model-development and dataset-lic
 
 #### C. AI Model Development and Data Licensing
 
-Scope; Bolt Model Development Content. The model-development and dataset-licensing practices in this Section 5.C apply only to “Bolt Model Development Content”: (i) AI Input you submit through Bolt; (ii) AI Output generated through Bolt; (iii) related interaction data generated in connection with your use of Bolt AI Features, including error messages, correction or fix traces, tool invocations, and edit histories; and (iv) project files, code, and configuration to the extent submitted to or processed by Bolt AI Features. Content used solely through [www.StackBlitz.com](https://www.stackblitz.com/) or other non-Bolt Services, including the StackBlitz SDK and embeddable editor and the WebContainer API, is not Bolt Model Development Content and is not used for the model-development or dataset-licensing purposes described in this Section 5.C. If you use a project created or stored through StackBlitz with Bolt, only content submitted to or processed by Bolt AI Features, together with related Bolt interaction data, is Bolt Model Development Content.
+Scope; Bolt Model Development Content. The model-development and dataset-licensing practices in this Section 5.C apply only to “Bolt Model Development Content”: (i) AI Input you submit through Bolt; (ii) AI Output generated through Bolt; (iii) related interaction data generated in connection with your use of Bolt AI Features, including error messages, correction or fix traces, tool invocations, and edit histories; and (iv) project files, code, and configuration to the extent submitted to or processed by Bolt AI Features. Content used solely through [www.StackBlitz.com](https://www.stackblitz.com/) or other non-Bolt Services, including the StackBlitz SDK and embeddable editor and the WebContainer API, is not Bolt Model Development Content and is not used for the model-development or dataset-licensing purposes described in this Section 5.C. If you use a project created or stored through StackBlitz with Bolt, only content submitted to or processed by Bolt AI Features, together with related Bolt interaction data, is Bolt Model Development Content. Mobile numbers, messaging opt-in data, and the content of Mobile Messages (as defined in Section 8.D) are not Bolt Model Development Content.
 
 AI Model Development. Unless you opt out and subject to the regional and consent rules below, we may use Bolt Model Development Content that is eligible under “Prospective Application” below to train, fine-tune, evaluate, benchmark, and improve artificial-intelligence models developed by or for StackBlitz. This processing is separate from the operational and safety uses described above and is subject to the controls described in this Section 5.
 
@@ -143,7 +145,7 @@ Bolt Forge. Bolt Forge is a mode of the AI Features available on eligible plans 
 
 #### D. Third-Party AI Providers
 
-StackBlitz relies on third-party AI service providers to deliver certain Bolt AI Features. These providers process AI Input solely to provide services to StackBlitz are subject to contractual confidentiality and data protection obligations, and process AI Input only to generate responses for you and are contractually prohibited from using it to train their own models. If a provider also licenses datasets from us, it receives those datasets only in de-identified form under the dataset-licensing terms described in Section 5.C and Section 8.B.
+StackBlitz relies on third-party AI service providers to deliver certain Bolt AI Features. These providers process AI Input solely to provide services to StackBlitz, are subject to contractual confidentiality and data protection obligations, and process AI Input only to generate responses for you and are contractually prohibited from using it to train their own models. If a provider also licenses datasets from us, it receives those datasets only in de-identified form under the dataset-licensing terms described in Section 5.C and Section 8.B.
 
 ### 6\. Legal Bases and Regional Processing Requirements
 
@@ -174,6 +176,8 @@ We process personal information for the following purposes:
     
 *   to communicate with users, including support and service-related notices;
     
+*   if you opt in, to send you the Mobile Messages you requested, to process your opt-out and help requests, and to keep records of your consent and opt-out choices, as described in Section 8.D;
+    
 *   to monitor, analyze, secure, troubleshoot, and improve the operational performance, reliability, and safety of the Services;
     
 *   for accounts located outside the European Economic Area, the United Kingdom, and Switzerland, unless you opt out (or, for Forge Content, in accordance with your consent when enabling Bolt Forge), to use Bolt Model Development Content that is eligible under Section 5.C to train artificial-intelligence models and to prepare de-identified datasets licensed to third parties, as described in Section 5;
@@ -193,11 +197,19 @@ We share information with trusted service providers who perform services on our 
 
 #### B. AI Training Data Licensees
 
-Unless you have opted out as described in Section 5 (and, for Forge Content, in accordance with your consent when enabling Bolt Forge), we may disclose datasets derived from Bolt Model Development Content that is eligible under Section 5.C to third parties, such as AI developers and researchers, that license datasets from us for artificial-intelligence research and for the development, training, evaluation, and improvement of artificial-intelligence models. All such datasets are de-identified as described in Section 5 before disclosure, and recipients are contractually prohibited from attempting to re-identify the data and from further disclosing it except under the same restrictions. We do not license datasets derived from content associated with accounts located in the European Economic Area, the United Kingdom, or Switzerland.
+Unless you have opted out as described in Section 5 (and, for Forge Content, in accordance with your consent when enabling Bolt Forge), we may disclose datasets derived from Bolt Model Development Content that is eligible under Section 5.C to third parties, such as AI developers and researchers, that license datasets from us for artificial-intelligence research and for the development, training, evaluation, and improvement of artificial-intelligence models. All such datasets are de-identified as described in Section 5 before disclosure, and recipients are contractually prohibited from attempting to re-identify the data and from further disclosing it except under the same restrictions. We do not license datasets derived from content associated with accounts located in the European Economic Area, the United Kingdom, or Switzerland. Licensed datasets never include mobile numbers, messaging opt-in data, or the content of Mobile Messages (see Section 8.D).
 
 #### C. Legal and Business Transfers
 
 We may disclose information if required by law or in connection with a merger, acquisition, or sale of assets.
+
+#### D. Mobile Numbers and Messaging
+
+If you opt in to receive text messages from Bolt, or messages through another messaging channel we offer, such as WhatsApp (together, “Mobile Messages”), we use your mobile number to send the types of Mobile Messages you agreed to, such as notifications about your builds and account or, if you separately opt in, promotional messages. We also use it to process your opt-out and help requests and to keep records of your consent and opt-out choices, which we retain as described in Section 11.
+
+We do not sell or share your mobile number or messaging opt-in data with third parties or affiliates for marketing or promotional purposes. We share this information only with service providers and messaging platforms that help us deliver Mobile Messages, host our systems, and provide customer support, who may use it only to provide those services to us, or when required by law. All other categories of sharing, selling, and licensing described in this Privacy Policy, including in Sections 4, 5, 8.B, and 15 and business transfers under Section 8.C, exclude text messaging originator opt-in data and consent, other messaging opt-in data, and mobile numbers collected for Mobile Messages; this information will not be shared with any third parties. We do not use mobile numbers, messaging opt-in data, or the content of Mobile Messages to develop or train AI models, and we do not include them in any dataset we license.
+
+You can opt out at any time by replying STOP to any of our text messages or by emailing [support@stackblitz.com](mailto:support@stackblitz.com), or, for other channels, as described when you opt in. If your mobile number is in Canada, we send promotional Mobile Messages only with your express consent. Section 2.6 of the [Terms](https://stackblitz.com/terms-of-service) contains the terms of our messaging program, including message frequency, rates, and how to get help.
 
 ### 9\. International Data Transfers
 
@@ -232,6 +244,8 @@ We retain personal information and user content for as long as necessary to prov
 
 **Backups and Residual Copies.** Residual copies of personal information and user content may persist in backups, logs, or archival systems for a limited period following deletion or account termination. Such data will not be used for active processing except as necessary for security, fraud prevention, or legal compliance.
 
+**Messaging Records.** We retain records of your messaging consent and opt-out requests (such as your mobile number, the date and time, and the consent language shown to you) for as long as needed to comply with law and to show that we honored your choices, including after you opt out, close your account, or ask us to delete your personal information, to the extent applicable law permits.
+
 Users may request deletion of personal information by contacting us. Data deletion requests are handled in accordance with the time frame required by law. Retention periods are determined based on the nature of the data, the purposes for which it is processed, and applicable legal requirements.
 
 ### 12\. Do-Not-Track Signals
@@ -263,21 +277,17 @@ You may exercise these rights by contacting us at [privacy@stackblitz.com](mailt
 
 If you are located in Switzerland, you may have rights under the Swiss Federal Act on Data Protection, subject to applicable conditions and exceptions, including rights to request information about processing, correction of inaccurate data, deletion or destruction or restriction of processing in appropriate circumstances, objection to processing, and data portability where the statutory conditions are met. You may also report data-protection concerns to the Swiss Federal Data Protection and Information Commissioner (FDPIC).
 
-To protect privacy and security, we may take steps to verify your identity before fulfilling your request. Requests may be subject to certain exceptions or limitations permitted by applicable law.
-
-Authorized agents may submit requests on behalf of individuals where permitted by law, provided we are able to verify the agent’s authority.
-
-We will not discriminate against you for exercising your privacy rights.
+The identity-verification, authorized-agent, and non-discrimination terms in Section 15 also apply to requests under this Section 14.
 
 ### 15\. U.S. State Privacy Rights
 
 Residents of certain U.S. states, including California, may have rights under applicable privacy laws, such as the California Consumer Privacy Act (CCPA) and California Privacy Rights Act (CPRA). These rights may include the right to know, access, correct, delete, or obtain a copy of personal information we collect, and the right to opt out of certain data uses.
 
-StackBlitz does not sell personal information as defined under the CCPA. Datasets licensed to third parties under the AI training and data licensing practices described in Section 5 are derived only from Bolt Model Development Content and are de-identified in accordance with the CCPA before disclosure; because we maintain that data in de-identified form, do not attempt to re-identify it, and contractually require recipients to commit to the same, we do not treat that licensing as the sale of personal information. If our practices change such that we sell personal information, we will update this Privacy Policy and provide any notices and opt-out mechanisms required by law. However, we may share limited identifiers or device information with advertising or analytics partners to support marketing or promotional campaigns. Where required by law, users may opt out of such sharing, which may constitute “sharing” for cross-context behavioral advertising under the CPRA. You may opt out of such sharing by contacting us at [privacy@stackblitz.com](mailto:privacy@stackblitz.com) or through a browser-based Global Privacy Control (GPC) signal, which we honor as described in Section 12.
+StackBlitz does not sell personal information as defined under the CCPA. Datasets licensed to third parties under the AI training and data licensing practices described in Section 5 are derived only from Bolt Model Development Content and are de-identified in accordance with the CCPA before disclosure; because we maintain that data in de-identified form, do not attempt to re-identify it, and contractually require recipients to commit to the same, we do not treat that licensing as the sale of personal information. If our practices change such that we sell personal information, we will update this Privacy Policy and provide any notices and opt-out mechanisms required by law. However, we may share limited identifiers or device information with advertising or analytics partners to support marketing or promotional campaigns. We do not share mobile numbers or messaging opt-in data with advertising or analytics partners (see Section 8.D). Where required by law, users may opt out of such sharing, which may constitute “sharing” for cross-context behavioral advertising under the CPRA. You may opt out of such sharing by contacting us at [privacy@stackblitz.com](mailto:privacy@stackblitz.com) or through a browser-based Global Privacy Control (GPC) signal, which we honor as described in Section 12.
 
 Requests may be submitted to [privacy@stackblitz.com](mailto:privacy@stackblitz.com). Appeals may be submitted by replying to our response or contacting us with “Privacy Appeal” in the subject line.
 
-To protect privacy and security, we may take steps to verify your identity before fulfilling your request. Requests may be subject to certain exceptions or limitations permitted by applicable law.
+To protect privacy and security, we may take steps to verify your identity before fulfilling your request, except that we do not require identity verification for requests to opt out of sale or sharing. Requests may be subject to certain exceptions or limitations permitted by applicable law.
 
 Authorized agents may submit requests on behalf of individuals where permitted by law, provided we are able to verify the agent’s authority.
 
