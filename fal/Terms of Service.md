@@ -12,7 +12,7 @@ Resources
 
 ![](https://cdn.prod.website-files.com/6a72ef21c470312422dea9b3/6a73ad9ca14711f5050e1e60_bg%20shape%20large.svg)
 
-[Blog](https://fal.ai/blog)[Learn](https://fal.ai/learn)[Events](https://fal.ai/events)[Grants](https://fal.ai/grants)[Careers](https://fal.ai/careers)[Changelog](https://fal.ai/changelog)[GenMedia Report v2](https://fal.ai/gen-media-report-volume-2)
+[Blog](https://fal.ai/blog)[MCP](https://fal.ai/mcp)[Learn](https://fal.ai/learn)[Events](https://fal.ai/events)[Grants](https://fal.ai/grants)[Careers](https://fal.ai/careers)[Changelog](https://fal.ai/changelog)[GenMedia Report v2](https://fal.ai/gen-media-report-volume-2)
 
 [Contact Sales](https://fal.ai/contact-sales)[Get Started](https://fal.ai/dashboard)
 
@@ -36,9 +36,9 @@ Resources
 
 ![](https://cdn.prod.website-files.com/6a72ef21c470312422dea9b3/6a73ad9ca14711f5050e1e60_bg%20shape%20large.svg)
 
-[Blog](https://fal.ai/blog)[Learn](https://fal.ai/learn)[Events](https://fal.ai/events)[Grants](https://fal.ai/grants)[Careers](https://fal.ai/careers)[Changelog](https://fal.ai/changelog)[GenMedia Report v2](https://fal.ai/gen-media-report-volume-2)
+[Blog](https://fal.ai/blog)[MCP](https://fal.ai/mcp)[Learn](https://fal.ai/learn)[Events](https://fal.ai/events)[Grants](https://fal.ai/grants)[Careers](https://fal.ai/careers)[Changelog](https://fal.ai/changelog)[GenMedia Report v2](https://fal.ai/gen-media-report-volume-2)
 
-[Blog](https://fal.ai/blog)[Learn](https://fal.ai/learn)[Events](https://fal.ai/events)[Grants](https://fal.ai/grants)[Careers](https://fal.ai/careers)[Changelog](https://fal.ai/changelog)[GenMedia Report v2](https://fal.ai/gen-media-report-volume-2)
+[Blog](https://fal.ai/blog)[MCP](https://fal.ai/mcp)[Learn](https://fal.ai/learn)[Events](https://fal.ai/events)[Grants](https://fal.ai/grants)[Careers](https://fal.ai/careers)[Changelog](https://fal.ai/changelog)[GenMedia Report v2](https://fal.ai/gen-media-report-volume-2)
 
 [Get Started](https://fal.ai/dashboard)[Contact Sales](https://fal.ai/contact-sales)
 
@@ -308,7 +308,7 @@ Image Models
 
 Video Models
 
-[AI Video Generator](https://fal.ai/tools/ai-video-generator)[Seedance 2.5 API](https://fal.ai/seedance-2.5)[MiniMax H3 Max](https://fal.ai/minimax-h3-max)[Kling 4.0](https://fal.ai/kling-4)[FLUX 3 Max](https://fal.ai/flux-3-max)[Wan 3.0](https://fal.ai/wan-3)[LTX 2.5](https://fal.ai/ltx-2.5)[Explore video models](https://fal.ai/pixverse-v6)[PixVerse V6](https://fal.ai/pixverse-v6)
+[AI Video Generator](https://fal.ai/tools/ai-video-generator)[Seedance 2.5 API](https://fal.ai/seedance-2.5)[MiniMax H3 Max](https://fal.ai/minimax-h3-max)[Kling 4.0](https://fal.ai/kling-4)[FLUX 3 Max](https://fal.ai/flux-3-max)[HappyWan](https://fal.ai/happy-wan)[LTX 2.5](https://fal.ai/ltx-2.5)[Explore video models](https://fal.ai/pixverse-v6)[PixVerse V6](https://fal.ai/pixverse-v6)
 
 Labs
 
@@ -325,3 +325,5 @@ Social
 features and labels, 2026. All Rights Reserved. [Terms of Service](https://fal.ai/legal/terms-of-service) and [Privacy Policy](https://fal.ai/legal/privacy-policy).
 
 [](https://fal.ai/)
+
+Copy logo as SVG
