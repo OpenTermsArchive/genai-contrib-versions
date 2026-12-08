@@ -40,7 +40,7 @@ This policy provides information about how and when we, our service providers, a
 
 We use cookies to manage the Services and to collect information about you and your use of the Services. Cookies help us to recognize you, customize or personalize your experience, market additional products or services to you, and analyze the use of our Services to make it more useful to you. Cookies may also allow us to collect demographic and statistical data and provide this information to our service providers to help deliver their services.
 
-We use cookies for the following purposes. You can also visit our [cookies table](https://support.anthropic.com/en/articles/9020432) to learn more.
+We use cookies for the following purposes. You can also visit our [cookies table](https://privacy.claude.com/en/articles/10023541-what-cookies-does-anthropic-use) to learn more.
 
 Purpose
 
