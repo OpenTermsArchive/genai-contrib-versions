@@ -153,15 +153,20 @@ We have implemented the procedures described in the Digital Millennium Copyright
 
 We will terminate or disable your use of our Services in appropriate circumstances if we deem you to be a repeat copyright infringer.
 
-Notices must be sent to:
+You can submit a Notice of Infringing Material  to Stability AI’s Designated Agent through any one of the following methods:
+
+1.  Online Form (Preferred): Submit your copyright infringement notification directly through [this form](https://forms.gle/BFtE4wsCVgic8r7F9). Counter-Notices can be submitted through [this form](https://forms.gle/BgXhYxXM62ekqnCRA).
+    
+2.  Email: Send your written notice to [copyright@stability.ai](mailto:copyright@stability.ai).
+    
+3.  Mail: Send physical documentation via mail to the address provided below.
+    
 
 Attn: Stability Designated Agent
 
 Stability AI US Services Corporation c/o Legal
 
 Address: 10250 Constellation Blvd., Suite 2300, Los Angeles, CA 90067
-
-Email: [legal@stability.ai](mailto:legal@stability.ai)
 
 ### **11\. Disclaimer of Warranties, Limitations of Liability, and Indemnity**
 
