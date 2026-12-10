@@ -3,12 +3,12 @@ Last updated: 9 December 2026
 Cookie policy
 =============
 
-This Cookie Policy describes what kinds of cookies and similar technologies OpenAI uses in connection with our Services (as defined in our [Privacy Policy⁠⁠](https://openai.com/policies/privacy-policy/)), and how you can manage them. This Cookie Policy does not address how we process your personal information outside of our usage of cookies. To learn more about how we process your personal information, please read our [Privacy Policy⁠⁠](https://openai.com/policies/privacy-policy/).
+This Cookie Policy describes what kinds of cookies and similar technologies OpenAI uses in connection with our Services (as defined in our [Privacy Policy⁠⁠](https://openai.com/policies/privacy-policy/)) and how you can manage them. This Cookie Policy does not address how we process your personal information outside our usage of cookies. To learn more about how we process your personal information, please read our [Privacy Policy⁠⁠](https://openai.com/policies/privacy-policy/).
 
 Types of cookies
 ----------------
 
-Cookies are small text files that may be placed on your device when you interact with online services. They can help websites remember details about your visit, such as your preferred language or when you logged in, which can enhance your experience on subsequent visits. Cookies can also be used for other purposes, such as troubleshooting errors, better understanding service usage, and supporting marketing efforts. Cookies set directly by us are called first-party cookies. We also use third-party cookies, which originate from a domain different from the one you are currently visiting. Similar technologies, such as pixels, web beacons, sharing of device IDs and other identifiers via APIs or local storage, can also be used for these purposes. For simplicity, we also refer to these technologies as “cookies” in this Cookie Policy.
+Cookies are small text files that may be placed on your device when you interact with online services. They can help websites remember details about your visit, such as your preferred language or when you logged in, which can enhance your experience on subsequent visits. Cookies can also be used for other purposes, such as troubleshooting errors, better understanding service usage and supporting marketing efforts. Cookies set directly by us are called first-party cookies. We also use third-party cookies, which originate from a domain different from the one you are currently visiting. Similar technologies, such as pixels, web beacons, sharing of device IDs and other identifiers via APIs or local storage, can also be used for these purposes. For simplicity, we also refer to these technologies as ‘cookies’ in this Cookie Policy.
 
 Necessary cookies
 -----------------
@@ -75,8 +75,8 @@ These cookies are required to operate our Services. For example, they allow us t
 | [OpenAI](https://openai.com/policies/privacy-policy/) | dotcom-did | 1 year | Service functionality | openai.com |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | oai-sidebar-closed-applied | 30 days | Service functionality | chatgpt.com |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | oai-sidebar-expanded | 30 days | Service functionality | chatgpt.com |
-| [OpenAI](https://openai.com/policies/privacy-policy/) | oai\_consent\_personalization | 6 months | Personalized marketing consent\* | chatgpt.com |
-| [OpenAI](https://openai.com/policies/privacy-policy/) | personalized\_marketing\_consent | 6 months | Personalized marketing consent\* | openai.com  <br>ads.openai.com |
+| [OpenAI](https://openai.com/policies/privacy-policy/) | oai\_consent\_personalization | 6 months | Personalised marketing consent\* | chatgpt.com |
+| [OpenAI](https://openai.com/policies/privacy-policy/) | personalized\_marketing\_consent | 6 months | Personalised marketing consent\* | openai.com  <br>ads.openai.com |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | sofaLastAdAccountId | 2 years | Service functionality | ads.openai.com |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | tapestry-theme | 1 year | Service functionality | ads.openai.com |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | oai-form-submissions | 180 days | Service functionality | openai.com |
@@ -121,12 +121,12 @@ These cookies are required to operate our Services. For example, they allow us t
 | [Swoogo⁠⁠](https://swoogo.events/legal/cookies/) | AWSALB | 7 days | Security | events.openai.com |
 | [Google](https://policies.google.com/technologies/partner-sites) | g\_state | 6 months | Service functionality | chatgpt.com |
 
-\*Please note that the specific cookies and similar technologies we use may vary depending on your region, the Services you use, and your privacy choices.
+\*Please note that the specific cookies and similar technologies we use may vary depending on your region, the Services you use and your privacy choices.
 
 Analytics cookies
 -----------------
 
-These cookies help us understand how our Services perform and are used, such as the number of users, and how they interact with our Services.
+These cookies help us understand how our Services perform and are used, including the number of users and how they interact with our Services.
 
 | **Source** | **Cookie name** | **Duration** | **Purpose** | **Domain** |
 | --- | --- | --- | --- | --- |
@@ -134,7 +134,7 @@ These cookies help us understand how our Services perform and are used, such as 
 | [OpenAI](https://openai.com/policies/privacy-policy/) | \_\_Host-appgarden-visitor | 90 days | Analytics | .chatgpt.site |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | oai-did-first-seen | 365 days | Analytics | chatgpt.com |
 
-Marketing Performance cookies
+Marketing performance cookies
 -----------------------------
 
 These cookies help us support and understand the efficacy of our marketing efforts, such as measuring the performance of marketing campaigns to enhance the Services’ visibility.
@@ -146,7 +146,7 @@ These cookies help us support and understand the efficacy of our marketing effor
 | [LinkedIn⁠⁠](https://www.linkedin.com/legal/l/cookie-table) | li\_gc | 6 months | Marketing measurement | openai.com |
 | [LinkedIn⁠⁠](https://www.linkedin.com/legal/l/cookie-table) | bcookie | 2 years | Marketing measurement | openai.com |
 | [LinkedIn⁠⁠](https://www.linkedin.com/legal/l/cookie-table) | UserMatchHistory | 30 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
-| [Linkedin⁠⁠](https://www.linkedin.com/legal/l/cookie-table) | AnalyticsSyncHistory | 30 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
+| [LinkedIn⁠⁠](https://www.linkedin.com/legal/l/cookie-table) | AnalyticsSyncHistory | 30 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [LinkedIn⁠⁠](https://www.linkedin.com/legal/l/cookie-table) | li\_sugr | 90 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [Google](https://policies.google.com/technologies/partner-sites)⁠⁠⁠ | \_gcl\_au | 90 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [Google](https://policies.google.com/technologies/partner-sites)⁠⁠⁠ | \_gcl\_aw | 90 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
@@ -198,7 +198,7 @@ These cookies help us support and understand the efficacy of our marketing effor
 Managing cookies
 ----------------
 
-Depending on applicable law, you may be able to choose which cookies are used when using our Services. If you are in a jurisdiction that allows for that control, you can access your cookie settings directly on our various sites. Your web browser may also allow you to manage your cookie preferences, including to delete and disable cookies. You can take a look at the help section of your web browser or follow the links below to understand your options.
+Depending on applicable law, you may be able to choose which cookies are used when using our Services. If you are in a jurisdiction that allows for that control, you can access your cookie settings directly on our various sites. Your web browser may also allow you to manage your cookie preferences, including deleting and disabling cookies. You can look at the help section of your web browser or follow the links below to understand your options.
 
 *   [Chrome⁠](https://support.google.com/chrome/answer/95647?hl=en%E2%81%A0%E2%81%A0)
     
@@ -211,7 +211,7 @@ Depending on applicable law, you may be able to choose which cookies are used wh
 *   [Opera⁠](https://help.opera.com/en/latest/web-preferences/#cookies%E2%81%A0%E2%81%A0)
     
 
-Please note that changes you make to your cookie settings may affect the availability or functionality of the Services. Cookies listed as “Necessary” are required for the Services to function and cannot be disabled.
+Please note that changes you make to your cookie settings may affect the availability or functionality of the Services. Cookies listed as ‘Necessary’ are required for the Services to function and cannot be disabled.
 
 Cookie settings are device- and browser-specific, so you will need to set cookie preferences for each device’s browser.
 
