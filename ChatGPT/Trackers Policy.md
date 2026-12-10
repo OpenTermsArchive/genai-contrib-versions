@@ -1,4 +1,4 @@
-Last updated: 19 November 2026
+Last updated: 9 December 2026
 
 Cookie policy
 =============
@@ -29,7 +29,6 @@ These cookies are required to operate our Services. For example, they allow us t
 | [OpenAI](https://openai.com/policies/privacy-policy/) | country | 1 year | Service functionality | openai.com |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | analytics\_consent | 1 year | Cookie consent | openai.com  <br>ads.openai.com |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | marketing\_consent | 1 year | Cookie consent | openai.com  <br>ads.openai.com |
-| [OpenAI](https://openai.com/policies/privacy-policy/) | marketing\_consent\_source | 180 days | Cookie consent | ads.openai.com |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | oai-asli | 6 hours | Service functionality | chatgpt.com |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | oai-av-seen | 1 day | Onboarding | chatgpt.com |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | oai-cbi | Session | Service functionality | chatgpt.com |
@@ -85,16 +84,18 @@ These cookies are required to operate our Services. For example, they allow us t
 | [OpenAI](https://openai.com/policies/privacy-policy/) | oai-anon-id | 2 years | Service functionality | ads.openai.com |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | oai-logged-out-consent-chosen | 180 days | Cookie consent | chatgpt.com |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | oai\_pl\_permission\_state | Session | Service functionality | chatgpt.com |
+| [OpenAI](https://openai.com/policies/privacy-policy/) | marketing\_consent\_source | 180 days | Cookie consent | ads.openai.com |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | \_\_Host-oai-sib | 365 days | Service functionality | .chatgpt.site |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | chatgpt\_sites\_siwc\_login\_<state> | 10 minutes | User authentication | .chatgpt.site |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | chatgpt\_sites\_siwc\_session | 400 days | User authentication | .chatgpt.site |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | \_\_Host-chatgpt\_sites\_session | 400 days | User authentication | .chatgpt.site |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | sites\_preview\_token | Session | Security | .chatgpt.site |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | appgen\_admin\_review\_token | Session | Security | .chatgpt.site |
-| OpenAI | oai-mweb-route | 7 days | Service functionality | chatgpt.com |
-| OpenAI | oai-mweb-origin | Session | Service functionality | chatgpt.com |
-| OpenAI | analytics\_consent\_source | 180 days | Cookie consent | ads.openai.com |
-| OpenAI | \_\_session | 365 days | Customer support | help.openai.com |
+| [OpenAI](https://openai.com/policies/privacy-policy/) | oai-mweb-route | 7 days | Service functionality | chatgpt.com |
+| [OpenAI](https://openai.com/policies/privacy-policy/) | oai-mweb-origin | Session | Service functionality | chatgpt.com |
+| [OpenAI](https://openai.com/policies/privacy-policy/) | analytics\_consent\_source | 180 days | Cookie consent | ads.openai.com |
+| [OpenAI](https://openai.com/policies/privacy-policy/) | \_\_session | 365 days | Customer support | help.openai.com |
+| [OpenAI](https://openai.com/policies/privacy-policy/) | marketing\_consent\_generation | 180 days | Cookie consent | ads.openai.com |
 | [Auth0](https://www.okta.com/legal/privacy-policy/) | did | 1 year | User authentication | platform.openai.com |
 | [Auth0](https://www.okta.com/legal/privacy-policy/) | did\_compat | 1 year | User authentication | platform.openai.com |
 | [Auth0](https://www.okta.com/legal/privacy-policy/) | auth0 | 14 days | User authentication | platform.openai.com |
@@ -131,7 +132,7 @@ These cookies help us understand how our Services perform and are used, such as 
 | --- | --- | --- | --- | --- |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | \_\_obi | 1 year | Analytics | chatgpt.com  <br>openai.com |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | \_\_Host-appgarden-visitor | 90 days | Analytics | .chatgpt.site |
-| OpenAI | oai-did-first-seen | 365 days | Analytics | chatgpt.com |
+| [OpenAI](https://openai.com/policies/privacy-policy/) | oai-did-first-seen | 365 days | Analytics | chatgpt.com |
 
 Marketing Performance cookies
 -----------------------------
@@ -152,9 +153,9 @@ These cookies help us support and understand the efficacy of our marketing effor
 | [Google](https://policies.google.com/technologies/partner-sites)⁠⁠⁠ | IDE | 24 months | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [Google](https://policies.google.com/technologies/partner-sites)⁠⁠⁠ | ANID | 13 months | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [Google](https://policies.google.com/technologies/partner-sites)⁠⁠⁠ | NID | 6 months | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
-| [Google](https://policies.google.com/technologies/partner-sites)⁠⁠⁠ | gclid | 24 hours | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
-| [Google](https://policies.google.com/technologies/partner-sites)⁠⁠⁠ | GBRAID | 24 hours | Marketing measurement | chatgpt.com  <br>ads.openai.com |
-| [Google](https://policies.google.com/technologies/partner-sites)⁠⁠⁠ | WBRAID | 24 hours | Marketing measurement | chatgpt.com  <br>ads.openai.com |
+| Google | gclid | 24 hours | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
+| Google | GBRAID | 24 hours | Marketing measurement | chatgpt.com  <br>ads.openai.com |
+| Google | WBRAID | 24 hours | Marketing measurement | chatgpt.com  <br>ads.openai.com |
 | [Google](https://policies.google.com/technologies/partner-sites)⁠⁠ | \_glc\_de | 90 days | Marketing measurement | openai.com |
 | [Google](https://policies.google.com/technologies/partner-sites)⁠⁠ | \_glc\_dc | 90 days | Marketing measurement | openai.com |
 | [Reddit⁠⁠](https://www.reddit.com/policies/cookies?rdt=52789) | rdt\_cid | 24 hours | Marketing measurement | chatgpt.com  <br>ads.openai.com |
@@ -164,12 +165,12 @@ These cookies help us support and understand the efficacy of our marketing effor
 | [Reddit⁠⁠](https://www.reddit.com/policies/cookies?rdt=52789) | lidc | 24 hours | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [Reddit⁠⁠](https://www.reddit.com/policies/cookies?rdt=52789) | \_reddit\_ads\_sync | 30 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [Reddit⁠⁠](https://www.reddit.com/policies/cookies?rdt=52789) | \_reddit\_s\_event | 90 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
-| [Reddit⁠⁠](https://www.reddit.com/policies/cookies?rdt=52789) | \_rdt\_cid | 90 days | Marketing measurement | openai.com |
-| [TikTok⁠⁠](https://www.tiktok.com/legal/page/global/tiktok-website-cookies-policy/en) | \_ttp | 13 months | Marketing measurement | chatgpt.com |
-| [TikTok⁠⁠](https://www.tiktok.com/legal/page/global/tiktok-website-cookies-policy/en) | ttcsid\_<pixelID> | 30 minutes | Marketing measurement | chatgpt.com |
-| [TikTok⁠⁠](https://www.tiktok.com/legal/page/global/tiktok-website-cookies-policy/en) | ttclid | 13 months | Marketing measurement | chatgpt.com |
-| [Meta⁠](https://www.facebook.com/privacy/policies/cookies/) | API | 24 months | Marketing measurement | openai.com  <br>chatgpt.com |
-| [Meta⁠](https://www.facebook.com/privacy/policies/cookies/) | fbclid | 24 hours | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
+| [Reddit⁠⁠](https://www.reddit.com/policies/cookies?rdt=52789) | \_rdt\_cid | 90 days | Marketing measurement | openai.com  <br>ads.openai.com |
+| [TikTok⁠⁠](https://www.tiktok.com/legal/page/global/tiktok-website-cookies-policy/en) | \_ttp | 13 months | Marketing measurement | chatgpt.com  <br>ads.openai.com |
+| [TikTok⁠⁠](https://www.tiktok.com/legal/page/global/tiktok-website-cookies-policy/en) | ttcsid\_<pixelID> | 30 minutes | Marketing measurement | chatgpt.com  <br>ads.openai.com |
+| [TikTok⁠⁠](https://www.tiktok.com/legal/page/global/tiktok-website-cookies-policy/en) | ttclid | 13 months | Marketing measurement | chatgpt.com  <br>ads.openai.com |
+| [Meta⁠](https://www.facebook.com/privacy/policies/cookies/) | API | 24 months | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
+| [Meta](https://www.facebook.com/privacy/policies/cookies/?entry_point=cookie_policy_redirect&entry=0) | fbclid | 24 hours | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [Meta](https://www.facebook.com/privacy/policies/cookies/?entry_point=cookie_policy_redirect&entry=0) | \_fbp | 90 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [Meta](https://www.facebook.com/privacy/policies/cookies/?entry_point=cookie_policy_redirect&entry=0) | \_fbc | 90 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [Meta](https://www.facebook.com/privacy/policies/cookies/?entry_point=cookie_policy_redirect&entry=0) | fr  | 90 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
@@ -181,8 +182,8 @@ These cookies help us support and understand the efficacy of our marketing effor
 | [Bing](https://learn.microsoft.com/en-us/answers/questions/2289901/purposes-of-bing-cookies) | MUID | 13 months | Marketing measurement | openai.com  <br>chatgpt.com |
 | [Bing](https://learn.microsoft.com/en-us/answers/questions/2289901/purposes-of-bing-cookies) | \_uetmsclkid | 24 hours | Marketing measurement | openai.com  <br>chatgpt.com |
 | [Bing](https://learn.microsoft.com/en-us/answers/questions/2289901/purposes-of-bing-cookies) | \_uetvid | 13 months | Marketing measurement | openai.com  <br>chatgpt.com |
-| [Bing](https://learn.microsoft.com/en-us/answers/questions/2289901/purposes-of-bing-cookies) | \_uetsid | 24 hours | Marketing measurement | openai.com  <br>chatgpt.com |
 | [Bing](https://learn.microsoft.com/en-us/answers/questions/2289901/purposes-of-bing-cookies) | msclkid | 24 hours | Marketing measurement | openai.com  <br>chatgpt.com |
+| [Bing](https://learn.microsoft.com/en-us/answers/questions/2289901/purposes-of-bing-cookies) | \_uetsid | 24 hours | Marketing measurement | openai.com  <br>chatgpt.com |
 | [Snapchat](https://www.snap.com/cookie-policy) | ScCid | 24 hours | Marketing measurement | chatgpt.com |
 | [Snapchat](https://www.snap.com/cookie-policy) | \_scid | 13 months | Marketing measurement | chatgpt.com |
 | [Snapchat](https://www.snap.com/cookie-policy) | \_scid\_r | 13 months | Marketing measurement | chatgpt.com |
@@ -203,7 +204,7 @@ Depending on applicable law, you may be able to choose which cookies are used wh
     
 *   [Edge⁠](https://support.microsoft.com/en-us/edge/manage-cookies-in-microsoft-edge-view-allow-block-delete-and-use)
     
-*   [Safari⁠](https://support.apple.com/guide/safari/manage-cookies-and-website-data-sfri11471/mac)
+*   [Safari⁠](https://support.apple.com/guide/safari/manage-cookies-sfri11471/mac)
     
 *   [Firefox⁠](https://support.mozilla.org/en-US/kb/cookies-information-websites-store-on-your-computer)
     
