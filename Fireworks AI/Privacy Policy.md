@@ -1915,7 +1915,7 @@ Last Modified: 16 SEP, 2026
 *   [Careers](https://fireworks.ai/careers)
 *   [Newsroom](https://fireworks.ai/news/)
 *   [Trust center](https://trust.fireworks.ai/)
-*   [Contact sales](https://fireworks.ai/contact)
+*   [Contact us](https://fireworks.ai/contact)
 
 © 2026 Fireworks AI, Inc.
 
