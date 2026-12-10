@@ -184,7 +184,7 @@ Appendix 1 – Berget AI Subprocessors
 Berget AI uses the following subprocessors:
 
 *   Acebit AB (Org nr: 559265-3538), provides network and server design, operations and support services to Berget AI AB. Processing location: Sweden.
-*   Ember AB (Org nr: 556808-8594), provides GPU bare-metal infrastructure services to Berget AI AB. Processing location: Sweden.
+*   Airon Industries AB (Org nr: 556808-8594), provides GPU bare-metal infrastructure services to Berget AI AB. Processing location: Sweden.
 *   Obenet AB (Org nr: 556898-6763), provides colocation services to Berget AI AB. Processing location: Sweden.
 *   Proton AG (Switzerland, UID: CHE-354.686.492), provides communication and productivity services to Berget AI AB, including email, calendar, video meetings (Proton Meet) and document management. Processing location: Switzerland.
 *   Scaleway SAS (France, SIREN: 433 115 904), provides email delivery services (transactional emails) to Berget AI AB. Processing location: France.
