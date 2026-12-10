@@ -304,7 +304,7 @@ Learn More
 
 Image Models
 
-[Seedream 5.0](https://fal.ai/seedream-5.0)[GPT Image 2.6](https://fal.ai/gpt-image-2.6)[FLUX 3 Image](https://fal.ai/models/blackforestlabs/flux-3/text-to-image)[Nano Banana 2.1](https://fal.ai/nano-banana-2.1)[Krea 3](https://fal.ai/krea-3)[Qwen Image 3](https://fal.ai/qwen-image-3)[Explore Image Models](https://fal.ai/explore/best-image-models)
+[Seedream 5.0](https://fal.ai/seedream-5.0)[GPT Image 2.6](https://fal.ai/gpt-image-2.6)[FLUX 3 Image](https://fal.ai/models/blackforestlabs/flux-3/text-to-image)[Nano Banana 2.1](https://fal.ai/nano-banana-2.1)[Nano Banana 3](https://fal.ai/nano-banana-3)[Krea 3](https://fal.ai/krea-3)[Qwen Image 3](https://fal.ai/qwen-image-3)[Explore Image Models](https://fal.ai/explore/best-image-models)
 
 Video Models
 
