@@ -1,4 +1,4 @@
-Europe Terms of Use | OpenAI
+OpenAI
 
 Select language
 
