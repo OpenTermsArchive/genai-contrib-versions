@@ -1,4 +1,4 @@
-OpenAI Services Agreement | OpenAI
+OpenAI
 
 Select language
 
@@ -7,9 +7,9 @@ Updated: 1 December 2025
 OpenAI Services Agreement
 =========================
 
-[Download PDF(opens in a new window)](https://cdn.openai.com/osa/openai-services-agreement.pdf)[View previous business terms](https://openai.com/policies/may-2025-business-terms/)
+[Download PDF(opens in a new window)](https://cdn.openai.com/osa/openai-services-agreement.pdf)
 
-**Effective: January 1, 2026**
+**Effective: January 1, 2026** ([Previous version⁠](https://openai.com/policies/services-agreement/revisions/2025-05-01/))
 
 _This OpenAI Services Agreement only applies to use of OpenAI’s APIs, ChatGPT Enterprise, ChatGPT Business, ChatGPT for Clinicians, and other services for customers who are businesses and developers, and does not apply to OpenAI services used by consumers or individuals unless specified above._
 
@@ -314,7 +314,7 @@ This OpenAI Services Agreement (“Agreement”) is entered as of the Effective 
 
 “Personal Data” is as defined in the DPA.
 
-“Pricing Page” means the pages available at [https://openai.com/api/pricing⁠](https://openai.com/api/pricing/) or [https://openai.com/chatgpt/pricing⁠(opens in a new window)](https://chatgpt.com/en-GB/pricing?openaicom-did=f15d628b-e5b2-44f7-aa1e-e273a2e112e1&openaicom_referred=true).
+“Pricing Page” means the pages available at [https://openai.com/api/pricing⁠](https://openai.com/api/pricing/) or [https://openai.com/chatgpt/pricing⁠(opens in a new window)](https://chatgpt.com/pricing).
 
 “Protected Health Information” is as defined under the HIPAA Privacy Rule (45 C.F.R. Section 160.103).
 
