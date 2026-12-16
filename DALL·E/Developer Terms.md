@@ -1,4 +1,4 @@
-App Developer Terms | OpenAI
+OpenAI
 
 Select language
 
