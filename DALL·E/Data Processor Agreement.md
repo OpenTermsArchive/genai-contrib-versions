@@ -1,4 +1,4 @@
-OpenAI Data Processing Addendum | OpenAI
+OpenAI
 
 Select language
 
