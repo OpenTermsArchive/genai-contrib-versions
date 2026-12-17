@@ -34,35 +34,6 @@ Europe privacy policy
 *   [14\. Useful resources](#useful-resources)
     
 
-*   [1\. Personal Data we collect](#personal-data-we-collect)
-    
-*   [2\. How we use Personal Data](#how-we-use-personal-data)
-    
-*   [3\. Disclosure of Personal Data](#disclosure-of-personal-data)
-    
-*   [4\. Retention](#retention)
-    
-*   [5\. Data controls](#data-controls)
-    
-*   [6\. Your rights](#your-rights)
-    
-*   [7\. Children](#children)
-    
-*   [8\. Security](#security)
-    
-*   [9\. Legal bases for processing](#legal-bases-for-processing)
-    
-*   [10\. Data transfers](#data-transfers)
-    
-*   [11\. Changes to the privacy policy](#changes-to-the-privacy-policy)
-    
-*   [12\. Data controller](#data-controller)
-    
-*   [13\. How to contact us](#how-to-contact-us)
-    
-*   [14\. Useful resources](#useful-resources)
-    
-
 ([Previous version⁠](https://openai.com/policies/eu-privacy-policy/revisions/2026-06-04/))
 
 For individuals outside the European Economic Area, United Kingdom, and Switzerland, you can read [this version⁠](https://openai.com/policies/communications-privacy-policy/) of our Privacy Policy.
@@ -343,13 +314,6 @@ How your data is used to improve model performance
 Learn more about how OpenAI uses content from our services to improve and train our models.
 
 Services for individuals, such as ChatGPT, Sora, and Operator
-
-*   [Services for individuals, such as ChatGPT, Sora, and Operator](#services-for-individuals-such-as-chatgpt-sora-and-operator)
-    
-*   [Services for businesses, such as ChatGPT Team, ChatGPT Enterprise, and our API Platform](#services-for-businesses-such-as-chatgpt-team-chatgpt-enterprise-and-our-api-platform)
-    
-*   [What the process looks like](#what-the-process-looks-like)
-    
 
 *   [Services for individuals, such as ChatGPT, Sora, and Operator](#services-for-individuals-such-as-chatgpt-sora-and-operator)
     
