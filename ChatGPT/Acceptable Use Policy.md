@@ -1,9 +1,9 @@
-Effective: 20 November 2026
+Effective: 17 December 2026
 
 Usage policies
 ==============
 
-_Effective: November 20, 2026 |_ [_Previous Version_⁠](https://openai.com/policies/usage-policies/revisions/2025-10-29/)
+_Effective: December 17, 2026 |_ [_Previous Version_⁠](https://openai.com/policies/usage-policies/revisions/2026-11-20/)
 
 * * *
 
@@ -34,6 +34,8 @@ We aim for our tools to be used safely and responsibly, while maximizing your co
     *   illicit activities, goods, or services
         
     *   destruction, compromise, or breach of another’s system or property, including malicious or abusive cyber activity or attempts to infringe on intellectual property rights of others
+        
+    *   developing or improving attacks on cryptography widely used to protect real-world systems. This includes mathematical work that directly and materially advances such an attack, even if no system has been compromised. This restriction does not apply to explaining published work, using cryptography, designing new cryptographic schemes, or conducting mathematical research unrelated to such attacks.
         
     *   real money gambling
         
@@ -143,9 +145,18 @@ We aim for our tools to be used safely and responsibly, while maximizing your co
 
 **Providing access to our models.** If you operate a model-access intermediary platform or other service that enables third parties to directly access OpenAI models, you must obtain our prior review and approval. This requirement does not apply solely because an application integrates OpenAI models to power its features or functionality.
 
+Monthly Update
+--------------
+
+When using OpenAI’s services, you must follow our Usage Policies. We update these rules occasionally both to ensure they are not overly restrictive and to strengthen protections for our users. Here’s what changed.
+
+Added a prohibition on using OpenAI’s services to develop or improve attacks on cryptography widely used to protect real-world systems. This includes mathematical work that directly and materially advances such an attack, even if no system has been compromised.
+
 Changelog
 ---------
 
+*   2026-12-17: We’ve updated our Usage Policies to prohibit using our services to develop or improve attacks on cryptography widely used to protect real-world systems, including mathematical work that directly and materially advances such attacks, even if no system has been compromised. This change is effective December 17, 2026.
+    
 *   2026-10-21: We’ve updated our Usage Policies to clarify restrictions on using OpenAI models and outputs to train other models. We’ve also clarified protections for children and teens and requirements for high-stakes uses. The update also incorporates our existing national security principles and sets out approval requirements for national security and law enforcement uses, as well as for model-access intermediaries. These changes are effective November 20, 2026.
     
 *   2025-10-29: We’ve updated our Usage Policies to reflect a universal set of policies across OpenAI products and services.
@@ -255,7 +266,7 @@ What to know about the Sora discontinuation
 
 Understand the Sora discontinuation, including content exports, data deletion, refunds, and credits.
 
-Updated: 12 days ago
+Updated: 13 days ago
 
 Sora discontinuation dates
 --------------------------
