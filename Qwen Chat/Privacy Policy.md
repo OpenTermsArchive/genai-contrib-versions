@@ -1,6 +1,6 @@
 Privacy Policy
 
-Effective Date: September 07, 2026
+Effective Date: December 17, 2026
 
 Qwen places great importance on protecting your personal data. This Privacy Policy (the “Policy”) explains how we collect, use, and disclose your personal data when you use Qwen and related services (the “Services”). This Policy does not apply to third-party services that you access while using the Qwen Services; those services are subject to their own privacy policies. **We assume no responsibility for any products or services independently provided by third parties, and we recommend that you review the relevant third party’s privacy policy to understand how it processes data.**
 
@@ -250,8 +250,13 @@ Contact address: 51 BRAS BASAH ROAD No. 03-06 LAZADA ONE SINGAPORE 189554
 
 **Please note that if your personal data was provided to us by a third party, you should contact that third party directly regarding any inquiries, feedback, or access and correction requests submitted to us on your behalf.**
 
-**XIII. Supplementary Terms for Specific Regions**
---------------------------------------------------
+**XIII. Supplementary Privacy Notice and Resources**
+----------------------------------------------------
+
+If you connect Google services to Qwen, additional data processing terms and restrictions apply to our access to and use of data obtained through Google APIs. For more information, please refer to our [Google Connector Data Usage Notice](https://chat.qwen.ai/googleconnector?language=en-US).
+
+**XIV. Supplementary Terms for Specific Regions**
+-------------------------------------------------
 
 ### **Brazil**
 
@@ -325,9 +330,9 @@ If a security incident, such as a data breach, affects your personal data, we wi
 
 We retain your personal data only for as long as necessary to provide the services. We may store certain data for five years, or longer if required by law, to comply with regulatory obligations.
 
-### **the Philippines**
+### **Philippines**
 
-If you are a user located in the Philippines, the following provisions apply to you under the Philippine Data Privacy Act and other relevant laws and regulations.
+If you are a user located in the Philippines, the following provisions apply to you under the Data Privacy Act of 2012 (Republic Act No. 10173). and other relevant laws and regulations.
 
 Under the Philippine Data Privacy Act, you have the right to:
 
