@@ -5,7 +5,7 @@ Version
 
 1.2
 
-Effective Aug 24, 2024
+Posted August 24, 2024
 
 **A. Platform Guidelines**
 
