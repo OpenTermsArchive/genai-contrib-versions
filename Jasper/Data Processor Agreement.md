@@ -5,7 +5,7 @@ Version
 
 2.0
 
-Effective Jul 17, 2025
+Posted July 17, 2025
 
 **NOTICE:** If you are a Jasper for Business Customer and would like to receive a DocuSign of this DPA for countersignature, please fill out the request form [here.](https://ironcladapp.com/public-launch/651470bee33aeaf5f437c031)
 
