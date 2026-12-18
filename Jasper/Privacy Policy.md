@@ -5,7 +5,7 @@ Version
 
 2
 
-Effective May 30, 2025
+Posted May 30, 2025
 
 ###### _To submit a Data Subject Request or other privacy request, please go_ [_here_](https://privacy.jasper.ai/policies)_._
 
