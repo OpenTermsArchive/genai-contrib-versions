@@ -257,6 +257,10 @@ ChatGPT agent users are not allowed to bypass rate limits, restrictions, or safe
 
 - - -
 
+Issue creating new support requests
+
+We are monitoring recovery from an issue affecting our services. [View incident](https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP)
+
 1.  [All Collections](https://openai.com/en)
 2.  [ChatGPT](https://openai.com/en/collections/3742473-chatgpt)
 3.  What to know about the Sora discontinuation
