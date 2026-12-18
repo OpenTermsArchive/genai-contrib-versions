@@ -1,4 +1,4 @@
-Last updated: 9 December 2026
+Last updated: 18 December 2026
 
 Cookie policy
 =============
