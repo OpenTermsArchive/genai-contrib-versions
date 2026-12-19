@@ -133,6 +133,7 @@ These cookies help us understand how our Services perform and are used, includin
 | [OpenAI](https://openai.com/policies/privacy-policy/) | \_\_obi | 1 year | Analytics | chatgpt.com  <br>openai.com |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | \_\_Host-appgarden-visitor | 90 days | Analytics | .chatgpt.site |
 | [OpenAI](https://openai.com/policies/privacy-policy/) | oai-did-first-seen | 365 days | Analytics | chatgpt.com |
+| [OpenAI](https://openai.com/policies/privacy-policy/) | oai-content-analytics-id | 30 days | Analytics | developers.openai.com  <br>learn.chatgpt.com |
 
 Marketing performance cookies
 -----------------------------
@@ -146,18 +147,20 @@ These cookies help us support and understand the efficacy of our marketing effor
 | [LinkedIn⁠⁠](https://www.linkedin.com/legal/l/cookie-table) | li\_gc | 6 months | Marketing measurement | openai.com |
 | [LinkedIn⁠⁠](https://www.linkedin.com/legal/l/cookie-table) | bcookie | 2 years | Marketing measurement | openai.com |
 | [LinkedIn⁠⁠](https://www.linkedin.com/legal/l/cookie-table) | UserMatchHistory | 30 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
-| [LinkedIn⁠⁠](https://www.linkedin.com/legal/l/cookie-table) | AnalyticsSyncHistory | 30 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
+| [LinkedIn](https://www.linkedin.com/legal/l/cookie-table) | AnalyticsSyncHistory | 30 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [LinkedIn⁠⁠](https://www.linkedin.com/legal/l/cookie-table) | li\_sugr | 90 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [Google](https://policies.google.com/technologies/partner-sites)⁠⁠⁠ | \_gcl\_au | 90 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [Google](https://policies.google.com/technologies/partner-sites)⁠⁠⁠ | \_gcl\_aw | 90 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
-| [Google](https://policies.google.com/technologies/partner-sites)⁠⁠⁠ | IDE | 24 months | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
+| [Google](https://policies.google.com/technologies/partner-sites)⁠⁠⁠ | IDE | 6 months | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [Google](https://policies.google.com/technologies/partner-sites)⁠⁠⁠ | ANID | 13 months | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [Google](https://policies.google.com/technologies/partner-sites)⁠⁠⁠ | NID | 6 months | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | Google | gclid | 24 hours | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | Google | GBRAID | 24 hours | Marketing measurement | chatgpt.com  <br>ads.openai.com |
 | Google | WBRAID | 24 hours | Marketing measurement | chatgpt.com  <br>ads.openai.com |
 | [Google](https://policies.google.com/technologies/partner-sites)⁠⁠ | \_glc\_de | 90 days | Marketing measurement | openai.com |
-| [Google](https://policies.google.com/technologies/partner-sites)⁠⁠ | \_glc\_dc | 90 days | Marketing measurement | openai.com |
+| [Google](https://policies.google.com/technologies/partner-sites)⁠⁠ | \_gcl\_dc | 90 days | Marketing measurement | openai.com |
+| [Google](https://policies.google.com/technologies/partner-sites) | DSID | 2 weeks | Marketing measurement | openai.com |
+| [Google](https://policies.google.com/technologies/partner-sites) | \_gcl\_ls | 90 days | Marketing measurement | openai.com |
 | [Reddit⁠⁠](https://www.reddit.com/policies/cookies?rdt=52789) | rdt\_cid | 24 hours | Marketing measurement | chatgpt.com  <br>ads.openai.com |
 | [Reddit⁠⁠](https://www.reddit.com/policies/cookies?rdt=52789) | \_rdt\_uuid | 90 days | Marketing measurement | openai.com  <br>chatgpt.com  <br>ads.openai.com |
 | [Reddit⁠⁠](https://www.reddit.com/policies/cookies?rdt=52789) | rdt\_insight | 90 days | Marketing measurement | chatgpt.com |
