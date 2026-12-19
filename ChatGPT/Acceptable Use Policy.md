@@ -298,15 +298,15 @@ For refund questions, please see [How do I request a refund for my ChatGPT subsc
 Related articles
 ----------------
 
+*   [Retiring GPT-4o and other ChatGPT models
+    
+    GPT-4o and additional models were deprecated in ChatGPT on February 13, 2026. These models will continue to be available in the API.](https://openai.com/en/articles/20001051-retiring-gpt-4o-and-other-chatgpt-models)
+*   [Model Release Notes
+    
+    Review OpenAI model releases, capability updates, retirements, and changes to the Model Spec.](https://openai.com/en/articles/9624314-model-release-notes)
 *   [ChatGPT release notes
     
     Review the latest updates and release notes for ChatGPT.](https://openai.com/en/articles/6825453-chatgpt-release-notes)
-*   [Provenance signals in content processed by OpenAI tools
-    
-    Learn how Content Credentials and invisible watermarks provide provenance signals for content processed by OpenAI tools.](https://openai.com/en/articles/8912793-provenance-signals-in-content-processed-by-openai-tools)
-*   [Korea consent form information
-    
-    Review how OpenAI collects, uses, retains, shares, and transfers personal information under the Korea consent form.](https://openai.com/en/articles/10517909-korea-consent-form-information)
 
 Was this article helpful?
 -------------------------
