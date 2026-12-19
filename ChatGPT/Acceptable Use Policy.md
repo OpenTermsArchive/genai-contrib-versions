@@ -266,7 +266,7 @@ What to know about the Sora discontinuation
 
 Understand the Sora discontinuation, including content exports, data deletion, refunds, and credits.
 
-Updated: 14 days ago
+Updated: 15 days ago
 
 Sora discontinuation dates
 --------------------------
