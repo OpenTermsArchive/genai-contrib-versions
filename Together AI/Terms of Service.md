@@ -3,7 +3,7 @@ Legal
 Terms of Service
 ================
 
-Updated May 19, 2026
+Updated December 21, 2026
 
 Table of contents
 
@@ -61,7 +61,7 @@ These Terms of Service (the “Agreement”) govern your use of www.together.ai 
 ----------------
 
 1.  When using the Services, you may provide input to the Services in the form of text, images, or prompts, (collectively, “Your Content”) and based on Your Content, you will receive output from the Services (“Output”). You shall be responsible for all of Your Content and Output, including ensuring that it does not violate this Agreement, while using the Services
-2.  When using the Services, in your Privacy & Security setting, you have the ability to control how your data is handled by choosing “No” when asked if you want to store prompts or allow your data to train models. By choosing “No”, you are enabling Zero Data Retention (“ZDR”) for your use of the Services. Under ZDR, your data and outputs are not stored, retained, or used for model training, product improvements, or any other purpose beyond the time required to process the specific request or transaction. ZDR applies only from the moment you enable it and does not affect any data processed prior. If you choose to enable ZDR, you acknowledge that the Company will not use your data and outputs to train models, improve Services, or for other secondary purposes except as needed to provide the Services to you.
+2.  Together AI will implement Zero Data Retention where the feature is available and enabled in the Services, as further set forth in the documentation at [https://docs.together.ai/](https://docs.together.ai/). Zero Data Retention means the input messages of Your Content that are submitted to models through the inference API and message output generated (“Inference Data”) are not stored, retained, or persisted beyond the time required to process the specific request or transaction for Services to Customer. Inference Data may be temporarily cached solely to facilitate processing, routing, or delivery of the Services. The section does not apply to third-party models accessed through endpoints operated by the applicable third-party model provider (“Passthrough Models”) that Customer may elect to use in the Services or to any Services or features that, by their nature, require Your Content, or any models, model weights, or other artifacts derived from Your Content, to be retained or further processed beyond the processing of the specific request.
 
 4\. Restrictions
 ----------------
