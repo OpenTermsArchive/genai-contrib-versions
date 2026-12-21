@@ -3,7 +3,7 @@ Legal
 Privacy Policy
 ==============
 
-Updated December 17, 2025
+Updated December 21, 2026
 
 Table of contents
 
@@ -11,11 +11,15 @@ Table of contents
 
 [2\. Collecting and Using Your Personal Data](#2-collecting-and-using-your-personal-data)
 
-[2.3 Sharing of Your Personal Data](#23-sharing-of-your-personal-data)
+[3\. Children's Privacy](#3-childrens-privacy)
 
-[2.4 Retention of Your Personal Data](#24-retention-of-your-personal-data)
+[4\. Links to Other Websites](#4-links-to-other-websites)
 
-[2.5 Transfer of Your Personal Data](#25-transfer-of-your-personal-data)
+[5\. Changes to this Privacy Policy](#5-changes-to-this-privacy-policy)
+
+[6\. Supplemental Terms and Conditions for Certain Regions](#6-supplemental-terms-and-conditions-for-certain-regions)
+
+[7\. Contact Us](#7-contact-us)
 
 1\. Introduction
 ----------------
@@ -62,8 +66,7 @@ Data that we collect, including your Personal Data, will not be used to train th
 *   We may use your information to evaluate or conduct a merger, divestiture, restructuring, reorganization, dissolution, or other sale or transfer of some or all of our assets, whether as a going concern or as part of bankruptcy, liquidation, or similar proceeding, in which Personal Data held by us about our Service users is among the assets transferred.
 *   We may use your information for other purposes, such as data analysis, identifying usage trends, determining the effectiveness of our promotional campaigns, and to evaluate and improve our Services, products, marketing, and your experience.
 
-2.3 Sharing of Your Personal Data
----------------------------------
+### 2.3 Sharing of Your Personal Data
 
 We may share your Personal Data in the following situations:
 
@@ -78,15 +81,13 @@ We may share your Personal Data in the following situations:
     \- Protect the personal safety of Users of the Services or the public  
     \- Protect against legal liability
 
-2.4 Retention of Your Personal Data
------------------------------------
+### 2.4 Retention of Your Personal Data
 
 The Company will retain your Personal Data only for as long as is necessary for the purposes set out in this Policy. We will retain and use your Personal Data to the extent necessary to comply with our legal obligations (for example, if we are required to retain your data to comply with applicable laws), resolve disputes, and enforce our legal agreements and policies.
 
 The Company will also retain Usage Data for internal analysis purposes. Usage Data is generally retained for a shorter period of time, except when this data is used to strengthen the security or to improve the functionality of the Services, or we are legally obligated to retain this data for longer time periods.
 
-2.5 Transfer of Your Personal Data
-----------------------------------
+### 2.5 Transfer of Your Personal Data
 
 Your information, including Personal Data, is processed at the Company's operating offices and in any other places where the parties involved in the processing are located. This means that this information may be transferred to, and maintained on, computers located outside of your state, province, country, or other governmental jurisdiction where the data protection laws may differ from those in your jurisdiction.
 
@@ -96,9 +97,7 @@ The Company will take all steps reasonably necessary to ensure that your data is
 
 ### 2.6 Zero Data Retention
 
-When using the Services, in the Privacy & Security settings, you have the ability to control how your Personal Data is handled by choosing “No” when asked if you want to store prompts or allow your data to train models. By choosing “No”, you are enabling Zero Data Retention (“ZDR”) for your use of the Services. Under ZDR, the content you submit, including texts, images, or prompts and any outputs provided to you by the Services are not stored, retained, or used for model training, product improvements, or any secondary purposes except as needed to provide the Services to you.
-
-ZDR applies only from the moment you enable it and does not affect any data processed prior. This means we cannot later access, retrieve, correct, export, or delete your Personal Data on your behalf as it is removed from our systems as soon as processing concludes.
+For controls on Zero Data Retention, see the Terms of Service at [https://www.together.ai/terms-of-service](https://www.together.ai/terms-of-service)
 
 ### 2.7 Specific Data Collection and Deletion Policy
 
@@ -112,23 +111,27 @@ ZDR applies only from the moment you enable it and does not affect any data proc
 | Custom Model Builds | Customer provided data | Email privacy@together.ai | Email privacy@together.ai |
 | Website | Analytics cookie | In website cookie manager | In website cookie manager |
 
-### 3\. Children's Privacy
+3\. Children's Privacy
+----------------------
 
 Our Services are not directed to, or intended for anyone under the age of thirteen (13). We do not knowingly collect Personal Data from anyone under the age of thirteen (13). If you are a parent or guardian, and you are aware that your child has provided us with Personal Data, please contact us. If we become aware that we have collected Personal Data from anyone under the age of thirteen (13) without verification of parental consent, we will take steps to remove that information from our servers.
 
 If we need to rely on consent as a legal basis for processing your Personal Data, and your country requires consent from a parent, we may require your parent's consent before we collect and use your Personal Data.
 
-### 4\. Links to Other Websites
+4\. Links to Other Websites
+---------------------------
 
 Our Services may contain links to other websites that are not operated by us. If you click on a third-party link, you will be directed to that third party's site. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services. We strongly advise you to review the privacy policy of every site you visit.
 
-### 5\. Changes to this Privacy Policy
+5\. Changes to this Privacy Policy
+----------------------------------
 
 We may update our Policy from time to time. When we do, we will publish an updated Policy and the date it was last updated, unless additional notification is required under the law. We will notify you of any changes by posting the new Policy on this page.
 
 You are advised to review this Policy periodically for any changes. Changes to this Policy are effective when they are posted on this page.
 
-### 6\. Supplemental Terms and Conditions for Certain Regions
+6\. Supplemental Terms and Conditions for Certain Regions
+---------------------------------------------------------
 
 **Europe  
 **If you are located in the European Economic Area (the “EEA”), Switzerland, or the United Kingdom (the “UK”), our legal basis for collecting and using the Personal Data described in this Policy will depend on the personal data concerned and the specific context in which we collect it. However, we will normally collect personal data from you only where we have your consent to do so, where we need the personal data to perform a contract with you, or where the processing is in our legitimate interests and not overridden by your data protection interests or fundamental rights and freedoms. In some cases, we may also have a legal obligation to collect personal data from you.
@@ -177,6 +180,7 @@ Response Timing and Format
 
 We endeavor to respond to a verifiable consumer request within 45 days of its receipt. If we require more time (up to 90 days), we will inform you in writing of the extension period and the reason for it. The Company will deliver any required or requested responses or other communications in writing to you by email. Any disclosures we provide will only cover the twelve-month period preceding the verifiable consumer request’s receipt. If applicable, the response we provide will also explain any reasons we cannot comply with a request. For data portability requests, the Company will provide your Personal Data in a format that is readily usable and transferable. The Company does not charge a fee to process or respond to your verifiable consumer request unless such requests become excessive, repetitive, or manifestly unfounded or as otherwise permitted by the CCPA. If we determine that a request warrants charging a fee, we will notify you and provide you with a cost estimate before completing your request.
 
-### 7\. Contact Us
+7\. Contact Us
+--------------
 
 If you have any questions about this Policy or would otherwise like to exercise your rights under this Policy or applicable law, you can contact us at privacy@together.ai.
