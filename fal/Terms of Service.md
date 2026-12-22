@@ -312,7 +312,7 @@ Video Models
 
 Labs
 
-[Black Forest Labs](https://fal.ai/explore/black-forest-labs)[Google](https://fal.ai/explore/google)[OpenAI](https://fal.ai/explore/openai)[xAI](https://fal.ai/explore/xai)[Alibaba](https://fal.ai/explore/alibaba)[Kling](https://fal.ai/explore/kling)[ByteDance](https://fal.ai/explore/bytedance)[ElevenLabs](https://fal.ai/explore/elevenlabs)
+[Black Forest Labs](https://fal.ai/explore/black-forest-labs)[Google](https://fal.ai/explore/google)[OpenAI](https://fal.ai/explore/openai)[xAI](https://fal.ai/explore/xai)[Alibaba](https://fal.ai/explore/alibaba)[Kling](https://fal.ai/explore/kling)[ByteDance](https://fal.ai/explore/bytedance)[ElevenLabs](https://fal.ai/explore/elevenlabs)[Meta](https://fal.ai/explore/meta)
 
 Playgrounds
 
