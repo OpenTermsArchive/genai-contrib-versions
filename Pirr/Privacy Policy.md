@@ -15,7 +15,7 @@
 **PIRR Privacy Policy**
 -----------------------
 
-For Pirr users – Updated February 25, 2025.
+For Pirr users – Updated December 22, 2026.
 
 Pirr is committed to protecting your privacy and the secure handling of your personal data. Pirr strives to limit the processing of personal data as far as possible and does not collect personal data beyond what is necessary.
 
@@ -61,6 +61,10 @@ Our website may contain links to other websites. We are not responsible for the 
 | Personal settings | App use | \- Maintain app functionality - data collected through usage necessary for providing the Service  <br>\- Data analytics - e.g. usage data is used to improve your UX and customizing the service for you  <br>\- Predictive analytics - e.g. usage data is used to improve your UX and customizing the service for you |
 | The time, frequency and duration of your activities in the app | App use | \- Maintain app functionality - data collected through sign-up and usage necessary for providing the Service  <br>\- Data analytics - e.g. usage data is used to improve your UX and customizing the service for you  <br>\- Predictive analytics - e.g. usage data is used to improve your UX and customizing the service for you  <br>\- Communications - notifications |
 | Content that you create with the AI | App use | \- Maintain app functionality - data collected through usage necessary for providing the Service  <br>\- Data analytics - e.g. usage data is used to improve your UX and customizing the service for you  <br>\- Predictive analytics - e.g. usage data is used to improve your UX and customizing the service for you |
+
+**Using Pirr without an account (guest mode)**
+
+You can try Pirr as a guest before you create an account. When you do, we store the story you write and a scrambled (hashed) version of your device or browser ID and your IP address. We use this to save your story, to limit guest mode to one use per device and to prevent misuse. We keep it for up to 6 months. If you create an account or sign in, your story moves to your account. You can delete your guest story in the app at any time, or contact us at [privacy@pirr.me](mailto:privacy@pirr.me).
 
 **Whom may we share your personal data with?**
 
