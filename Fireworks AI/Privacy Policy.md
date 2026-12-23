@@ -1880,10 +1880,10 @@ Last Modified: 16 SEP, 2026
 *   [For enterprise](https://fireworks.ai/solutions/for-enterprise)
 *   [For startups](https://fireworks.ai/solutions/for-startups)
 *   [Code assistance](https://fireworks.ai/solutions/code-assistance)
+*   [Cyber defense](https://fireworks.ai/solutions/cyber-defense)
+*   [Personal agents](https://fireworks.ai/solutions/personal-ai-agents)
 *   [Conversational AI](https://fireworks.ai/solutions/conversational-ai)
-*   [Agentic systems](https://fireworks.ai/solutions/agentic-systems)
 *   [Search](https://fireworks.ai/solutions/search)
-*   [Multimodal](https://fireworks.ai/solutions/multimodal)
 *   [Enterprise RAG](https://fireworks.ai/solutions/enterprise-rag)
 
 ### [Partners](https://fireworks.ai/partners)
@@ -1908,6 +1908,7 @@ Last Modified: 16 SEP, 2026
 *   [Customers](https://fireworks.ai/customers)
 *   [Blog](https://fireworks.ai/blog)
 *   [Events](https://fireworks.ai/events)
+*   [Forum](https://forum.fireworks.ai/)
 
 ### Company
 
