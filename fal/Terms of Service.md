@@ -300,7 +300,7 @@ Learn More
 
 [Status](https://status.fal.ai/)[Documentation](https://fal.ai/docs/documentation)[Pricing](https://fal.ai/pricing)[Serverless](https://fal.ai/serverless)[Enterprise](https://fal.ai/enterprise-hub)[Genmedia CLI](https://genmedia.sh/)[Events](https://fal.ai/events)[Verify fal-Generated Content](https://fal.ai/verify)[Report Content](https://fal.ai/report-content)[Gen Media Report 2026](https://fal.ai/gen-media-report-volume-2)
 
-[Trust & Safety](https://fal.ai/legal/trust-and-safety)[Careers](https://fal.ai/careers)[Blog](https://fal.ai/blog)[Changelog](https://fal.ai/changelog)[Legal](https://fal.ai/legal)[Your Privacy Choices](#your-privacy-choices)[Plugins](https://fal.ai/plugins)[MCP](https://fal.ai/mcp)[Learn](https://fal.ai/learn)[Get in touch](mailto:support@fal.ai)
+[Trust & Safety](https://fal.ai/legal/trust-and-safety)[Careers](https://fal.ai/careers)[Blog](https://fal.ai/blog)[Changelog](https://fal.ai/changelog)[Legal](https://fal.ai/legal)[Your Privacy Choices](#your-privacy-choices)[Plugins](https://fal.ai/plugins)[MCP](https://fal.ai/mcp)[Learn](https://fal.ai/learn)[Contact Support](https://fal.ai/dashboard?contact-support=1)
 
 Image Models
 
@@ -325,3 +325,5 @@ Social
 features and labels, 2026. All Rights Reserved. [Terms of Service](https://fal.ai/legal/terms-of-service) and [Privacy Policy](https://fal.ai/legal/privacy-policy).
 
 [](https://fal.ai/)
+
+Copy logo as SVG
