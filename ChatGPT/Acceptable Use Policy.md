@@ -301,12 +301,12 @@ Related articles
 *   [Retiring GPT-4o and other ChatGPT models
     
     GPT-4o and additional models were deprecated in ChatGPT on February 13, 2026. These models will continue to be available in the API.](https://openai.com/en/articles/20001051-retiring-gpt-4o-and-other-chatgpt-models)
-*   [ChatGPT release notes
-    
-    Review the latest updates and release notes for ChatGPT.](https://openai.com/en/articles/6825453-chatgpt-release-notes)
 *   [Model Release Notes
     
     Review OpenAI model releases, capability updates, retirements, and changes to the Model Spec.](https://openai.com/en/articles/9624314-model-release-notes)
+*   [ChatGPT release notes
+    
+    Review the latest updates and release notes for ChatGPT.](https://openai.com/en/articles/6825453-chatgpt-release-notes)
 
 Was this article helpful?
 -------------------------
