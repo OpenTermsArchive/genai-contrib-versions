@@ -1678,6 +1678,8 @@ Other uncategorised cookies are those that are being analysed and have not been 
 
 Reject All Save My Preferences Accept All
 
+[Skip to content](#main-content)
+
 [Home](https://fireworks.ai/)Privacy Notice
 
 Privacy Notice
@@ -1866,7 +1868,8 @@ Last Modified: 16 SEP, 2026
 *   ISO 27701
 *   ISO 42001
 
-### Products
+Products
+--------
 
 *   [Overview](https://fireworks.ai/product)
 *   [Inference](https://fireworks.ai/product/inference)
@@ -1875,7 +1878,8 @@ Last Modified: 16 SEP, 2026
 *   [Sovereign](https://fireworks.ai/product/sovereign)
 *   [Pricing](https://fireworks.ai/pricing)
 
-### Solutions
+Solutions
+---------
 
 *   [For enterprise](https://fireworks.ai/solutions/for-enterprise)
 *   [For startups](https://fireworks.ai/solutions/for-startups)
@@ -1886,14 +1890,16 @@ Last Modified: 16 SEP, 2026
 *   [Search](https://fireworks.ai/solutions/search)
 *   [Enterprise RAG](https://fireworks.ai/solutions/enterprise-rag)
 
-### [Partners](https://fireworks.ai/partners)
+[Partners](https://fireworks.ai/partners)
+-----------------------------------------
 
 *   [AMD](https://fireworks.ai/partners/amd)
 *   [AWS](https://fireworks.ai/partners/aws)
 *   [Microsoft](https://fireworks.ai/partners/microsoft)
 *   [NVIDIA](https://fireworks.ai/partners/nvidia)
 
-### Developers
+Developers
+----------
 
 *   [Community](https://fireworks.ai/community)
 *   [Model library](https://fireworks.ai/models)
@@ -1903,14 +1909,16 @@ Last Modified: 16 SEP, 2026
 *   [API](https://docs.fireworks.ai/api-reference/introduction)
 *   [Status page](https://status.fireworks.ai/)
 
-### Resources
+Resources
+---------
 
 *   [Customers](https://fireworks.ai/customers)
 *   [Blog](https://fireworks.ai/blog)
 *   [Events](https://fireworks.ai/events)
 *   [Forum](https://forum.fireworks.ai/)
 
-### Company
+Company
+-------
 
 *   [About](https://fireworks.ai/about)
 *   [Careers](https://fireworks.ai/careers)
