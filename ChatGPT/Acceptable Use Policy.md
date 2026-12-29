@@ -266,7 +266,7 @@ What to know about the Sora discontinuation
 
 Understand the Sora discontinuation, including content exports, data deletion, refunds, and credits.
 
-Updated: 24 days ago
+Updated: 1 hour ago
 
 Sora discontinuation dates
 --------------------------
@@ -293,7 +293,7 @@ You can export content you created in Sora by going to [sora.chatgpt.com/sunset]
 Refunds and credits
 -------------------
 
-For refund questions, please see [How do I request a refund for my ChatGPT subscription?](https://openai.com/en/articles/7232895-how-do-i-request-a-refund-for-my-chatgpt-subscription) Note that any purchased [ChatGPT/Sora credits](https://openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-freegopluspro-sora) can still be used for Codex, if you so choose.
+For refund questions, please see [How do I request a refund for my ChatGPT subscription?](https://help.openai.com/articles/7232895) Note that any purchased [ChatGPT/Sora credits](https://help.openai.com/articles/12642688) can still be used for Codex, if you so choose.
 
 Related articles
 ----------------
