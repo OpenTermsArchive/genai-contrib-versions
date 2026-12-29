@@ -308,7 +308,7 @@ Image Models
 
 Video Models
 
-[AI Video Generator](https://fal.ai/tools/ai-video-generator)[Seedance 2.5 API](https://fal.ai/seedance-2.5)[MiniMax H3 Max](https://fal.ai/minimax-h3-max)[Kling 4.0](https://fal.ai/kling-4)[FLUX 3 Max](https://fal.ai/flux-3-max)[HappyWan](https://fal.ai/happy-wan)[LTX 2.5](https://fal.ai/ltx-2.5)[Explore video models](https://fal.ai/pixverse-v6)[PixVerse V6](https://fal.ai/pixverse-v6)
+[AI Video Generator](https://fal.ai/tools/ai-video-generator)[Seedance 2.5 API](https://fal.ai/seedance-2.5)[MiniMax H3 Max](https://fal.ai/minimax-h3-max)[Kling 4.0](https://fal.ai/kling-4)[FLUX 3 Max](https://fal.ai/flux-video)[HappyWan](https://fal.ai/happy-wan)[LTX 2.5](https://fal.ai/ltx-2.5)[Explore video models](https://fal.ai/pixverse-v6)[PixVerse V6](https://fal.ai/pixverse-v6)
 
 Labs
 
@@ -325,5 +325,3 @@ Social
 features and labels, 2026. All Rights Reserved. [Terms of Service](https://fal.ai/legal/terms-of-service) and [Privacy Policy](https://fal.ai/legal/privacy-policy).
 
 [](https://fal.ai/)
-
-Copy logo as SVG
