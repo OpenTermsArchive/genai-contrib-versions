@@ -2,7 +2,7 @@ Service Agreement
 
 Effective Date: September 10, 2026
 
-[Previous Versions](https://p.qwen.com/140092c1/terms-service?hideNavBar=true&inFullScreen=1&qwcontainer=qk&webCompassApp=true&uc_biz_str=OPT%3AIMMERSIVE%401&lang=en-US)
+[Previous Versions (2026-02-06)](https://p.qwen.com/140092c1/terms-service?hideNavBar=true&inFullScreen=1&qwcontainer=qk&webCompassApp=true&uc_biz_str=OPT%3AIMMERSIVE%401&lang=en-US)[Previous Versions (2026-05-19)](https://chat.qwen.ai/termsservice/20260519?language=en-US)
 
 Thank you for using our Services! Please read this Service Agreement (the “Agreement”) before accessing our Services.
 
