@@ -250,6 +250,13 @@ For individuals in Switzerland: [**https://www.edoeb.admin.ch/en/contact-2**](ht
 
 ##### CONTACT US
 
+We value your privacy and your rights as a data subject and have therefore appointed Prighter Group, with its local partners, as our privacy representative and your point of contact for the following:
+
+*   European Union: Prighter EU Rep GmbH, Schellinggasse 3/10, 1010 Vienna, Austria, [office@prighter.com](mailto:office@prighter.com), Tel.: [+43 1 9974124](tel:+4319974124)
+*   United Kingdom: Prighter Ltd, 20 Mortlake Mortlake High Street, London, SW14 8JN, United Kingdom, [office@prighter.com](mailto:office@prighter.com), Tel.: [+43 1 9974124](tel:+4319974124)
+
+If you wish to review the information on our representative, please visit the following [website](https://app.prighter.com/portal/18833987516). To submit any privacy-related request, please click [here](https://privacy.fal.ai/).
+
 If you have questions about this Privacy Policy, please contact us at [**support@fal.ai**](mailto:support@fal.ai).
 
 Learn More
