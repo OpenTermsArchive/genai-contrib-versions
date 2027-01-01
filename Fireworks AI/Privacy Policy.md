@@ -1926,7 +1926,7 @@ Company
 *   [Trust center](https://trust.fireworks.ai/)
 *   [Contact us](https://fireworks.ai/contact)
 
-© 2026 Fireworks AI, Inc.
+© 2027 Fireworks AI, Inc.
 
 |
 
