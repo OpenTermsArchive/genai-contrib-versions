@@ -322,6 +322,8 @@ Social
 
 [Discord](https://discord.com/invite/fal-ai)[Github](https://github.com/fal-ai)[Reddit](https://www.reddit.com/r/fal/)[X](https://x.com/fal)[LinkedIn](https://www.linkedin.com/company/features-and-labels/)[YouTube](https://www.youtube.com/@Fal.AI.Official)[Instagram](https://www.instagram.com/fal)[TikTok](https://www.tiktok.com/@madeonfal)
 
-features and labels, 2026. All Rights Reserved. [Terms of Service](https://fal.ai/legal/terms-of-service) and [Privacy Policy](https://fal.ai/legal/privacy-policy).
+features and labels, 2027. All Rights Reserved. [Terms of Service](https://fal.ai/legal/terms-of-service) and [Privacy Policy](https://fal.ai/legal/privacy-policy).
 
 [](https://fal.ai/)
+
+Copy logo as SVG
